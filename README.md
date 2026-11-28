@@ -2,7 +2,6 @@
 
 **Version 2.7 — by nnnns75**
 
-![Écran titre](captures/01_ecran_titre.jpg)
 
 Traduction française intégrale de **SEGAGAGA** (Sega Simulation, Dreamcast, 2001), réalisée à partir du patch anglais *Segagaga English v1.0* de l'équipe ExxistanceDC.
 
