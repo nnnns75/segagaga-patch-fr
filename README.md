@@ -3,6 +3,8 @@
 **Version : 1.6**\
 **Format : GDI -- Universal Dreamcast Patcher (.dcp)**
 
+link here : https://transfert.free.fr/uzbDWDv
+
 Ce projet propose une traduction française de **SEGAGAGA**, le jeu de
 rôle et de simulation développé pour la SEGA Dreamcast et initialement
 sorti au Japon.
