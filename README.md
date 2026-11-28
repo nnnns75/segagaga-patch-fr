@@ -118,3 +118,7 @@ Si vous trouvez une faute, un texte qui dépasse ou un écran resté en anglais,
 - **Jeu original** : SEGA / Hitmaker, 2001
 
 Ce patch est une traduction de fans, gratuite et non officielle. Il ne contient pas le jeu : vous devez posséder votre propre copie de SEGAGAGA.
+
+## Licence
+
+Le patch (textes, textures et sous-titres français, documentation) est sous licence [CC BY-NC-SA 4.0](LICENSE) : partage et adaptation libres avec crédit, sans usage commercial, sous la même licence. Le jeu et le patch anglais d'ExxistanceDC ne sont pas concernés.
