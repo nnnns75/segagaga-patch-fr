@@ -38,6 +38,13 @@ Les cinématiques reprennent l'image japonaise d'origine, sans les sous-titres a
 | ![Options](captures/06_options.jpg) | |
 | *Options* | |
 
+### Dialogues
+
+| | |
+|---|---|
+| ![Dialogue](captures/11_dialogue_1.jpg) | ![Dialogue](captures/12_dialogue_2.jpg) |
+| *« Mais qu'est-ce qu'ils font ? »* | *« Si on unit notre sagesse et nos forces… »* |
+
 ### Cinématiques
 
 | | |
