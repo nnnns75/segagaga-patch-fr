@@ -1,103 +1,121 @@
-# 🇫🇷 SEGAGAGA -- Traduction française
+# SEGAGAGA — Patch de traduction française
 
-**Version : 1.7**\
-**Format : GDI -- Universal Dreamcast Patcher (.dcp)**
+**Version 2.7 — by nnnns75**
 
-link here : https://transfert.free.fr/uzbDWDv
+![Écran titre](captures/01_ecran_titre.jpg)
 
-Ce projet propose une traduction française de **SEGAGAGA**, le jeu de
-rôle et de simulation développé pour la SEGA Dreamcast et initialement
-sorti au Japon.
+Traduction française intégrale de **SEGAGAGA** (Sega Simulation, Dreamcast, 2001), réalisée à partir du patch anglais *Segagaga English v1.0* de l'équipe ExxistanceDC.
 
-Le patch français est basé sur le patch de traduction anglaise réalisé
-par l'équipe du projet [SEGAGAGA English
-Translation](https://github.com/ExxistanceDC/Segagaga-English-Translation).
-Il s'applique donc **sur une image GDI déjà patchée en anglais**, et non
-directement sur l'image japonaise originale.
+> *An 2025. SEGA ne détient plus que 3 % du marché du jeu vidéo face au géant Dogma. Pour sauver l'entreprise, le Projet Segagaga est lancé… et c'est vous qui allez le diriger.*
 
-## État de la traduction
+---
 
--   **Dialogues du jeu :** 100 % traduits.
--   **Vidéos :** environ 2/5 des séquences traduites à ce stade.
--   **Corrections et ajustements :** en cours.
+## Contenu du patch
 
-Un patch correctif est envisagé pour la fin de semaine. Cette échéance
-reste prévisionnelle et pourra évoluer.
+| Élément | État |
+|---|---|
+| Menus, objets, interface | ✅ Traduits |
+| Dialogues et scénario (tous les chapitres) | ✅ Traduits |
+| Descriptions des personnages et des jeux (archives) | ✅ Traduites |
+| Sous-titres du shoot'em up (R-720) | ✅ Traduits |
+| Textures (boutons, panneaux, titres, écrans de statut…) | ✅ Traduites |
+| 23 cinématiques sous-titrées | ✅ Sous-titres français incrustés |
+| Accents français (é, è, à, ç, ê…) | ✅ Police redessinée |
 
-## Prérequis
+Les cinématiques reprennent l'image japonaise d'origine, sans les sous-titres anglais. Les sous-titres français y sont incrustés avec les couleurs de chaque personnage. Le son reste la voix japonaise d'origine.
 
-Avant d'appliquer le patch français, vous devez disposer de :
+---
 
-1.  Une image GDI de SEGAGAGA déjà patchée avec la traduction anglaise.
-2.  Le fichier `SEGAGAGA_FR_v1.6 [GDI].dcp`.
-3.  **Universal Dreamcast Patcher**, disponible sur le [dépôt GitHub du
-    projet](https://github.com/sega-dreamcast/universal-dreamcast-patcher).
+## Captures d'écran
 
-> **Important :** le patch français est une seconde étape. Il ne doit
-> pas être appliqué directement à une image GDI japonaise non patchée.
+### En jeu
 
-## Installation du patch français
+| | |
+|---|---|
+| ![Gestion du projet](captures/02_gestion.jpg) | ![Archives](captures/03_archives.jpg) |
+| *Écran de gestion du développement* | *Menu des archives* |
+| ![Objets](captures/04_objets.jpg) | ![Labo](captures/05_labo.jpg) |
+| *Inventaire et équipement* | *Personnel du labo* |
+| ![Options](captures/06_options.jpg) | |
+| *Options* | |
 
-1.  Lancez **Universal Dreamcast Patcher**.
-2.  Ouvrez l'onglet **Apply Patch**.
-3.  Cliquez sur **Select GDI or CUE** et sélectionnez votre image GDI de
-    SEGAGAGA déjà traduite en anglais.
-4.  Cliquez sur **Select Patch** et choisissez
-    `SEGAGAGA_FR_v1.6 [GDI].dcp`.
-5.  Cliquez sur **Apply Patch** pour lancer l'application du patch.
-6.  Une fois l'opération terminée, récupérez l'image GDI générée par le
-    logiciel.
+### Cinématiques
 
-Vous obtenez ainsi une version française du jeu.
+| | |
+|---|---|
+| ![Devise](captures/07_video_devise.jpg) | ![Visite de SEGA](captures/08_video_visite.jpg) |
+| *La devise de l'entreprise* | *La visite de SEGA* |
+| ![Journal télévisé](captures/09_video_journal.jpg) | ![Fin](captures/10_video_fin.jpg) |
+| *Le journal télévisé, incrustations refaites en français* | *La fin* |
 
-### Schéma des étapes
+---
 
-``` text
-Image GDI japonaise originale
-            │
-            ▼
-Patch anglais SEGAGAGA
-            │
-            ▼
-Image GDI anglaise
-            │
-            ▼
-Patch français SEGAGAGA_FR_v1.6 [GDI].dcp
-            │
-            ▼
-Image GDI française
+## Ce qu'il vous faut
+
+- Une image disque **GDI** de SEGAGAGA. Le patch fonctionne sur la version anglaise *Segagaga English v1.0* (recommandée) et sur la version japonaise.
+- **Universal Dreamcast Patcher**, version 2.x (Windows, macOS ou Linux).
+- Les deux fichiers du patch :
+  - `SEGAGAGA_FR_v2.7_1-jeu.dcp` (textes, police, textures)
+  - `SEGAGAGA_FR_v2.7_2-videos.dcp` (cinématiques)
+
+> Le patch est livré en deux parties à cause de sa taille. **Il faut appliquer les deux, dans l'ordre.**
+
+---
+
+## Installation
+
+1. Lancez **Universal Dreamcast Patcher**.
+2. Sélectionnez le fichier **.gdi** de votre jeu.
+3. Sélectionnez `SEGAGAGA_FR_v2.7_1-jeu.dcp`, puis appliquez le patch.
+4. Relancez le patcher et sélectionnez cette fois le **.gdi produit à l'étape 3**.
+5. Sélectionnez `SEGAGAGA_FR_v2.7_2-videos.dcp`, puis appliquez le patch.
+6. Lancez le jeu obtenu. L'écran titre doit afficher **« PATCH FR v2.7 by nnnns75 »**.
+
+### Sur Steam Deck (SteamOS)
+
+Dans Konsole, avec la version Linux du patcher :
+
+```bash
+cd ~/udp/UniversalDreamcastPatcher.v2.1.9-linux-x64
+chmod +x UniversalDreamcastPatcher
+./UniversalDreamcastPatcher
 ```
 
-Pour les détails concernant la première étape, consultez le README du
-[patch
-anglais](https://github.com/ExxistanceDC/Segagaga-English-Translation).
+Suivez ensuite les étapes ci-dessus. Le jeu patché se lance avec Flycast (RetroArch ou EmuDeck).
 
-## Avancement et mises à jour
+> ⚠️ Ne chargez pas une **sauvegarde d'état** de l'émulateur créée avant le patch : elle contient l'ancien jeu en mémoire. Les sauvegardes classiques (carte mémoire VMU) restent compatibles.
 
-La version 1.6 propose l'ensemble des dialogues traduits en français. La
-traduction des vidéos est partielle : environ 40 % des séquences sont
-actuellement traduites.
+---
 
-Un correctif est prévu, si possible, pour la fin de semaine. Consultez
-ce dépôt pour suivre les prochaines versions et les éventuelles
-corrections.
+## Remarques
 
-## Remerciements
+- Certains mots trop longs ont été abrégés pour tenir dans les cadres du jeu (« Tél. portable », « Consoles new gen »…).
+- Les noms propres, les références à SEGA et les jeux de mots japonais intraduisibles ont été conservés ou adaptés.
+- Le mot « O\*opa » reste volontairement censuré, comme dans la version d'origine.
+- Quelques textures secondaires peuvent encore apparaître en anglais.
 
-Un grand merci à l'équipe du [SEGAGAGA English
-Translation](https://github.com/ExxistanceDC/Segagaga-English-Translation),
-dont le patch constitue la base de cette adaptation française, ainsi
-qu'aux personnes qui contribuent à préserver et à faire vivre la scène
-homebrew et traduction de la SEGA Dreamcast.
+Si vous trouvez une faute, un texte qui dépasse ou un écran resté en anglais, signalez-le avec une capture d'écran.
 
-## Mentions légales
+---
 
-SEGAGAGA est une œuvre de SEGA. Tous les droits sur le jeu original et
-ses éléments appartiennent à leurs ayants droit.
+## Historique des versions
 
-Cette traduction est un projet amateur non officiel, sans affiliation ni
-approbation de SEGA. Le patch ne contient pas l'image complète du jeu.
-Vous devez fournir votre propre copie du jeu et respecter les lois
-applicables dans votre pays.
+| Version | Changements |
+|---|---|
+| 2.7 | Toutes les archives d'images de la version anglaise incluses (compatible avec l'ISO japonaise) ; patch en deux parties |
+| 2.6 | Panneau de recrutement traduit (affinité, temps, énergie, coopération) |
+| 2.5 | Écran de statut, options, labo et archives corrigés |
+| 2.2 – 2.4 | Relecture orthographique complète, harmonisation « la Dolmexica » |
+| 2.0 – 2.1 | Les 23 cinématiques en français ; boutons de combat ; bandeau de recrutement |
+| 1.4 – 1.9 | Premières cinématiques ; corrections des caractères parasites, du « Ç » et des menus de sauvegarde |
+| 1.0 – 1.3 | Traduction des textes et des textures |
 
-**Bonne découverte de SEGAGAGA en français !** 🇫🇷
+---
+
+## Crédits
+
+- **Traduction française** : nnnns75
+- **Patch anglais d'origine** : ExxistanceDC — *Segagaga English v1.0*
+- **Jeu original** : SEGA / Hitmaker, 2001
+
+Ce patch est une traduction de fans, gratuite et non officielle. Il ne contient pas le jeu : vous devez posséder votre propre copie de SEGAGAGA.
