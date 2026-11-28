@@ -1,6 +1,6 @@
 # 🇫🇷 SEGAGAGA -- Traduction française
 
-**Version : 1.6**\
+**Version : 1.7**\
 **Format : GDI -- Universal Dreamcast Patcher (.dcp)**
 
 link here : https://transfert.free.fr/uzbDWDv
