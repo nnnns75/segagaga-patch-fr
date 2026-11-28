@@ -1,0 +1,24 @@
+# Images du jeu : ne jamais publier (protégées, chacun utilise son propre dump)
+*.gdi
+*.cdi
+*.chd
+*.iso
+*.bin
+*.raw
+*.img
+*.cue
+track*.bin
+track*.raw
+
+# Fichiers de travail / extraction
+extract/
+work/
+*.tmp
+*.bak
+
+# Système / éditeurs
+.DS_Store
+Thumbs.db
+desktop.ini
+*~
+*.swp
