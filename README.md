@@ -2,6 +2,8 @@
 
 **Version 2.7 — by nnnns75**
 
+![Écran titre](captures/01_ecran_titre.jpg)
+
 
 Traduction française intégrale de **SEGAGAGA** (Sega Simulation, Dreamcast, 2001), réalisée à partir du patch anglais *Segagaga English v1.0* de l'équipe ExxistanceDC.
 
@@ -115,6 +117,23 @@ Si vous trouvez une faute, un texte qui dépasse ou un écran resté en anglais,
 | 2.0 – 2.1 | Les 23 cinématiques en français ; boutons de combat ; bandeau de recrutement |
 | 1.4 – 1.9 | Premières cinématiques ; corrections des caractères parasites, du « Ç » et des menus de sauvegarde |
 | 1.0 – 1.3 | Traduction des textes et des textures |
+
+---
+
+## Pour les développeurs
+
+Le dépôt contient les sources du patch, **sans aucun fichier du jeu** :
+
+| Dossier | Contenu |
+|---|---|
+| `outils/texte/` | Injection des textes dans le binaire et les dialogues (`.MES`), police accentuée, sous-titres du shoot'em up, script de construction `construire_patch.sh` |
+| `outils/textures/` | Archives MRG (compression LZ), textures PVR/PVRX, retouche et recettes de traduction des images |
+| `outils/videos/` | Vidéos Sofdec (`.SFD`) : repérage des sous-titres anglais, incrustation des sous-titres français, réencodage et remultiplexage |
+| `traduction/binaire/` | Textes français du programme, par lots (`ID<TAB>texte`, codes de contrôle `@n`, `@c`… conservés) |
+| `traduction/dialogues_fr.tsv` | Textes français des dialogues (fichier, adresse, texte) |
+| `traduction/videos/` | Sous-titres et incrustations des 23 cinématiques |
+
+Les scripts attendent les fichiers extraits de votre propre copie du jeu ; les chemins sont à adapter en tête de chaque script. Dépendances : Python 3 (Pillow, NumPy, OpenCV), ffmpeg avec libass, tesseract.
 
 ---
 

@@ -1,0 +1,429 @@
+6715	@b04066@c12Bêtement, le président de Dogma@nne s'en est jamais rendu compte.@p@v0406Alors je lui ai montré un@nmeilleur usage, et il m'a tout@ncédé avec joie.@pEt bientôt, le monde entier@nsuivra.@p@b01041@c00@v0407Je ne vous laisserai pas faire !@p@bm001@c12Oh ? Et comment comptes-tu@nm'arrêter ?@pJe contrôle désormais l'énergie@nmentale de milliers de gens.@pDemain, ce seront des dizaines@nde milliers, puis des centaines@nde millions !@pPlus personne ne peut@nm'arrêter !@p@b0299@b0499@b0199@mv
+6716	@c06@v1231Bienvenue chez Dogma Corp.@pNotre tout nouveau produit,@nle "Dogma M.E.T.2", est en essai@ngratuit.@pAdressez-vous à l'hôte le plus@nproche.@pDogma vous regarde toujours.@p@b01011@c00Qu'est-ce que c'est ?!@p@b09017@c11Qu'est-ce qui se passe ici ?@p@b0999@b13017@c04Pas même une réceptionniste,@nencore moins des vigiles.@p@b1399@c00Il y a un écran dans cette@npièce... allons voir.@p@b0199
+6717	@c00Cet écran montre ce qui se passe@ndans toute l'entreprise !@p@c00Incroyable ! On dirait que tous@nles employés de Dogma sont déjà@nsous l'emprise du@k@nDogma M.E.T.2 !@p@b24027@c04C'est mauvais...@nOn dirait que ce salaud prépare@ndéjà un sale coup.@p@b2499
+6718	@b24011@c04Je te comprends, mais pas de@npanique.@pD'abord, vérifions cette pièce,@nlà-bas.@n@c05On pourra agir@c04 après,@k@nd'accord ?@p@b2499
+6719	@b24037@c04Zut, l'ascenseur est verrouillé.@p@b24027Tenez bon ! Je pirate le système@nde sécurité d'ici.@p@b2499
+6720	@b24031@c04Je m'en doutais : les systèmes@nde sécurité tournent encore en@nC !@pÀ moi de briller !@nDonnez-moi 20 secondes !@p@b2499
+6721	@c06"Accès autorisé. Ouverture."@p@a10
+6722	@c06"Accès non autorisé détecté.@nArrêt du processus."@p@a12
+6723	@b01077@c00Quoi ?!@p@b24031@c04Zut, ça, c'est de la@nconcurrence !@pVoyons si tu aimes ça !@p@b0199@b2499@a10
+6724	@c06@v1226"Accès non autorisé détecté.@nArrêt du processus impossible."@k@n"Traçage du point d'accès..."@p
+6725	@b24031@c04C'est le moment !@nEntre, vite !@p@b01077@c00Mais, C-Man !@p@b2499@b0199
+6726	@c06@v1229"Point d'accès identifié."@k@n"Arrêt forcé, arrêt forcé,@ninterrompu."@k@n"Lancement de l'intrusion."@p
+6727	@b24031@c04La brèche ne tiendra pas@nlongtemps ! Je gagne du temps !@pVite !@p@b01117@c00Merci !@p@b0199
+6728	@b24021@c04Ne va pas mourir...@p@b2499
+6730	@c05Quitter BUG Otorii ?@n@l@c00  Non@n  Oui@p
+6748	@c00"@c05%s@c00"@na rejoint l'équipe !@p
+6749	@c00Pas de place pour "@c05%s"@c00@n dans l'équipe !@p
+6750	@c00Vous pouvez engager "@c05%s@c00"@nsi vous renvoyez quelqu'un.@p
+6751	@c00Renvoyer "@c05%s@c00" ?@n@l  Oui@n  Non@p
+6753	@c00"@c05%s@c00" a rejoint l'équipe !!@n@c00"@c05%s@c00" est renvoyé !!@p
+6754	@c00Recrutement de@n"@c05%s@c00" abandonné.@p
+6770	=
+6771	=
+6772	=
+6773	=
+6774	=
+6775	=
+6776	=
+6777	=
+6778	=
+6779	=
+6780	=
+6781	=
+6782	=
+6783	=
+6784	=
+6785	=
+6786	=
+6787	=
+6788	=
+6789	=
+6790	=
+6791	=
+6792	=
+6793	=
+6794	=
+6795	=
+6796	=
+6797	=
+6798	=
+6799	=
+6800	=
+6801	=
+6802	=
+6803	=
+6804	=
+6805	=
+6806	=
+6807	=
+6808	=
+6809	=
+6810	=
+6811	=
+6812	=
+6813	=
+6814	=
+6819	@e@c04Qu'est-ce que c'est ?@k@nCe n'est toujours pas organisé ?!@k@nRevenez quand ce sera prêt !@p
+6824	=
+6825	D'abord, le concept de ce jeu@nest @c05"%s"@c00.@k
+6826	En parallèle, en mettant@nen avant @c05"%s"@n@c00, nous toucherons un public@nplus large.@k
+6827	Le public visé est :@n@c05"%s"@c00.@k
+6828	Cette décision tient compte de@nl'état actuel du marché, mais...@k@n
+6829	Vu les tendances à venir, nous@ncomptons aussi séduire@n@c05"%s"@c00@net consorts.@n@k
+6830	Pour le contenu nécessaire,@n@c05"%s"@n@c00est le seul choix possible.@k
+6831	Pour un univers unique,@nnous avons combiné@n@c05"%s"@c00 et @c05"%s"@c00.
+6832	Pour les personnages...@k@n
+6833	Nous proposons des personnages@ninnovants qui combinent@n@c05"%s"@n@c00et@n@c05"%s"@c00.
+6834	Nous visons une expérience de@njeu jamais vue auparavant.@p
+6835	Ce jeu est le fruit des idées@nréunies du Labo C.@p
+6836	Merci de votre attention.@p
+6837	Amour pur
+6838	Destruction
+6839	Gore
+6842	Croquette
+6843	Écoliers
+6844	Adolescentes
+6845	Seniors
+6846	Salariés
+6847	Faucheuses
+6848	RPG
+6849	Shoot
+6851	Combat
+6852	Course
+6853	Anguilles
+6855	Mexique
+6856	Ère Muromachi
+6857	Europe médiévale
+6858	2nde Guerre mondiale
+6860	Robots
+6861	Jolis garçons
+6862	Machos
+6863	Femmes mûres
+6864	Monstres
+6865	Filles à lunettes
+6866	Magical girls
+6868	=
+6870	Vérif. de la carte mémoire...
+6871	Port %s             Blocs libres %03d/200
+6878	Carte mémoire absente.
+6879	Pour créer une sauvegarde,
+6880	15 blocs libres sont nécessaires.
+6882	Temps de jeu %02d:%02d:%02d
+6883	=
+6884	Niveau %3d
+6885	%1d A %02d M
+6886	Part %3d{%
+6887	Archives %3d{%
+6888	Fini x%02d
+6895	Écraser la partie ?
+6896	Nouveau fichier ?  
+6897	Reprendre avec ce fichier ?
+6898	Hériter de ce fichier ?    
+6899	Voir le contenu du fichier ? 
+6900	Commencer avec ce fichier ?
+6901	Sauvegarder la partie ?
+6908	 Fichier introuvable
+6909	 Chap. 1 : Segagaga, en avant !
+6910	 Chap. 2 : Le dev commence !
+6911	 Chap. 3 : Voici Kaorin !
+6912	 Chap. 4 : Dev nouvelle géné !
+6913	 Chap. 5 : La chute !
+6914	 Chap. 6 : Segagaga renaît !
+6915	 Chap. 7 : Conquérir l'industrie
+6916	 Chap. 8 : Combat final !
+6917	 Chap. 9 : Et vers la légende...
+6918	 Fini ! Rejouer à Segagaga ?
+6919	 Victoire ! Industrie conquise !
+6920	 Allez ! Jouer aux mini-jeux
+6921	 100{ ! Collection sans fin !
+6922	 Fini ! Segagaga sans fin
+6924	 Fichier sans fin terminée
+6935	Oui / Non
+6937	Échec de l'écriture du fichier.
+6939	Sauvegarde terminée.
+6942	Échec du chargement du fichier.
+6944	Chargement terminé.
+6947	Choisissez le fichier à hériter
+6949	Héritage du fichier terminé
+6951	N'insérez/retirez pas le VMU.
+6952	N'éteignez pas la console.
+6954	Aucun fichier de fin utilisé.
+6955	Lancement du jeu...
+6956	Hériter des drapeaux de fin@net des archives ?
+6959	Drapeaux/archives conservés...
+6960	ATTENTION ! Vous commencez une nouvelle@npartie sans drapeaux de fin ni archives.@nVeillez à ne pas écraser votre ancien fichier@nqui les contient en sauvegardant.
+6963	Aucun fichier de fin trouvé.
+6964	Retour à l'écran titre...
+6965	En commençant avec un fichier de fin,
+6966	l'histoire principale repart de zéro.
+6967	Les objets débloqués dans les archives
+6968	restent, mais pas l'expérience.
+6981	Essuyage de borne
+6982	Tir
+6983	Sauvegarder ici offre de gros@navantages ! Sauvegarder ?
+6984	Sauvegarder
+6985	Ne pas sauvegarder
+6986	Si vous commencez avec une sauvegarde faite@nici, vous gardez votre niveau et profitez@nde bonus ! Le saut des messages est aussi@ndisponible. Maintenez X et appuyez sur L@npour l'activer ou le désactiver.@nActivé, les messages défilent très vite.@n("Skip Message!" s'affiche en bas de l'écran)@nSauvegarder ?
+6987	Trois ans de dur labeur. Merci.@nSauvegardez ici pour continuer avec ce@nfichier. Pour conserver les archives, vous@nDEVEZ sauvegarder ici. Sauvegarder ?
+6988	Sérieusement ?
+6989	Sauvegarder
+6990	Dommage...
+6991	Merci pour tout ce travail.
+6992	Au plaisir de vous revoir.
+6993	Fichier de fin sauvegardé.
+6994	Merci d'avoir sauvegardé.
+6995	En chargeant un fichier de fin,
+6996	vous avez les bonus suivants,
+6997	à savoir :
+6998	1 : Saut des messages
+6999	En maintenant X et en appuyant sur la gâchette L,
+7000	on l'active ou le désactive.
+7001	Activé, les messages défilent vite.
+7002	("Skip Message!" s'affiche à l'écran)
+7003	2 : Budget de départ augmenté
+7004	Le budget initial dépasse 10 millions de \.
+7005	3 : Niveau augmenté
+7006	Le niveau monte plus vite jusqu'à un seuil.
+7007	Au-delà, la progression redevient normale.
+7008	4 : Part de marché initiale accrue
+7009	La part de départ dépasse 3{.
+7010	Avec des conditions aussi favorables,
+7011	Ta fierté d'homme est en jeu !
+7012	Ta fierté de femme est en jeu !
+7013	Tu n'as plus qu'à viser 100{ de part de marché !
+7014	Fais de ton mieux !
+7015	Revoir l'explication ?
+7017	Passer l'explication
+7075	@e@c00Inventaire plein@p
+7076	@e@c00Impossible d'en porter plus@p
+7078	@c00Total :  %d\
+7079	@e@c00Quitter la boutique ?
+7080	@e@c00Pas assez d'argent !@p
+7081	@e@c00Merci beaucoup !@p
+7084	=
+7133	@s@e@c00Attention !@nBudget presque épuisé !
+7134	@s@e@c00Équipe %s : Attention ! Le@ndéveloppement ne peut@ncontinuer !
+7135	@s@e@c00Équipe %s :@nAttention !@nLe matériel se détériore !
+7136	@s@e@c00Équipe %s :@nLa date de sortie est arrivée.@nChoisissez "Sortie" pour vendre.
+7137	@s@e@c00Attention !@n@c00La sortie du nouveau jeu de@nDogma Corp approche.
+7138	@s@e@c00Attention !@n@c00La sortie du jeu "Kaorin" de@nDogma Corp approche.
+7139	@s@e@c00Attention !@n@c00La sortie du jeu "Forme de vie@nartificielle E" de Dogma Corp@k@napproche.
+7140	@s@e@c00Attention !@n@c00La sortie du jeu "Dr Dogma" de@nDogma Corp approche.
+7141	@s@e@c00Équipe %s@nAttention ! La date de sortie@nprévue est dépassée !
+7142	@s@e@c00Équipe %s :@nLa date de sortie approche.
+7143	@s@e@c00Équipe %s :@nLa date de sortie est proche.
+7144	@s@e@c00Équipe %s :@nObjectif du mois :@nVisez l'alpha (40{) !
+7145	@s@e@c00Équipe %s :@nObjectif du mois :@nVisez la bêta (75{) !
+7146	@s@e@c00Équipe %s :@nObjectif du mois :@nTout pour la sortie !
+7147	@c00@s@eRapport : le 26, c'est la paie.@nLes salaires seront versés.
+7149	@s@e@c00Équipe %s :@nL'avancement atteint 100{.@nChoisissez "Sortie" pour vendre.
+7150	=
+7151	=
+7152	=
+7153	=
+7156	Poste vacant.
+7157	ENDU--- MOTI--- TALE--- COOP---
+7158	Nom : %s
+7159	 (En méforme)
+7160	 (En pleine forme)
+7161	 (Inspiré)
+7162	 (Cœur brisé)
+7163	 (Malade)
+7164	 (Chakra libéré)
+7165	 (Parti draguer)
+7166	=
+7167	@@ENDURANCE      MOTIV.     TALENT        COOP
+7168	=
+7170	@c00Choisissez un membre.@n
+7171	@c06(Maintenez R : capacités)
+7172	L'appel est bizarre.
+7179	@eC'est un énorme problème !@n
+7180	Limite des 3 ans atteinte !@p
+7181	J'ai épuisé le budget !@p
+7182	C'est la fin de la partie !@p
+7192	DEV EN PAUSE !
+7193	@c05La motivation et le talent du@npersonnel montent un peu, mais@nl'endurance baisse.
+7194	@c05Le talent du personnel monte,@nmais la motivation baisse.
+7195	@c05La motivation du personnel@nmonte, mais la coopération@nbaisse.
+7196	@c05L'endurance du personnel monte,@nmais talent et motivation@nbaissent.
+7197	@c05La coopération monte, mais@ntalent et motivation baissent.
+7198	@c05En échange de votre charisme,@nquelque chose de bon ou de@nmauvais peut arriver.
+7199	=
+7200	=
+7202	@c06@eAvec cette décision...@n
+7204	 monte
+7206	 baisse
+7207	Talent
+7208	Limite de talent
+7210	Limite de motivation
+7211	Coopération
+7212	Limite de coopération
+7213	Endurance
+7214	Limite d'endurance
+7215	Quelque chose
+7216	%s@xa :@ncharisme %s%s@k@n
+7217	%s%s :@n%s %s%s@k@n
+7218	=
+7219	@c06%s@na retrouvé toutes ses@ncapacités !@k@n
+7220	@c06La douleur du chagrin d'amour@na disparu !@k@n
+7221	@c06La maladie est partie !@k@n
+7222	@c06La méforme est finie !@k@n
+7223	@c05%s :@ncapacités au plus bas !@k@n
+7224	@c05%s :@ncapacités max +%s points.@k@n
+7225	@c05%s :@ncapacités max -5 points.@k@n
+7228	=
+7229	=
+7230	=
+7231	@c00Rencontre@n%s@k@n
+7232	@c00avec une fille très mignonne@nqui ressemble à@k@n%s... ?@k@n
+7233	=
+7234	@c00... vous vous êtes rapprochés,@net ensuite ?@n
+7235	=
+7236	@c00... Attends, attends,@k@n
+7237	@c00quoi ?! Tu te maries ?!@p
+7238	@c00Le printemps est enfin arrivé@npour %s !!@p
+7239	@c06%s a retrouvé toutes ses@ncapacités grâce au bonheur des@njeunes mariés.@k@n
+7240	@c06%s@nest au top de sa forme grâce au@nbonheur des jeunes mariés.@k@n
+7241	@c00Espérons que ça calmera un peu@n%s...@p
+7242	@c00Je vois...@ntu t'es fait rejeter.@p
+7243	@c00Espérons que cette leçon calmera@n%s un moment...@p
+7244	=
+7246	@c06%s@na surmonté sa méforme !@k@n
+7247	@c06Motivation au maximum !@k@n
+7249	@c05Motivation de l'équipe -10 !@p
+7250	@c05Motivation de deux personnes@n-20 !@p
+7251	@c05Motivation de deux personnes@n-30 !@p
+7252	@c06Limite de coopération de deux@npersonnes -2 !@p
+7253	@c05Avancement -20 !@k@n
+7254	@c05Ressources -20 !@p
+7255	=
+7257	@c06%s@n"... Désolé, je-je...,@n
+7258	@c06%s@n"Si tu le dis comme ça, je ne@npeux plus démissionner, hein ?"@p
+7259	@c06%s@n"V-Vraiment ?@nAlors je ne peux plus partir."@p
+7260	@c06%s@n"Je vois... dans ce cas,@nje n'ai pas le choix."@p
+7261	@c05Motivation de l'équipe -3 !@p
+7262	@c06%s :@nmotivation -5 !@k@n
+7263	@c05%s :@nlimite de talent -3 !@p
+7264	@c05%s :@nmotivation -20 !@k@n
+7265	@c06%s :@nlimite de talent +3 !@p
+7266	@c00Rien à faire. Abandonnons...@p
+7267	@c06Attrait -20{.@p
+7268	@c00"Non, j'ai vraiment besoin que@ntu le fasses !"@k@n
+7269	@c06%s@n"Hein ? Tu veux vraiment que je@nfasse ça ?!@p
+7270	@c06Attrait +10{.@k@n
+7271	@c05%s :@ncoopération -20.@p
+7272	@c00"C'est bon, je demanderai à@nquelqu'un d'autre."@k@n
+7273	@c06%s@n"... Faites donc."@p
+7274	@c05%s :@nlimite de talent -2.@k@n
+7275	@c06Personne d'autre à qui@ndemander : attrait -10{.@p
+7276	@c06Attrait +5{.@k@n
+7277	@c06%s :@nlimite de talent +3.@p
+7279	@c06%s@n"Raté ! Ça ne marche pas !"@p
+7280	@c00Échec !@n@c05Ressources -3 !@p
+7281	@c00Le virus se propage toujours !@p
+7282	@c00Cette fois,@n@c06%s@c00@na été efficace.@p
+7283	@c00L'agitation s'est calmée.@k@n
+7284	@c06%s@n"Pardon, je ferai plus attention@ndésormais."@p
+7285	"Hé, petit !@nJe viens tester ta passion !"
+7286	"Je peux travailler pour toi@nmême habillé comme ça ?"
+7287	"Tu vas mettre mes films, hein@n?!"
+7288	"Les jeux de combat, c'est le@ngenre ultime !"
+7289	=
+7290	"Quelqu'un m'a appelé ?"
+7291	"C'est mon tour d'entrer ?"
+7292	"Pardon !"
+7293	"Salut !"
+7294	"Salut. Du boulot pour moi ?"
+7296	%s s'est présenté,@nespérant être embauché.@p
+7297	... mais le labo était plein,@nimpossible de l'embaucher.@p
+7298	@c06%s@n"... Je vois. Je reviendrai@nune autre fois."@p
+7299	Voulez-vous l'embaucher ?
+7300	@c06%s@nest allé au labo de recherche.@p
+7301	@c06Plus de polyvitamine E.@c00@p
+7302	=
+7303	=
+7304	=
+7305	"Quelque chose me tracasse,@n
+7306	on vérifie ?@k@n
+7307	Il faudrait tout retester,@n
+7308	alors même si tout le monde@njoue,
+7309	ça prendrait quelques jours..."@k
+7310	@c00@e"Ça prendra trop de temps.@n
+7311	@c00"Donnons la priorité à d'autres@ntâches."@p
+7312	@c06Avancement +5{.@p
+7313	@c00@e"Même si c'est un peu dur,@nil faut vérifier.@n
+7314	@c00Vérifions. C'est dur, mais je@ncompte sur vous."@p
+7316	@c05Avancement -5{.@p
+7317	@c00"Dans ce cas, retirons cette@nfonctionnalité.@n
+7318	@c00C'est l'option la plus sûre."@p
+7319	@c06Avancement +20{.@k@n
+7320	@c05Attrait -20{.@p
+7321	@c06Avancement +3{.@p
+7322	@c05Avancement -3{.@p
+7323	@c06Attrait +10{.@p
+7324	@c05Avancement -8{.@p
+7325	@c06Attrait +20{.@p
+7326	@c05Avancement -3{.@k@n
+7327	@c06Attrait +30{.@k@n
+7328	@c05Avancement -5{.@k@n
+7329	@c06Motivation -10.@p
+7330	@c05Avancement -20{.@k@n
+7331	@c06Talent du personnel +20.@p
+7332	@c06Attrait +20{.@k@n
+7333	@c05Avancement -10{.@k@n
+7334	@c06Motivation +20.@p
+7335	@c06Attrait +5{.@p
+7336	@c05Avancement -10{.@p
+7337	@c06Avancement +5{.@k@n
+7338	@c05Talent -20.@p
+7339	@c06Motivation +10.@p
+7340	@c06Talent +20.@p
+7341	%s@nAlpha terminée.@p
+7342	%s@nBêta terminée.@p
+7343	@e@c06Objet utilisé : Source de soin !@c00@p
+7344	=
+7345	=
+7346	@s@e@c06%s :@n
+7347	=
+7348	=
+7349	@e@c06Objet utilisé : Don de la mer !@c00@p
+7352	@c06Toutes les capacités +5 !@p
+7353	@c10"Chaque jour est dur, mais@nfaisons de notre mieux !"@k@n
+7354	=
+7355	@e@c06Objet : Don de la nature !@c00@p
+7356	=
+7360	La date de sortie est...
+7361	@c05"Je vois... c'est donc ça ?"@p
+7365	=
+7366	L'équipe de dev d'une société
+7367	Un certain sous-traitant
+7368	Une certaine société secrète
+7369	Une certaine société "bidule"
+7370	@c00... Tous les développeurs sont@ncomme ça ?@p
+7371	@c00... Ça va aller ?@p
+7372	@c00... C'est normal, ce genre de@nchose ?@p
+7373	@c00... C'était la bonne décision ?@p
+7374	@c00... J'aurais dû les arrêter ?@p
+7375	@c00... Ils vont revenir entiers ?@p
+7376	@c00... Ça arrive souvent ?@p
+7377	@c00... Ils sont partis pour quoi ?@p
+7378	Ouaf !
+7379	Kaï !
+7380	Miaou !!
+7381	Tout doux, tout doux !
+7382	Grrrrrrr !
+7383	Ouaf ! Ouaf ouaf ouaf !
+7384	Ouin, ouin ouin ouin...
+7385	Kya, kya kya kya...
+7386	Nya nya, nya nya nya...
+7387	Mofu, mofumofu momofu...
+7388	Grrr, grrrrr...
+7389	Ouaf, ouaf ouaf ouaf...
+7390	dans une salle d'arcade du coin
+7391	dans le couloir de l'école
+7392	dans un port au magnifique@ncoucher de soleil
+7393	à l'infirmerie de l'école
+7394	aux vestiaires du gymnase au@ncrépuscule
+7395	devant le Tokyo Dome
+7396	à Shonan en été

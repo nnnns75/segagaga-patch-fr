@@ -1,0 +1,236 @@
+8499	Tu n'es pas prêt à tout pour@nfaire un grand jeu ?
+8500	C'était un mensonge, quand tu@ndisais ne jamais transiger@k@nsur les jeux ?
+8501	Les autres peuvent glander,@nmais pas toi ?
+8502	Tu accuses ton environnement@nparce que ton travail@k@nn'avance pas ?
+8503	Tu accuses la SGL parce que@nton travail@k@nn'avance pas ?
+8504	Tu accuses les autres parce@nque ton travail n'avance pas ?
+8505	Les fans de SEGA comptent sur@ntes efforts.
+8506	"C'est encore cette période@nde l'année..."
+8507	"Il neige ? Pas de quoi@ns'emballer..."
+8508	"Je me demande ce que je ferai@nà la même époque l'an prochain."
+8509	"Je dis la même chose chaque@nannée."
+8510	"Il y en a qui sortent vraiment@nun jour pareil..."
+8511	"J'ai acheté cinq jeux et je@nn'en ai même pas ouvert un."
+8512	"Cette année, ça n'a été que du@nboulot, hein..."
+8513	"Voir les autres s'amuser me@nrend amer."
+8514	"Attends, tu n'avais pas des@nprojets aujourd'hui ?"
+8515	".........@k@nNon, ça va... vraiment."
+8516	"Ah oui, le chauffage est coupé@nà partir d'après-demain jusqu'au@nNouvel An."
+8517	"Horaires de jour férié@naujourd'hui... et j'ai raté le@ndernier train."
+8518	"Tu bosses pendant le@nNouvel An ?"
+8519	"Je n'ai nulle part où aller."
+8520	"Je vais peut-être rentrer tôt@naujourd'hui."
+8521	"Je vais peut-être rentrer chez@nmoi ce soir, pour une fois."
+8522	"Je n'ai pas envie de sortir@naujourd'hui."
+8523	"Personne ne m'attend à la@nmaison, de toute façon..."
+8524	"Que faisais-je à la même époque@nl'an dernier, je me demande ?"
+8525	"Oh non, j'ai oublié de@nprogrammer l'enregistrement."
+8526	"Je vais peut-être aller à la@nsalle d'arcade..."
+8527	"Dehors, il n'y a que des@ncouples."
+8528	"Ça fait des années que je ne@nsuis pas sorti à Noël."
+8529	"Personne ne m'invitera de@ntoute façon."
+8530	Grand public
+8531	Superproduction
+8532	Comique
+8533	Hardcore
+8534	=
+8535	=
+8536	=
+8537	=
+8538	Aucun changement.
+8539	@s%s : aucun changement.@k@n
+8541	 en hausse @c00
+8543	 en baisse @c00
+8544	@s%stoutes les capacités%s@c00%s@k@n
+8545	=
+8547	=
+8548	=
+8549	@s%sToutes les capacités %s%s@c00@k@n
+8550	=
+8551	=
+8553	Aucun effet : en méforme.@p
+8554	Aucun effet : en voyage.@p
+8555	Aucun effet : sous le choc d'un@nchagrin d'amour.@p
+8556	Aucun effet : santé fragile.@p
+8557	Aucun effet.@p
+8558	@c00"%s !@n On donne tout !"@k@n
+8559	@e%s :@n
+8562	@c00"%!@nÉtudiez plus !"@k@n
+8563	@c00"%!@nTravaillez plus dur !!"@k@n
+8564	@c00"%!@nNe vous surmenez pas !"@k@n
+8565	@c00"%!@nEntendez-vous bien !"@k@n
+8566	@c00"%!@nMoe moe !!"@k@n
+8569	@e@c00"Tout le monde !
+8570	 Faites de votre mieux !!"@k
+8571	 On donne tout !"@k
+8572	 Étudiez plus !"@k
+8573	 Travaillez plus dur !"@k
+8574	@nPrenez soin de votre corps !!"@k
+8575	@nEntendez-vous mieux !!"@k
+8576	Moe moe !!"@k"Moe !"@k
+8578	Miser le charisme (-3) ?
+8579	@s@eA pour arrêter !@n
+8580	@e@c00Qui instruire ?@n
+8581	@s@c06Y pour instruire tout le monde.@c00
+8582	Bref, tout
+8591	Tout
+8592	Plafond de talent
+8597	Le joueur manque de charisme.
+8598	La commande est indisponible
+8599	sur ordre du directeur Cool
+8600	et ne peut pas être utilisée.
+8601	Cette équipe ne peut plus développer, donc
+8602	cette commande est inutilisable.
+8603	@e@c00Parler à qui ?@n
+8605	@e@c00À qui voulez-vous parler ?@nChoisissez un membre.@n
+8606	Si tu veux que je bosse...@nréfléchis un peu plus.@nSérieux... pfff...@k@n
+8607	Du boulot ? Non, la deadline,@nc'est demain, vois-tu. La@ndeadline.@pHein ? Je n'ai pas le temps pour@nautre chose.@k@n
+8608	Pardon ! J'ai presque fini ce@nRPG et après, je compte rentrer@nchez moi !@k@n
+8609	Je n'ai plus envie de rien. Je@nreste parce que si je rentre@nchez moi,@k@nje ne reviendrai jamais...@k@n
+8610	Besoin de quelque chose ? J'ai@ndes maquettes qui s'empilent,@nfaut que je les monte.@k@nNon, vraiment, des maquettes !@k@n
+8611	Ces temps-ci, j'ai l'impression@nqu'on se sert de moi. Débordé,@net personne ne le voit...@k@n
+8612	J'ai repoussé les corvées, donc@nj'ai du temps. Le planning ?@nBah, je verrai@k@nplus tard.@k@n
+8613	Pas l'envie, tu vois ?@nLe boulot ? N'avance pas.@nPas du tout...@k@n
+8614	Rien ne va.@nAh, le boulot ?@nÇa se fera avec de la chance.@k@n
+8615	Je n'aime pas être débordé, tu@nvois ? Surtout quand le boulot@nest ennuyeux. C'est pire.@k@n
+8616	Bon, je me débrouille.@nPas de gros problème.@nSi ça se passe bien...@k@nc'est une autre histoire.@k@n
+8617	Je dirais "couci-couça".@nIl y a des problèmes, mais on@ngère.@k@nTant bien que mal. Ouais.@k@n
+8618	On rigole bien ici, donc ça va.@nÇa se gâte quand les gens@narrêtent de rire, par contre.@k@n
+8619	Hmm... j'ai quelques soucis en@ntête en ce moment.@nMais ça va, vraiment !@k@nJe vais trouver !@k@n
+8620	Ça marche si bien que j'ai@noublié de rentrer ! Encore un@npeu et j'atteins mon quota.@k@n
+8621	Enfin un boulot qui m'épanouit.@nHein ? Un changement de design ?@k@nPas de problème, je m'en occupe.@k@n
+8622	J'ai plein de boulot en retard !@nBah, qu'on compte sur moi, c'est@nbien, alors je fonce !@k@n
+8623	Je tiens sans boisson énergie !@nGénial ou catastrophique ? Je ne@nsais pas trop...@k@nMais le boulot avance bien.@k@n
+8624	Mec, je suis en feu !@nPourquoi je me sens si bien ?@k@nOn continue les heures sup !@k@n
+8625	Je suis super motivé !@nJe peux tout gérer !@nC'est quoi, la suite ?@k@n
+8626	Waouh, bosser, c'est en fait...@nvraiment fun !!@nLaissez-moi tout faire !@k@n
+8627	Au fait, sympathiser avec les@nautres ne m'intéresse pas.@nJe vis à ma façon !@k@n
+8628	Au fait, je préfère fuir le réel@nque réconforter les autres.@nTuer des zombies, ma thérapie.@k@n
+8629	Au fait, je suis un peu le paria.@nIl paraît que croiser mon regard@npétrifie ou met enceinte...@k@n
+8630	Au fait, certains parlent tout@nseuls beaucoup trop fort.@nJe n'arrive pas à me concentrer,@k@nje pense faire une pause...@k@n
+8631	Au fait, l'ambiance ici est@nsuper tendue. Croiser un regard@nme fait battre le cœur.@k@n
+8632	Au fait, plus personne ne@nm'écoute. C'est déprimant.@nIls me détestent peut-être...@k@n
+8633	Au fait, ça fait trois jours que@nje n'ai parlé à personne. C'est@nnormal ? Franchement...@k@n
+8634	Au fait, j'ai perdu des amis.@nDes amis au boulot ? Ha !@k@nComme si j'en avais eu !@k@n
+8635	Au fait, personne ne m'aide.@nTout le monde est si froid@nici.@k@n
+8636	Au fait, je sais que le boulot@ncompte, mais...@nIl n'y a pas que ça,@k@nhein ?@k@n
+8637	Au fait, le boulot va bien.@nLes gens autour de moi sont@ncorrects aussi.@k@nRien de génial, rien de@nterrible.@k@n
+8638	Au fait, les relations comptent@nautant que le travail lui-même.@k@nJe le ressens vraiment ces@ntemps-ci.@k@n
+8639	Au fait, je ne pensais pas voir@ndes gens aussi talentueux.@nEt ils sont sympas, en plus.@k@n
+8640	Au fait, je me suis fait de@nnouveaux amis. C'est bien, des@ngens avec qui s'entendre.@k@n
+8641	Au fait, c'est rare de voir une@nsalle de dev aussi joyeuse et@npositive.@k@nC'est une de mes préférées.@k@n
+8642	Au fait, je n'ai jamais eu@nd'amis, mais ici, je crois que@nje pourrais m'en faire.@k@n
+8643	Au fait, l'équipe est vraiment@ngentille avec les nouveaux. Mon@nancienne équipe m'avait lâché,@k@nc'est bien mieux ici.@k@n
+8644	Au fait, tout le monde ici est@nsi gentil. Comme quoi, il ne@nfaut pas juger sur la mine.@k@n
+8645	Au fait, j'aime vraiment les@ngens avec qui je bosse. J'espère@ncontinuer à bosser avec eux.@k@n
+8646	Au fait, il y a tant de gens@ngéniaux ici. Il serait temps que@nje change d'attitude...@k@nouais.@k@n
+8647	Au fait, ce lieu de travail est@nle meilleur. C'est rare, un@nboulot où le travail et les gens@k@nsont tous deux épanouissants !@k@n
+8648	Je suis si fauché que je ne peux@nmême pas manger ce que j'aime...@nl'eau ne remplit pas@k@ntant que ça...@k@n
+8649	Je suis si fauché que je ne peux@nrien m'acheter... ah, ça me@ntue... livres, jeux,@k@ngadgets neufs...@k@n
+8650	Débordé, dormir au bureau,@npasse encore, mais ne pas avoir@nde quoi payer le trajet...@k@nc'est dur...@k@n
+8651	Fauché, comment survivre... ?@nQu'on nous garantisse au moins@nde quoi manger...@k@n
+8652	Je sais qu'on n'a pas le temps@nde jouer, mais baisser mon@nsalaire ?@k@nC'est cruel. Vraiment cruel.@k@n
+8653	Franchement, la vie est dure. Je@nm'en sors à peine...@k@nJ'espère vraiment qu'ils vont@naugmenter nos salaires...@k@n
+8654	Pour survivre, j'ai dû renoncer@nà ce truc... tu sais, celui-là.@nIl faut bien manger, après tout.@k@n
+8655	J'aimerais ne pas y croire,@nmais... la boîte va mal ?@k@nMon ancienne a pris le même@nchemin...@k@n
+8656	On ne me reconnaît pas ?@nC'est l'impression que donne ma@nfiche de paie...@k@nalors que je me donne à fond.@k@n
+8657	Je ne bosse peut-être pas assez.@nCe salaire se justifie, alors.@k@nJe vais dire que c'est une@nexpérience...@k@n
+8658	La vie, ça va.@nC'est dur partout, donc je ne@npeux pas vraiment@k@nme plaindre...@k@n
+8659	Si je suis payé pour le travail@nque je fais, je ne me plains@npas.@k@nBon, on peut toujours vouloir@nplus...@k@n
+8660	Franchement, ça faisait@nlongtemps que je n'avais pas eu@nun salaire normal.@k@nJe suis content : mon dernier@njob payait moitié moins.@k@n
+8661	Je n'ai jamais été aussi bien@npayé, je suis vraiment content.@nFaut continuer à tout donner !@k@n
+8662	Pour la première fois, j'ai@nl'impression de gagner quelque@nchose. Je continue à fond !@k@n
+8663	Je ne bosse même pas tant que@nça, et je suis payé autant ?@nFaut que je m'y mette !@k@n
+8664	Il y a un truc que je veux@nvraiment, tu vois ?@k@nAvec ce salaire, peut-être@nun jour...@k@n
+8665	L'argent, c'est bizarre, hein ?@nIl disparaît d'un coup...@nDu gaspillage ? Naaan@k@n
+8666	Franchement, je gagne beaucoup,@nmais pas le temps de le dépenser.@nÇa fait réfléchir...@k@nBon, je ne me plains pas.@k@n
+8667	Pour être honnête, même payé, je@nflambe tout tout de suite, alors@nça ne suffit jamais.@k@nLe boulot ? Oh, ça va.@k@n
+8668	Franchement, je n'avais jamais@nvu une fiche de paie pareille.@nJe vais devenir flemmard.@k@n
+8669	Au fait, on dirait qu'un autre@nstudio bosse sur un jeu@nsemblable.@k@nC'est pas un peu gênant ?@k
+8670	À propos, ce truc...@nOn est bons niveau droits ?@nPas mon problème, cela dit...@k
+8671	Ah oui, cette histoire... Ils@ndisent : "Pour utiliser notre@nperso, payez."@k@nQuelle plaie. @k
+8672	Il paraît que l'autre boîte a@nannulé son projet.@k@nIls quitteraient cette@nplateforme. @k
+8673	On ne voit plus beaucoup de@ngrosses bornes d'arcade.@nJ'aimerais en refaire une.@k
+8674	Au fait, cette fille est super@nmignonne, non ?@k@nTu sais, celle aux cheveux@nlongs...@nQuoi, c'est un mec ?!@k
+8675	Hé, ce jeu d'une autre boîte...@nil était soldé à genre 160 yens.@nAïe.@k
+8676	Il paraît que rien qu'utiliser@nle nom de cette voiture coûte@ncher.@k@nOn lui colle des cornes, peut-@nêtre ?@k
+8677	La rumeur dit que quelqu'un nous@nvise...@nJuste une rumeur, mais...@k@nDes assassins... enfin, ça doit@naller.@k
+8678	À propos... une rumeur...@nAttends, non ! Oublie ça !@k@n... Retrait... démission...@nNon vraiment, ce n'est rien.@k
+8679	Hé, il va bien, ce type ? Je ne@nl'ai pas vu depuis des lustres.@nQuoi ? Il est parti ? Ah... bon.@k
+8680	Le type parti récemment ?@nIl nous démolit sur son site.@nC'est quoi son problème ?@k
+8681	On dirait que l'économie plonge@nces temps-ci. Que va devenir@nnotre industrie... ?@k
+8682	Des licenciements partout...@nJe suis tranquille, hein ?@n... Hein ?!@k
+8683	Pendant la bulle, les primes@npleuvaient de partout...@nça me manque un peu.@k
+8684	De nos jours, c'est presque@nimpossible d'avoir de gros@nbudgets...
+8685	Ce projet sera-t-il vraiment@nterminé... ?@k
+8686	Ces temps-ci, je ne me sens pas@nbien. Je ne dors pas la nuit.@nC'est juste moi ?@k
+8687	Je me sens mou ces temps-ci.@nJe devrais peut-être voir un@nmédecin...@k
+8688	Maintenant que j'y pense, je ne@njoue plus trop aux jeux.@nJe vieillis peut-être.@k
+8689	J'ai pris du poids, peut-être ?@nJe ne bouge pas beaucoup ces@ntemps-ci.@k
+8690	La prochaine séance de doublage,@nprévenez-moi, s'il vous plaît !@k@nJe veux y être, moi aussi !@k
+8691	L'autre jour, j'ai bu un verre@navec quelqu'un du métier, et@nfranchement, chez lui,@k@nce n'est pas très différent@nd'ici.@k
+8692	Maintenant que tu le dis, ce@nprojet n'a pas de prime, hein...@k
+8693	Bizarre... j'ai l'impression de@ntrop manger, mais en fait, je@nmaigris...@k
+8694	S'il y avait juste quelques@nboutiques de plus près du@nbureau, ce serait parfait.@k
+8695	Alors, cette nouvelle console...@nC'est quoi l'histoire,@nje me demande...@k
+8696	Au final, le matériel ne peut@npeut-être pas être rentable.@nMais il fait tant rêver...@k
+8697	Akihabara a tant de boutiques,@nmais je croise toujours@nquelqu'un que je connais !@k@nBizarre, non ?@k@n
+8698	Crois-le ou non, je faisais des@ndoujinshi, autrefois...@k
+8699	N-Non, c'est pas bizarre ni@nrien ! En fait, je ne suis@njamais allé au Comiket...@k@njuré !@k
+8700	Ce jeu ne va pas avoir son@nanime ?@k
+8701	Ils ne font pas une suite à@nce jeu ?@k
+8702	@c06"Le développement est bloqué@nfaute de personnel.@k@nAgissez immédiatement, svp !"@p
+8703	@c06"Comme vous voyez, il nous faut@nd'urgence du monde ! À l'aide !"@p
+8704	@c06"S'il vous plaît !@nFaites quelque chose !"@p
+8705	@c06"En pause..."@p
+8706	@c06"Développement suspendu."@p
+8707	@c06"Ah... tranquille..."@p
+8708	@c06"Vivement la reprise."@p
+8709	@c06"Ne rien faire, c'est@nétonnamment ennuyeux."@p
+8710	@c06"Le jeu va vraiment être@nannulé ?"@p
+8711	@c06"La date de sortie du jeu a@ndisparu du magazine."@p
+8725	Nouvel employé charismatique
+8727	@c00Utiliser sur qui ?@n
+8728	Utiliser %s ?
+8729	@c00J'ai fait boire à %s@nde la @c02polyvitamine E.@p
+8730	@c00Oh !@k@nOn dirait un peu plus@nd'énergie !@n
+8731	@c00J'ai donné à %s@nune @c02figurine de jolie fille.@p
+8732	@c00Oh !@k@nOn dirait que ça l'intéresse !@n
+8733	@c00Oups !@k@nÇa ne passe pas vraiment !@n
+8734	@c00J'ai donné un @c02numéro de fille@n@c00à %s.@p
+8735	@c00Oups !@k@nMal interprété !@n
+8736	@c00J'ai donné un @c02ticket-repas@n@c00à %s.@p
+8737	@c00Oh !@k@nC'est vraiment d'accord ?!@n
+8738	@c00Oups !@k@nÇa n'a pas l'air de plaire !@n
+8739	@c00J'ai donné du @c02pain du génie@n@c00à %s.@p
+8740	@c00Oh !@k@nÇa marche !@n
+8741	@c00J'ai donné un @c02pain oméga-3@n@c00à %s.@p
+8742	@c00Oh !@k@nÇa marche bien !@n
+8743	@c00J'ai donné de l'@c02Unkel@n@c00à %s.@p
+8744	@c00J'ai donné de l'@c02Unkel Star@n@c00à %s.@p
+8745	@c00Oh !@k@nÇa marche, ça marche !@n
+8746	@c00J'ai donné un @c02bonbon amitié@n@c00à %s.@p
+8747	@c00Oh !@k@nC'est apaisé !@n
+8748	@c00J'ai donné de l'@c02extrait de@npassion@c00 à %s.@p
+8749	@c00Oh !@k@nSon regard a changé !@n
+8750	@c00Complet : le bon d'hébergement@nest inutilisable.@nRéessayez un autre jour.@p
+8751	@c00Complet : le bon de voyage@nest inutilisable.@nRéessayez un autre jour.@p
+8752	@c00La Source de soin est bondée@naujourd'hui : inutilisable.@nRéessayez un autre jour.@p
+8753	@c00Le Don de la mer est bondé@naujourd'hui : inutilisable.@nRéessayez un autre jour.@p
+8754	@c00Le Don de la nature est bondé@naujourd'hui : inutilisable.@nRéessayez un autre jour.@p
+8755	=
+8756	Aucun objet
+8759	Plus aucun investissement possible.
+8760	@e@c00Haut/Bas : montant,@npuis A pour valider.
+8761	Budget actuel : %s
+8762	État : %s
+8763	Investissement : %s
+8764	Ressources après :
+8765	=
+8766	État après : %s
+8768	Investir dans les ressources.
+8769	Valider : A  Refuser : B
+8770	@e@c00Haut/Bas : choisir@nA : valider.
+8772	Détails de la promo : %s
+8773	Dépense requise : %s
+8774	Objectif : %s

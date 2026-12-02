@@ -1,0 +1,220 @@
+500	Directeur
+501	Graphiste
+502	Programmeur
+505	@c04Me dis pas que les produits@ndérivés te suffisent !
+506	@c04Bonus de précommande !
+507	@c04Réservé aux 100 premiers@nclients !
+508	@c04À quoi bon collectionner ?!
+509	@c04T'es pas un peu vieux pour ça ?!
+510	@c04Sors un peu de temps en temps !
+511	@c04Tu ne vas qu'à Akihabara ?!
+512	@c04Change de vêtements, parfois !
+513	@c04Prends pas ces yeux pétillants !
+514	@c04Arrête de rayonner comme ça !
+515	@c04Fais pas la queue la veille !
+516	@c04Arrête de me bousculer@ndans la rue !
+517	@c04T'excite pas pour un bento@nfait maison !
+518	@c04T'as de bonnes notes, et alors !@nGrandis un peu !?!
+519	@c07C'est moi, l'original.
+520	@c07Me copie pas.
+521	@c07L'avenir, c'est le réseau !
+522	@c07Je ne suis pas l'ennemi !
+523	@c07Aie pas peur de ma tête !
+524	@c07C'est si grave d'avoir les@ncheveux longs ?!
+525	@c07Débarquer sans prévenir,@nc'est la règle !
+526	@c07Une bonne idée se vend toute@nseule !
+527	@c07Tu n'apprécies pas mon style ?!
+528	@c07Mon jeu est pour ceux qui@ncomprennent, et personne d'autre@n!
+529	@c07Le créateur, c'est moi, zut !
+530	@c07Rien qu'avec le son, ça marche@nà merveille !
+531	@c07Désormais, on vise le monde@nentier !
+532	@c07L'époque où une idée suffisait@nà vendre est finie !
+533	@c07Dépense plus en marketing@nqu'en production !
+534	@c07Fais-le en six mois !
+535	@c07Mets-y plus de filles !
+536	@c07Ça ne va pas du tout !
+537	@c07Recommence !
+538	@c07Apporte-moi le document de@nconception !
+539	@c07Apporte-moi une idée rentable !
+540	@c07Tu peux pas faire moins cher ?
+541	@c07Il n'y a pas assez de contenu !
+542	@c12Que crois-tu pouvoir me dire ?
+543	@c12Tu crois vraiment pouvoir@nme vaincre ?
+544	@c12Ne gaspille pas ta salive.
+545	@c12Les enfants devraient rester@njouer à la maison.
+546	@c12Le terrain n'est pas une place@npour les enfants.
+547	@c12Tu parles bien fort pour@nquelqu'un d'aussi petit.
+548	@c12Rêver exige du vrai talent.
+549	@c12Que crois-tu comprendre ?
+550	@c12Tes paroles n'engagent à rien.
+551	@c12As-tu seulement de vraies@ndifficultés ?
+552	@c12Un enfant ne pourra jamais@nfaire un jeu.
+553	@c12Tu ne comprends toujours pas ?!
+554	@c12Le monde a besoin de moi !
+555	@c12Les jeux ne peuvent contenir@nma grandeur !
+556	@c12Tu ne comprends vraiment pas@nma vision ?!
+557	@c12Tous s'inclineront devant moi !
+558	@c12Sois reconnaissant d'être sous@nmon règne !
+559	@c12La voie que je trace ne connaît@npas l'erreur !
+560	@c12Vénère-moi ! Loue-moi !
+561	@c12C'est moi qui te guiderai !
+562	@c12Je n'ai rien à dire aux@nincompétents !
+563	@c12Abandonne-toi à moi !
+564	@c12L'humanité a besoin de moi !
+565	@c12Je sauverai le monde !
+566	@c12Je sauverai l'humanité !
+567	@c12L'industrie du jeu est au bord@nde la destruction !
+568	@c12Je suis un enfant qui fuit la@nréalité en jouant !
+569	@c12Il n'y a aucun espoir dans@nles jeux !
+570	@c12400 000 exemplaires, ça ne@nsuffit pas !
+571	Remarque dure
+572	Pique cinglante
+573	Mot tabou
+574	Avis polémique
+575	Phrase qui tue
+576	@c06Les oreilles et griffes de chat@nsont invincibles !
+577	@c06La version étrangère a des@ndessins affreux !
+578	@c06Ne provoque pas une autre@ntragédie !
+579	@c06On va les avoir !
+580	@c06Super ! T'es de bonne humeur !
+581	@c06On dirait que tu prépares un@ntruc intéressant.
+582	@c06Samba de Amigo !
+583	@c06N'oublie pas d'acheter les@nmaracas, aussi !
+584	@c06N'oublie pas le tambourin,@naussi !
+585	=
+586	@c06Os ! Os ! Os !
+587	@c06Watanabe, ça va ?
+588	@c06Bambou ! Bambou ! Bambou !
+589	@c06Mme Omizo, ça va ?
+590	@c06Banane ! Banane ! Banane !
+591	@c06À l'aide !
+592	@c06Bats-toi pour moi !
+593	@c06Ose pas dire que ma tête fait@npeur !
+594	@c06Non, non et non.
+595	@c06Je déteste les types comme toi.
+596	@c06Reste loin de moi !
+597	@c06Plouf plouf !
+598	@c06Splish splash !
+599	@c06Salue aussi la manette de@npêche !
+600	@c06Cours, cours !@nFuis vite !
+601	@c06Je veux manger un onigiri...
+602	@c06La trousse qui court !
+603	@c06Verrouillage !
+604	@c06Le laisse pas filer, ce type...
+605	@c06Kusunoki-san, ça va bien ?
+606	@c06Pressons, pressons !
+607	@c06Suspension pour la santé !
+608	@c06Ça va bien, Oe-san ?
+609	=
+610	=
+611	=
+612	@c06(Joyeux Noël !)
+613	=
+614	=
+615	Je vais continuer !
+616	J'ai pas sommeil !
+617	J'ai pas faim du tout !
+618	Je suis pas fatigué !
+619	Je peux continuer !
+620	Je pleurerai pas !
+621	Je me plaindrai pas !
+622	Ça va ! Je peux y arriver !
+623	Je dois le faire !
+624	Ça doit être moi !
+625	C'est moi, le héros !
+626	J'ai pas perdu !
+627	Je vais gagner !
+628	Je suis fort !
+629	Brûle !
+630	Deux heures avant la deadline !
+631	On manque de GD-ROM !
+632	La machine est en panne !
+633	Je suis surmené !
+634	On est sur le fil !
+635	C'est juste !
+636	C'était pas ce qu'on avait dit !
+637	On m'avait rien dit !
+638	Pas de salaire qui tombe !
+639	Changement de design juste@navant la deadline !
+640	Le budget n'a pas@naugmenté !
+641	C'en est trop !
+642	On repousse les limites !
+643	Waouh !
+644	Ça n'a pas été révisé ?
+645	Tu vas pas avoir d'ennuis ?
+646	Vous en avez bien discuté ?
+647	Ce sera fini quand ?
+648	Les bugs sont corrigés ?
+649	Tu te méprends !
+650	Tu l'as échangé, hein ?!
+651	Qu'est devenu l'original ?!
+652	C'est pas comme dans le@nmagazine !
+653	C'est pas comme sur la@nphoto !
+654	C'était pas censé arriver !
+655	Vas-y !
+656	Fonce !
+657	=
+658	C'est trop moe !
+659	Oh ! Génial !
+660	Je suis complètement fan !
+661	Là-bas, c'est un ***** !
+662	Hérisson !
+663	C'est un duel !
+664	Fini ! Une petite sieste !
+665	Je le prends !
+666	@c08Tais-toi, maintenant.
+667	@c08J'en ai assez de tes excuses.
+668	@c08Sois clair !
+669	@c08Moins de blabla, plus d'action !
+670	@c08Approche pas !
+671	@c08Va là-bas !
+672	@c08Tu gênes.
+673	@c08Te méprends pas.
+674	@c08Qu'est-ce que tu regardes ?!
+704	@c00Je ne peux plus bouger !@p
+705	@c02Hahaha !@nToi aussi, tu vas laguer !@p@c00Z-Zut...@p@c08Hé, quoi de neuf ?@p@c00Oh... mon téléphone...@nJ'ai appelé par erreur.@p@c08Tu fais quoi ?@nJ'arrive tout de suite !@p@c00Mince, ça a coupé...@p
+706	@c02Pfhahaha ! Qu'est-ce qu'il y a ?@nDéjà épuisé ?@p... Hmm ? Qui est là ?!@p@c08Eh bien, tu as vraiment du mal.@p@c00Oh, c'est toi...@nArrête de rire et aide-moi !@p@c08Ooh, c'est vraiment trop@npathétique. Mais j'aime bien@nton culot. Plus que les types@k@nqui ne savent pas se maîtriser,@nen tout cas.@p@c02Qui est-ce ?!@nJe vais t'éliminer, toi aussi !@p@c08Vraiment ? Je me demande.@p@a33@c08Au fait, je t'ai overclocké,@ntu devrais avoir assez de@nvitesse de calcul, maintenant.@p@c00Oui ! Je peux bouger !@p
+809	@b01051@c00Tant de monde...@nils viennent d'où, tous ??@p@b0199
+810	@c06Bienvenue au Comiket, la fête@ndes fanatiques !@p@c05"Comike", "Comiket" et "Comic@nMarket" sont des marques@ndéposées de Yugen Kaisha@k@nComiket.@pLes entreprises, logos et noms@nde produits présentés dans ce@nlogiciel le sont avec l'accord@k@nécrit de leurs propriétaires@nrespectifs.@p@c06Selon le règlement, les objets@ndangereux comme les armes et@narmures sont interdits.@p@c05Tous les objets sont déposés !@p@c06Ils vous seront rendus à la@nsortie.@p
+811	@c05Ce repaire n'apparaît que deux@nfois par an.@pDes passionnés de tout le Japon@nse réunissent dans cette@n"oasis spirituelle"@k@npour soutenir l'industrie otaku.@pComme vous le voyez, l'endroit@ngrouille de fanatiques@nassoiffés de sang.@k@nIls ont la fièvre acheteuse.@pPourtant, certains ont un talent@nqui rivalise avec celui des@ndéveloppeurs professionnels.@pCes gens n'apparaissent@nnulle part ailleurs.@pTâchez d'en recruter !@pDans ce donjon, appuyez sur le@n@c06bouton Y@c05 pour battre en@nretraite, ou revenez à l'entrée@k@npour partir.@p
+812	@c05Partir ?@n@l@c00  Non@n  Oui@p
+813	@c06Dans ce cas, je vous rends@nvos affaires.@p
+814	@c06Hé, ne double pas !@p
+815	@c13Oh, comme j'ai attendu ce@njour...@p
+816	@c06J'ai bien fait de suivre mon@ninstinct !@pCe type va percer !@p
+817	@c13Hé ! J'étais là avant !@p
+818	@c06La queue, c'est le top !@p
+819	@c06Ce stand est pas mal, hein ?@p
+820	@c13C'est de nouveau la saison !@p
+821	@c13Eh bien, on peut dire que je@nsuis plutôt avant-gardiste, hein@n?@p
+822	@c06Cette énergie ! C'est génial,@nnon ??@p
+823	@c13L'été, il fait chaud ; l'hiver,@nfroid ! C'est du bon sens !@p
+824	@c06Fais gaffe, quand même.@nLes "FROID" et "CHAUD" des@ndistributeurs sont trompeurs...@p
+825	@c13Bon sang, déjà 256 livres ?@pFaut que je passe au service@nde livraison.@p
+826	@c06C'est comme vivre ma passion !@p
+827	@c13Il me reste des stands à voir !@pVite !@p
+828	@c06Moe moe...@p
+829	@c13J'ai lâché mon propre stand pour@nvenir ici !@p
+830	@c06Ooh, j'ai trop hâte !@nJe vais le lire tout de suite !@p
+831	@c13Ahh ! Mon porte-monnaie@ns'allège à vue d'œil...@p
+832	@b01077@c00... Waouh ! C'est toi qui as@nfait ce doujin ?@p@bm001@c13Hein ? Oui, c'est ça.@p@b01087@bm101@c00Ça... t'intéresserait, le@ndéveloppement de jeux ?@p@bm001@c13Euh ? Peut-être... ?@p@b01097@bm101@c00Si ça te dit, tu rejoindrais@nmon équipe ?@p@bm001@c13D'accord.@p@b01107@bm101@c00Vraiment ?! Merci !@p@bm001@c13Si tu me bats, bien sûr.@p@b01067@bm101@c00Hein ?@p@b0199
+833	@c13Si tu veux de moi, je serai@nravi d'aider.@p@c00Merci ! Alors, à bientôt !@p
+834	@c00Ça... c'est vraiment réussi !@p@c13Hmm ? Bien sûr que oui.@p@c00Si ça te dit, tu pourrais@nm'aider dans mon travail ?@p@c13Mon œuvre n'est pas si@nsuperficielle qu'on l'apprécie@nau premier coup d'œil.@pSi tu veux juger mon travail...@k@nVoyons, il faudrait venir au@nComiket et le voir au moins@n@c05trois fois@c13.@p
+835	@c13Moi-même, je n'ai pas encore@ntout vu...@p
+836	@c13Oh... c'est toi. Encore là ?@p@c00Oui. Encore là.@p@c13Alors... tu penses quoi de mon@ntravail ?@p@c00C'est le meilleur !@nJamais je n'oublierai le choc@nde la première fois !@p@c13V-Vraiment ?@p@c00Je dirais même que c'est encore@nmieux depuis...@p@c13Héhé, merci.@pDis... si l'offre tient@ntoujours, je pourrais t'aider@ndans ton travail ?@p@c00C'est moi qui devrais le@ndemander ! Bienvenue !@p
+837	@c00Euh...@p@c06Quoi ? T'es un fan ?@p@c00Non, non, ce n'est pas ça.@p@c06Alors je n'ai rien à te dire.@nDégage !@p@c00Hein ?! Attends ! Attends une@nseconde !@p@c06Quoi encore ? Dis ce que tu@nveux.@p@c00Travaillons ensemble !@p@c06Comment bosser avec quelqu'un@nqui n'est même pas fan ?@p@c00Je viens de devenir ton fan !@pC'est pour ça que je veux@ntravailler avec toi !@p@c06Tu peux le prouver ?@p@c00Le prouver ?@p@c06Pour acheter mon œuvre, il te@nfaut un @c05ticket@c06.@pSi t'as un ticket, je te@nreconnaîtrai comme fan.@p@c00Un ticket...@p
+838	@c06Je ne peux toujours pas te@nreconnaître comme fan...@p
+839	@c06Bon, je ne veux pas rater mon@nvol retour, alors il est temps@nd'y aller !@pAh oui ! Tu veux ça ?@pC'est un @c05ticket@c06 pour acheter@nle doujin de quelqu'un, mais@nj'en ai déjà dix.@p@c00Oh, merci.@p@c06Salut !@p
+840	@c00Euh...@p@c06Oh ! T'as le ticket, hein !@p@c00Ben, oui...@p@c06Tu es forcément un de mes fans !@nMe voilà convaincu !@p@c00Ben, oui...@nalors, tu bosses avec moi ?@p@c06D'accord, je te prête ma force.@p@c00Merci !@p
+841	@c06Les plus faibles que moi ne@nm'intéressent pas.@nDégage.@p@c00A-Attends, attends une seconde !@nTu n'es pas n'importe qui,@nhein ?@pTa présence parle pour toi !@p@c06Les faibles ne m'intéressent@npas. Si tu veux me parler,@nprouve ta force.@p@c00C-Comment... ?@p@c06Abats tous les obstacles devant@ntoi.@p
+842	@c06Abats tous les obstacles devant@ntoi.@p
+843	@c06J'ai vu ta force.@p@c00Alors ? Je vaux combien ?@p@c06Plus fort que prévu.@nCette fois, c'est moi qui@ndemande.@pTu me trouves comment ?@p@c00Rien qu'à te voir, j'ai su que@ntu n'étais pas n'importe@nqui...@p@c06Hmm. Bon, c'est un début.@pTu comprendras vite à quel@npoint je suis génial.@p@c00Ha...@p@c06Bon, j'y vais.@p@c00Euh, attends...@p
+844	@c00Bonjour.@p@c06Ah ! Quelqu'un !@nQuelqu'un est venu !@k@nJe suis si content...@pDepuis qu'on m'a placé à côté@nd'un club populaire par@nerreur...@pPeu de gens passent, comparé@naux autres...@p
+845	@c06Bonjour, je suis Root, du club@nde rétro-gaming Ryusendo.@pPfff, d'ici, les gens ont l'air@nde déchets.@p@c00W-Waouh, c'est intense...@p@c06Chérir l'ancien, apprendre le@nneuf !@pLa vraie essence du jeu est@ndans les jeux rétro !@p@c00Je vois...@p@c06Vas-y, teste-la sur moi !@pBURN UP AND DIE !@p
+846	@c06Oh ! Près de toi, je sens que@nje pourrais faire un bon vieux@njeu à l'ancienne.@pVa voir aussi le site@n"Game Museum" !@p
+847	@c06Buenas tardes !@nViva !@nOtaku amigos !@p@c06Je suis Mindanao.@p@c00Oh ! Le célèbre !@nMais... pourquoi tu parles@ncomme ça ?@p@c06Héhéhé, on m'a dit que je@npouvais écrire mes répliques,@net voilà le résultat !@pMais t'en fais pas,@nsenorita !@p
+848	@c06Uno ! Cerveza ! Tu m'as eu !@pD'accord, je rejoins ton équipe.@pEt n'oublie pas de visiter mon@nsite, MINDY-POWER !@p
+849	@b38016@c06Buenos dias ! Otaku amigos !@nIci Toshio Okada.@p@b01081@c00Ah, bonjour.@p@b01011@b38016@c06Le mois dernier, au salon de@nTokyo, quelqu'un m'a pris en@nphoto dans la cohue, et je@k@nn'imaginais pas qu'elle@nservirait à ça...@p@b01081@c00Ah bon ?@p@b38016@c06Allez voir aussi les@n"Future Toys" !@pAu fait, les monorails, c'est@nvraiment génial.@p@b0199@b3899
+850	@b37016@c06Buenas noches ! Otaku amigos !@nIci Shunichi Karasawa.@p@b01081@c00Ah, bonjour.@nMerci encore pour le yakiniku@nl'autre jour.@p@b37016@c06C'est pas ta réplique, ça...@p@b01011@c00Oui, je sais...@p@b01081Mais apparemment, il n'y avait@npas d'autre endroit où la@nmettre.@pMes amitiés à votre femme@naussi.@p@b37016@c06"Uramono no Kami-sama" vous@nsalue !@p@b3799@b0199
+877	PD:%d
+907	=

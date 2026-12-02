@@ -1,0 +1,211 @@
+1	=
+141	@n@c05Je peux attraper un gros ours,@nmaintenant !@c00@k
+503	@c04Arrête avec ton moe !
+504	@c04Arrête de parler@nd'amour et de haine !
+901	=
+902	=
+903	=
+916	=
+917	=
+928	=
+929	=
+951	=
+972	=
+973	=
+1269	=
+1622	=
+1623	=
+1624	=
+1626	=
+1627	=
+1628	=
+1630	=
+1631	=
+1632	=
+1658	=
+1735	=
+1737	=
+1738	=
+1740	=
+1742	=
+1744	=
+1745	=
+1747	=
+1749	=
+1750	=
+1752	=
+1753	=
+1755	=
+1757	=
+1759	=
+1761	=
+1762	=
+1764	=
+1766	=
+1768	=
+1770	=
+1772	=
+1774	=
+1775	=
+1777	=
+1779	=
+1780	=
+1782	=
+1784	=
+1786	=
+1788	=
+1789	=
+1792	=
+1794	=
+1796	=
+1798	=
+1800	=
+1802	=
+1811	=
+1824	=
+1828	=
+1832	=
+1836	=
+1838	=
+1842	=
+1846	=
+1852	=
+1856	=
+2253	=
+2254	=
+2255	=
+2256	=
+2257	=
+2258	=
+2259	=
+2310	@c04Dans cette pièce, il y a des@nendroits aux drapeaux visibles.@k@nIls peuvent aider si tu es@nperdu.@p
+2311	@c06@a08Guhhh...@p@b01012@a09@c00Qu'est-ce qui ne va pas ?@p@bm001@c06@a09Guhhh... j'ai trop sommeil !@p@b0199
+2315	@b01011@c00Euh...@p@b06017@c06Quoi ?! T'es qui, toi ?!@p@b0600@b01011@c00Je voulais parler...@p@b0100@b06017@c06Pas le temps de parler ! Reviens@nplus tard !@p@b0699@b01071@c00Q-Quoi ?!@p@b0199
+2316	@b06017@c06@v0500Ugh... ça faisait longtemps que@nje n'avais pas eu les idées@nclaires.@nJe te dois une fière chandelle.@p@b01111@c00@v0501Pas de problème... euh...@nJe cherche à voir le chef@nprogrammeur.@p@bm001@v-1@b06017@c06Le chef ? Il est au fond...@nmais tu ferais mieux d'éviter.@p@c06Il est trop atteint...@nil a renoncé à être humain...@p@b0600@b01071@c00P-Pourquoi ?@p@bm001@b06017@c06Le costume de mascotte...@p@b01061@a16@c00Hein ?@p@b0199@b0699
+2317	@m02@b06017@c06Il y avait un événement pour un@ncertain jeu.@pMalgré le manque de personnel,@nles chefs ont dû y participer.@p@b0699
+2320	@c06Après 17 coups de...@p@a20DD KICK...@pune attaque capable de tuer@nune vache, le chef est devenu...@nça.@p
+2321	@b06017@c06Depuis, le chef ne parle plus à@npersonne, pas même à l'équipe@ngraphique d'à côté.@pBah, peu importe.@nOn fait les choses à notre façon@nmaintenant.@p@m04@b01092@c00C-Ce n'est pas bien !@p@b06017@c06Pourquoi ?@p@b0600@b01092@c00Parce que je dois faire un jeu@navec tout le monde ici !@nUn jeu qui émeuve les gens !@p@b06017@c06J'aime ta détermination,@nle bleu... essaie toujours.@p@b01021@c00@m00OUI !@p@b0699@b0199
+2322	@c06Belle détermination, le bleu...@nessaie toujours.@p
+2323	@b06017@c06@v0502Encore toi.@nTiens-toi loin du chef.@p@b01092@c00@v0503Mais... laisser les choses@ncomme ça, ce n'est pas bien !@p@b0100@b0600@v-1@b06017@c06On n'y peut rien...@p@b0600@b01011@c00Alors dites-moi juste une chose.@nC'est quoi, un Drapeau d'or ?@p@b0199@b06017@c06@a16C-Comment tu sais ça ?@p@b0600
+2327	@c06Garde tes remerciements pour@nquand tu auras convaincu les@ngraphistes. Bonne chance, bleu.@p
+2328	@b06017@c06Alors tu as eu le Drapeau d'or ?@nFaire confiance à un gamin...@nje n'ai peut-être pas encore@k@nretrouvé mes esprits.@p@b01081@c00Euh... je voulais vous demander@nquelque chose.@pLe chef, c'est du personnel en@nvrac ?@p@b0100@b06017@c06Ha, tu connais ce jargon ?@p@c06Oui, c'en est.@nMais moi aussi.@p@b0600@b01011@c00C'est impossible, vous faites@nde super jeux !@p@b0100
+2331	@c06@v0506C'est là que programmeurs et@ngraphistes se sont affrontés.@pNous voulions la perfection ;@neux, faire au mieux dans les@nlimites.@p@c06@v0507Personne n'avait tort, mais la@ndeadline approchait.@pAu final, le chef a cédé à la@npression de la direction et des@ngraphistes.@pMais c'était le pire des choix.@p@v-1@c06@v0508Il y a eu un accident pendant@nle test public.@nUn bug en était la cause.@p@b06017@c06On nous a montrés du doigt.@nCertains ont dit qu'obsédés,@non avait négligé la base.@p@v-1@c06@v0509Le chef ne s'est pas défendu,@nrien.@nJ'ai suivi son exemple.@p@m00
+2333	@c06Grâce à toi, cette salle de dev@nva peut-être renaître.@p
+2334	@b01081@c00E-Euh, vous êtes le chef@nprogrammeur ?@p@b0199@b07017@c01@a08Grrrrr...@p@b0799
+2335	@b01111@c00J-Je viens pour le projet@nSegagaga...@p@b0199@b07017@c01@a09Grrraaaagh.. !@p@a09@b0799
+2336	@b01081@c00Euh, euh, euh...@p@b0100@b07017@c01@a09Grr... Dra-Drapeau d'or...@p@b0700@b01072@c00Iiih !@p@b07017@c01@a09D-D-Drapeau... gyagyagyaaa !!@p@a09@b0199@b0799
+2339	@b02051@c08Oui, c'est du personnel qui a@nperdu la confiance ou eu des@nproblèmes au travail.@pMême s'ils retrouvent la raison,@nils ne servent plus à rien.@nMieux vaut les laisser@k@ntranquilles.@p@b0200@b01087@c00N-Non, je ne peux pas faire ça !@p@b02051@c08@v0518Tu te prends pour un sauveur ?@nNous avons un énorme défi :@k@natteindre 100{ du marché.@p@c08@v0519Même avec le meilleur personnel,@nc'est un objectif incertain.@p@v-1@c08@v0520Entraîner des gens dans un rêve@nimpossible par pitié, tu vois@nà quel point@k@nc'est cruel ?@p@b0100@b0200@b01096@c00@v0521M-Mais ces gens... un jour, ils@nsont venus ici faire des jeux@ngéniaux, comme moi.@p@c00@v0522Alors au fond, je crois qu'ils@nattendent de réessayer !@p@b0100@b02051@c08@v0523... Bon, fais comme tu veux.@nMais ne m'entraîne pas avec toi.@p@b0299@b01017@c00@m00@v0524... Je vais le faire !@nJe vais te montrer !@p@b0199@v-1
+2340	@b07017@c01@a09G-G-G-Gyaah ! D-Drapeau d'or,@nd'or, f-f-flottant...@p@b01091@c00Je vous en prie !@nRéveillez-vous !@p@b0799@b0199
+2341	@b07017@c01C'est toi qui m'appelais dans@nmes rêves ? Je ne pensais pas@nque ce serait un gamin...@p@b01011@c00Vos rêves ?@p@b07017@c01Ta voix m'a atteint, alors que@nj'avais perdu mon âme...@pTu pourrais peut-être le@nramener, lui aussi...@p@b01011@c00Lui... ?@p@b07017@c01Le chef graphiste.@nC'était mon meilleur ami.@p@a17@b0199@b0799
+2342	@b01072@c00Votre meilleur ami... !@p@b0100@b07017@c01Hmpf... c'est parce qu'on était@namis qu'on ne cédait pas sur@ncertaines choses...@p@b01011@c00.........@p@m03@bm001@c01... J'ai un service à demander.@nComme tu m'as aidé à retrouver@nla raison, aide-le aussi...@p@c01Autrefois, j'ai suivi la voie du@ndéveloppement le cœur pur,@ncomme toi.@k@nJe veux te faire confiance.@p@bm101@c00Je comprends.@p@bm001@c01Va à la porte d'à côté.@n@c05(Le mur d'une autre@ncouleur.)@p@c01Utilise le Drapeau d'or.@n@c05(Appuie sur A)@p@c01Mais fais attention.@pLes miasmes s'épaississent.@nBeaucoup y ont perdu la raison.@p@b0199@b0799@a13@c05@m00Un drapeau a germé !@p
+2344	@c05@xa@na utilisé le Drapeau d'or !@p
+2346	@c08Cette fumée... que faire ?@p@c00Et si on allumait le ventilo ?@nAttends, j'essaie.@p
+2347	@b02041@c08Hé ! Où tu vas ?!@p@b01087@c00P-Pardon...@p@b0199@b0299
+2349	@b02051@c08Bon, j'ai mon propre travail.@nFais de ton mieux pour prendre@nla salle de dev.@p@b0299@b01017@c00La prendre ? C'est radical...@pElle est pressée, qu'est-ce@nqu'elle mijote ?@p@b0199@a13@c05Un drapeau a germé dans un@nbruit !@p
+2353	@c06Enfin quelqu'un qui comprend le@n"moe" !@pSauve aussi le Labo C,@nje t'en prie !@p
+2354	@c02Quoi ?! Tu dis que je ne peux@npas mettre mon superbe@ngraphisme ?!@p@c06M-Mais une poubelle à 200 000@npolygones, c'est trop !@pPas assez de RAM, ça va ramer !@nDes polys à 64, ça ne suffirait@npas ?@p@c02On s'en fiche que ça rame !@nC'est TOI qui vas disparaître !@p@c06Uwaaah !!@p@c06À-À l'aide... gyaah !!@p@c02Tss, tss...@nvoilà ce qui arrive quand on me@ndéfie...@p@c05Du personnel a disparu !@p
+2355	@b08017@c02T'es qui, toi ?!@p@b01041@c00C'est horrible !@nEffacer du personnel comme ça !@p@b0100@c02Hein ? Tu te plains du manque@nde mémoire ?@pC'est quoi, ces sottises ?@pOu tu comptes voler de la@nmémoire aux programmeurs ?@p@b01071@c00J-Jamais je ne ferais ça !@p@b01041@c00Pourquoi ne pas essayer de faire@nun jeu ensemble ?!@p@b0100@b08017@c02Ensemble ? ENSEMBLE ?!@nQuel jeu on peut faire comme@nça ?@p@a17@b0800
+2361	@b08017@c02Je vois...@nJe lui ai fait quelque chose de@nterrible...@pMême si c'était sur ordre du@ndirecteur...@pJe l'ai forcé à porter le@ncostume de mascotte.@p@b01011@c00Mais pourquoi... ?@p@bm001@b08017@c02Il avait défié les ordres du@ndirecteur. Quitte à ignorer le@nplanning.@k@nIl a tenu bon pour faire un jeu@nauquel il croyait.@pLe directeur n'a pas aimé...@p@b01011@c00C'est horrible...@p@bm001@b08017@c02... Le directeur m'a fait une@nproposition.@pSi je tenais les délais,@nj'aurais une grosse prime.@pJe ne fais pas des jeux pour@nl'argent.@pMais ici, réussir, c'est faire@ndu profit. J'étais un gamin@nidiot qui en voulait sa part.@pAu final, j'ai tout perdu.@nMa fierté... mon meilleur ami...@nQue me reste-t-il ?@p@m04@b0800
+2363	@c02Je t'aime bien.@nSi tu as besoin du pouvoir du@ngraphisme, viens me voir.@p
+2366	@c02Il y a un idiot qui ne dessine@nque de l'art otaku.@pVa le voir et laisse-le@ndessiner.@p
+2367	@c06Si quelqu'un peut convaincre le@ndirecteur, c'est toi.@p
+2368	@c06Ici, on rassemble les ressources@nnécessaires au jeu, mais depuis@nqu'on a perdu le contact@k@navec l'extérieur, impossible@nd'avoir des posters "moe".@pPour l'instant, on n'a que ces@nposters de mechas et de types@nmusclés faits par nos@ngraphistes.@p@c00Je vois...@p@c06Nos graphistes dessinent bien,@nmais ils ont une drôle@nd'attitude et détestent@k@nl'art "style otaku".@pLa prospérité du jeu vidéo@njaponais, on la doit à la@nculture otaku.@k@nIls ne comprennent pas !@p@c00Tu ne m'apprends rien...@p@c06Ces types ne comprennent pas@nl'essence des otaku... le "moe",@nce qui compte le plus pour nous.@pSi on avait juste un poster@n"moe" ici, on pourrait peut-être@nfaire une percée...@p@c00Un poster "moe", hein...@p
+2369	@c06Que quelqu'un convainque cet@nidiot de chef graphiste...@p@c00Un poster "moe", hein...@p
+2371	@b05017@c04Enfin quelqu'un est arrivé@njusqu'ici...@pJe suis le gardien du Jardin@ndes drapeaux.@p@b01061@c00Vous ressemblez trait pour trait@nà l'Homme-drapeau de l'entrée...@p@bm001@b05017@c04Ça arrive souvent dans les@njeux... Mais peu importe.@pBien joué, jeune homme.@nLes drapeaux que tu as levés me@nmurmurent.@k@nIls me disent que tu es le@nsauveur.@p@b01061@c00Euh, d'accord...@p@b0199@b05017@c04Mais tu dois affronter une@ndernière épreuve.@pAu-delà se trouve le Jardin des@ndrapeaux.@pAutrefois, les drapeaux "Million@nde ventes" et "Prime" y@nfleurissaient, enrichissant le@k@nLabo A.@pMais dernièrement, pour des@nraisons que je tairai, ils se@nsont fanés.@pPrends le Drapeau d'or et@nparcours le jardin.@pFais exactement 25 pas sans@nécraser les jeunes pousses.@nQuand tous les drapeaux auront@k@nfleuri, le chemin s'ouvrira.@p@b0599@a13@c05Un drapeau a germé dans un@nbruit !@p
+2372	@c04Plus personne ne lève de@ndrapeaux... ils se sont tous@nfanés. Prends le Drapeau d'or@k@net parcours le Jardin des@ndrapeaux.@p
+2373	@c04Mon garçon, s'égarer dans sa@njeunesse mène au bon chemin.@p
+2374	@c04Avec ce Drapeau d'or, parcours@nle Jardin des drapeaux, jeune@nhomme.@p
+2375	@b02052@c08Oh, tu es arrivé jusqu'ici...@p@c08Je te croyais mou, mais tu@npourrais servir, finalement.@p@c08...........@p@c08Plus le temps...@nIl faut se dépêcher...@p@b0299
+2380	@c11@b09017@v0529Hmpf, qui es-tu ?!@p@b01091@c00@v0530J'ai une requête !@nLaissez-moi faire un jeu ici !@p@v0531Je veux faire quelque chose de@ntotalement nouveau, un jeu comme@njamais !@p@bm001@c11@b09017@v0532Totalement nouveau ?!@nImbécile !@pEt si les ventes chutent à cause@nde tes idées irréfléchies ?!@p@b0900@b0100@c05Il n'a pas tort.@p@b01091@c00@v0533M-Mais si on n'essaie pas, on@nn'atteindra jamais de nouveaux@njoueurs ! Ça vaut le coup !@k@nJe vous en prie !@p@b09017@c11@v0534Bleu ignorant !@nJe vais t'apprendre la dure@nréalité de la vie de salarié !@p@b0199@b0999@v-1
+2384	@c05Obtenu : "Carte commune" !@p@a07
+2385	@c05Obtenu : "Carte peu commune" !@p@a07
+2386	@c05Obtenu : "Carte rare" !@p@a07
+2390	@c00Tiens, c'est quoi ce bouton ?@p@c05Vous avez appuyé par erreur !@k@n@c05Mais c'est le ventilateur,@ndonc tout va bien !@k@n@c05Fumée dissipée !@p
+2394	@c05L'étiquette de devant dit :@n"Chef graphiste"@pAu dos :@n"Un cadeau d'un graphiste"@p
+2395	@c05La plante de devant n'a pas d'étiquette.@pAu dos :@n"Le dernier tour"@p
+2397	@c05L'étiquette dit :@n"Mon 1er obstacle"@p
+2398	@c05L'étiquette dit :@n"L'histoire d'un programmeur"@p
+2399	@c05L'étiquette dit :@n"Va à la boutique du QG"@p
+2400	@c05L'étiquette dit :@n"Chef programmeur"@p
+2402	@c05@c05L'étiquette dit :@n"Chef graphiste"@p
+2403	@c05L'étiquette dit :@n"Un cadeau d'un graphiste"@p
+2404	@c05Cette plante n'a pas@nd'étiquette.@p@a16
+2405	@c05L'étiquette dit :@n"Le dernier tour"@p
+2407	@c00Excusez-moi.@p@c06Oui ?@p@c00Que faites-vous ?@p@c06En bref : de la "pub".@p
+2408	@c06On doit promouvoir les jeux.@nMême fun, un jeu ne se vend pas@nsi personne ne le connaît.@p@c00........@p@c06Qu'il se vende ou non, ça dépend@nde nous.@p@c00Vraiment ?@p@c06Bon... parfois.@p
+2410	@c06Une idée ? Fais un plan.@nMême au hasard, on finit par@ntoucher, s'il y a une cible.@p
+2411	@c06Ici, c'est la salle de débogage.@nOn joue au jeu encore et encore@npour trouver des bugs.@p@c00Ça a l'air fun !@p@c06... Ne plaisante pas avec ça.@nTu ne rentreras plus jamais.@p
+2412	@c06Les jeux de course sont@nbizarres. Une fois habitué, on@ngagne les yeux fermés.@k@nEt on bat même des records.@p
+2413	@c06Au boulot, au boulot ! Si tu ne@nbosses pas, je suis dans le@npétrin...@k@nles programmeurs aussi !@pAlors bosse, je t'en prie !@p
+2414	@c06Un bug n'est jamais seul : pour@nun trouvé, 30 se cachent.@nMais peu importe, je les@k@ntraquerai jusqu'au dernier !@p
+2416	@c06Quoi ? Tu veux voir le directeur@net le convaincre ?@pMême nous, on ne peut pas lui@nparler. Si tu es sérieux, va@nvoir le chef.@pMais ça fait longtemps qu'il a@nperdu la raison...@p
+2417	@c06Voici la salle de programmation.@nLes horloges ne servent à rien ;@nseul le sommeil compte.@p
+2423	@c06C'est ici que je réfléchis.@nRevoir mes anciens travaux me@nrappelle de mauvais souvenirs.@p
+2424	@c06C'est un lieu de gloire. Revoir@nles anciens travaux rappelle@nl'excitation de leur succès.@p
+2428	@c06Je n'ai plus rien à donner.@nT'as pas honte.@p
+2432	@c05Big Wing Amélioration d'Opa-Opa.@nPrix : 100G@pIndispensable avec la Twin Bomb@nau niveau 1.@p
+2433	@c05Prototype R-720@nGrande borne d'arcade pour usage@nhors atmosphère.@p2020 - 2023.@p
+2791	=
+2842	=
+2843	=
+2853	Retour à la carte
+2854	Titre :
+2855	Image :
+2856	Thème :
+2857	Genre :
+2858	Comm. :
+2872	Type
+2913	=
+3447	=
+5540	=
+5593	Ballon
+6737	=
+6738	=
+6739	=
+6867	=
+6875	Attention !
+6876	Écraser la sauvegarde effacera
+6877	la progression précédente.
+6881	Carte mémoire non initialisée
+6889	DTTT                 %02d/30 fini
+6892	=
+6893	=
+6904	=
+6905	=
+6907	=
+6923	Aucun fichier de fin trouvé
+6925	Fichier corrompu
+6934	Choisissez où sauvegarder
+6936	15 blocs libres sont nécessaires
+6938	Sauvegarde. N'éteignez PAS.
+6940	Choisissez le fichier à charger
+6943	Chargement. N'éteignez PAS.
+6953	Fichier de fin disponible
+6961	Départ
+6962	Un instant !
+6969	Insérer/retirer la carte mémoire
+6970	peut corrompre les données.
+6971	Veuillez réessayer
+6972	Nom du héros
+6973	Nom de l'héroïne
+6976	Commencer
+6978	Quitter
+7061	=
+7062	=
+7063	=
+7064	=
+9056	=
+9183	Commencer depuis le début
+9184	Reprendre une sauvegarde
+9187	Reprendre la partie
+9192	Continuer la partie
+9194	Réglages du son
+9195	Mini-jeux de l'histoire
+9216	=
+9614	=
+9700	=
+9701	=
+9702	=
+9703	=
+9708	=
+6958	Non

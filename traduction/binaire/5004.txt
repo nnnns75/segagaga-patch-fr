@@ -1,0 +1,301 @@
+4092	@ Les polygones font fureur, en ce moment
+5004	En drague ?
+5005	@À la salle d'arcade ?
+5006	@La maison
+5007	Classé monument naturel
+5008	La nature
+5009	@Respiration cutanée
+5010	@Parce que je suis protégé
+5011	Parce qu'ils m'ont attrapé
+5012	Parce que c'est douillet
+5013	T'as toujours été comme ça
+5014	T'es un lambin, hein ?
+5015	@On va te prendre à roupiller...
+5018	Ça existe ?
+5019	@Je ne regarde pas
+5021	@Les plantes
+5022	Pompe à oxygène
+5023	Je ne comprends pas
+5024	@Je préfère ne pas savoir
+5026	Suinter pour intimider
+5027	@Tenir 2 semaines sans manger
+5028	Le dessous d'un bureau
+5029	La température
+5030	@L'humidité
+5031	Vraiment ?
+5032	@La machine n'aimerait pas
+5033	T'es pas une espèce protégée ?
+5034	Ouais, bon...
+5035	@Un bain de mucus, ça va ?
+5036	Tu manges quoi ?
+5037	@Où est ta bouche ?
+5038	T'as du goût, au moins ?
+5039	@Oui
+5040	Parions sur le robinet
+5041	Ah bon ?
+5042	On peut dire ça
+5043	@Et un cactus ?
+5044	Malentendus
+5045	@Amour à sens unique
+5046	@Parce que t'es grand
+5047	C'est un atout pour la guerre
+5048	Ton blindage a épaissi ?
+5049	@Ton blindage est fin... ?
+5050	Les explosions, ça va
+5051	@C'est quand même contre un robot
+5052	Méga particules
+5053	@Film de rentrée atmosphérique
+5054	Hyper Marteau
+5055	Personne sur qui tirer
+5056	@Ils sonnent faux
+5057	Vivre avec fierté
+5058	Respecter l'ancien en innovant
+5059	@Se concentrer sur une chose
+5060	Je vais leur tirer dessus
+5061	@Incapable de comprendre
+5062	@Hors sujet
+5063	Raffinement
+5064	Cuisses peintes en blanc
+5065	@Jambes bien écartées
+5066	@C'est le summum, non ?
+5067	@Abats-le !
+5068	Soyons amis
+5069	@Pour la paix
+5071	@Plus de munitions
+5072	Pas de pilote
+5074	@L'amour du Créateur
+5075	@La modélisation
+5076	Parce que t'es rendu en 3D
+5077	Les faces cachées clochent
+5078	@Parce que t'es ombré
+5079	T'as l'air un peu crénelé
+5080	Une maladie bizarre ?
+5081	@Déprime pas
+5082	Continuons
+5083	Tu as le droit d'être en colère
+5084	@En fait...
+5085	@Si ce n'était pas pour ça...
+5086	Mais ça se vend, non ?
+5087	Les maquettes
+5088	@Trucs de modeleur
+5089	Un chef-d'œuvre de modélisation
+5090	J'aime les polygones
+5091	Je préfère la 2D
+5092	@Le placage de textures
+5093	Animation de palette
+5094	Animation de sprites
+5095	@Ça dépend des polygones
+5096	Ne force pas
+5097	Laisse ça à un autre
+5099	@Fille pas si effrayante
+5100	@Nombre de polygones
+5101	Vitesse de calcul
+5102	Capacité de textures
+5103	Vitesse de rendu ?
+5104	VRAM ?
+5105	@Des seins en polygones ?
+5106	Bon, si ça revient autant...
+5107	C'est à ça que ça ressemble ?
+5108	@Les consoles nouv. gén., bof...
+5109	Si c'est Date--ko...
+5110	Si c'est Terai--ki...
+5111	@Si c'est Shen--...
+5112	@C'est une fille, non ?
+5113	C'est une voiture, non ?
+5114	C'est du mahjong, non ?
+5115	@Triangles ou carrés
+5116	Une plante vivace
+5117	Dédommagement
+5118	@Attachement sentimental
+5119	Peau épaisse
+5120	@Plagiat
+5121	Pour avoir une part du gâteau
+5122	Pour prendre un bain
+5123	@J'ai oublié mon portefeuille
+5124	@J'ai trouvé une poupée de paille
+5125	OK s'il y a un précédent
+5126	OK même sans précédent
+5127	@Si ça passe, on a gagné
+5128	Si c'est en polygones...
+5129	@C'est ce qu'on attend de toi
+5130	C'est nocif ou... ?
+5131	@Collage d'idole retouché
+5132	Doujinshi
+5133	Aucune originalité
+5134	@Trop de doutes
+5135	Déjà le meilleur !
+5136	Procès
+5137	Perdre au tribunal
+5138	@Laisse ça à un autre
+5139	Le mettre de côté
+5140	@Un jeu déjà vu quelque part
+5141	Surtout des filles
+5142	@La gloire passée
+5143	@Rejoindre le plus fort
+5144	J'ignore, c'est tout
+5145	Je suis qu'un larbin, et toi ?
+5146	Tu vas le copier, hein ?
+5147	Tu vas craquer ?
+5148	@Mais tu ne vas pas arrêter, hein ?
+5149	@J'y serai
+5150	Je sens le génie sans regarder
+5151	C'est pas ton domaine réservé ?
+5152	Le pire
+5153	Le meilleur !
+5154	@Ça va si on n'est pas pris
+5155	@Le traiter en hérétique
+5156	Le traiter en enfant à problèmes
+5157	Le traiter en héros légendaire
+5158	@Le prestige
+5159	Un amour
+5160	Me regarder moi-même
+5161	Contempler les autres
+5162	@J'ai perdu de vue mon art
+5163	Une maladie bizarre ?
+5164	Un truc sur ton épaule ?
+5165	@Fais ton travail
+5166	@Si le monde est avec moi, ça va
+5167	C'est pas beau
+5169	@C'est pas drôle
+5170	La folie
+5171	La rationalité
+5172	@L'intelligence
+5173	@Aucune originalité
+5174	Trop de doutes
+5175	On est fichus
+5176	Performance
+5177	Art d'avant-garde
+5178	Portrait de rue
+5179	Je ne vois pas la corvée
+5180	Le faire faire à un autre
+5181	@Modèles féminins
+5182	@L'imitation
+5183	Je prends le parti du plus fort
+5184	@L'expression compte, non ?
+5185	Je sais que t'aimes ça
+5186	@C'est un jeu d'enfant
+5187	C'est pas de l'art
+5188	Une fois, quand j'étais jeune
+5189	C'est quoi, ça ?
+5190	Je suis en service, là !
+5191	Prouve tes talents
+5193	@Appel à tous les animateurs !
+5194	Le traiter en hérétique
+5195	@Le traiter en héros légendaire
+5196	Les médicaments
+5197	@La dame de la pharmacie
+5198	Muira puama
+5199	À cause de l'épuisement
+5200	@Pour les compléments
+5201	Pour les toniques
+5202	@Mange correctement
+5203	Les snacks ne marchent pas
+5204	Les boissons énergisantes, non
+5205	@Ça va, non ?
+5206	Tu vas le faire, hein ?
+5207	Tu peux toujours partir
+5208	C'est pas drôle
+5209	Fermer les yeux
+5210	@C'est la paix de l'âme
+5212	@Le désir
+5213	C'est mauvais pour les yeux
+5214	C'est mauvais pour l'âme
+5215	@C'est pas très malin
+5216	@Siffler une boisson
+5217	Mégavitaminisme
+5218	Végétarisme
+5219	Rester vigilant
+5220	Boire
+5221	Taurine 2000 mg
+5222	@Compléments alimentaires
+5223	Donne-moi un combat
+5224	@Un bon bain aux sels
+5225	Ça n'aide pas
+5226	Personne ne boit, ici
+5227	@Qu'est-ce qui marche pour toi ?
+5228	Dormir jusqu'au réveil
+5229	@Boire pour me remonter
+5230	Mourir
+5231	@Une boisson pour me réveiller
+5232	Rentrer
+5233	Arrêter de boire
+5234	Boire plus
+5235	@Faire du sport au soleil
+5236	@Les tendances
+5237	L'avis des femmes
+5238	Parce que tu ne le remarques pas
+5239	Tes rêves ont été brisés
+5240	@Parce qu'on t'a rejeté
+5241	@Tu ne rajeunis pas
+5242	Il te faut du cran !
+5243	Il te faut de la volonté !
+5244	Attention à ce que tu souhaites
+5245	Chéris ta rationalité
+5246	@Écoutons jusqu'au bout
+5247	C'est trop tard, maintenant...
+5248	L'époque l'exige
+5249	@Le désir l'exige
+5250	@Plats préparés
+5251	Ramen instantané
+5252	Permis Nameneko
+5253	Ils ne sont pas populaires
+5254	@Ils sont pourris
+5255	Je ne les comprends pas
+5256	@Prendre son temps
+5257	Suivre les modes
+5258	Soin des bonsaïs
+5259	Je les fais sans le vouloir
+5260	Je les gâche sans le vouloir
+5261	@Trop tard quand je l'ai vu
+5262	@Fille couverte de bandages
+5263	Ordre Z
+5264	@Les vieux jeux
+5265	@Je le vois
+5266	Tu veux que je le voie ?
+5268	C'est inutile
+5269	@Abandonne
+5270	On a besoin de ton aide !
+5271	Il te faut du courage
+5272	@T'as déjà vu des polygones ?
+5273	C'est vraiment absurde
+5274	@Fais l'inverse, l'inverse !
+5275	Pas assez bien
+5276	C'est tendance !
+5277	C'est le moment !
+5278	@C'est un autre monde...
+5279	@L'artisanat
+5280	L'amour des personnages
+5281	Pour faire un retour
+5282	Parce que je suis un sprite
+5283	@Clignoter une fois alignés
+5284	Hein ?
+5285	@Ça se voit pas à ton teint
+5286	Les pixels, c'est dur
+5287	Les polys aussi, ça gère !
+5288	@Ça fait vrai, non ?
+5289	Tout est dans la 2D
+5290	La 3D est arrivée
+5291	@C'est dangereux, non ?
+5292	La gloire passée
+5293	@Les souvenirs
+5294	Le désespoir
+5296	J'en suis lassé
+5297	@Celui-là, ça va ?
+5298	Placage de textures
+5299	@Animation de palette
+5300	Metanurbs
+5301	@Faire une animation de palette
+5303	Le brûler
+5304	@2D, une fille
+5305	Fille en 3D
+5306	@8 couleurs numériques
+5307	16 x 16 pixels
+5308	Pavage
+5309	C'est trop tard pour eux...
+5310	@C'était le bon temps
+5311	Sans faisceau JAMMA, c'est dur
+5312	La raison d'exister ?
+5313	La gloire passée ?
+5314	@Je ne me souviens pas
+5315	Une évidence
+5316	OK, je suppose

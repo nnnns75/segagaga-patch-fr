@@ -1,0 +1,75 @@
+6222	@b01016@c00@v0604P-Pourquoi tu es là ?@p@bm001@bm102@c08@v0605Je suis venue car mon travail@ns'est calmé, et ta gestion@nbâclée est insupportable à voir.@p@b01046@c00@v0606Mais... ! Je fais de mon mieux,@ntu sais !@p@b0100@b02022@c08@v0607Héhé... je sais.@pMais gérer ce genre de chose,@nc'est ma spécialité.@pTu veux que je prenne le relais@nun moment ?@p@bm002@b01086@c00@v0608V-Vraiment ? Si tu insistes...@p@b02052@c08@v0609Alors on change de joueur, OK ?@p@b0199@b02022@c08Bien, c'est moi qui anime cette@nréunion, maintenant !@p@c08@v0610Bon, tout le monde.@p@c08D'abord, je pense que vous devez@ntous reconnaître vos faiblesses.@p@c08Voici des GD-ROM.@nPrenez-en un chacun.@p@b0299@v-1
+6223	@b10016@c02Un GD-ROM ?@p@b1099@b11015@c01Pourquoi un truc pareil... ?@p@b1199@b12014@c03Quelle corvée.@p@b1299@m-1@b02082@c08@v0611Mes poings peuvent faire mal,@ntu sais.@p@b0299@m18@mv-16@b10016@c02Ah, euh, je l'ai, là.@p@b1099@b11015@c01Bon, d'accord.@p@b1199@b12014@c03Prêt, ouais.@p@b1299@b02022@c08@v0612Tout le monde en a un ?@nMaintenant, cassez-le.@p@b0299@b10016@c02Hein, le casser ? Quel gâchis...@p@b1099@b11015@c01Sérieux, tu veux qu'on le@ncasse ?@p@b1199@b12014@c03Quel gaspillage...@p@b1299@m-1@b02082@c08@v0613Vous préférez que ce soit vous@nque je casse ?@p@b0299@v1208@b10016@c02Hngh...@p@v1208@b1099@b11015@c01Ugh.@p@b1199@v1208@b12014@c03Hi-yah !@p@b1299@m18@mv-16
+6224	@b10016@c02Voilà, c'est cassé.@p@b1099@b11015@c01Tu vois ? Je l'ai cassé, OK ?@p@b1199@b12014@c03Du gâteau.@p@b1299@m-1@b02022@c08@v0614Ça casse facilement, hein ?@nMaintenant, essayez d'en casser@ntrois empilés.@p@b0299@v1210
+6225	@b10016@c02Ça ne casse pas...@p@v1210@b1099@b11015@c01Grr, ça ne casse pas !@p@b1199@v1210@b12014@c03C'est trop solide !@p@b1299@m18@mv-16@b02022@c08@v0615Exactement ! Comme ça, un@nsimple GD-ROM fragile ne casse@nplus quand on en empile trois.@pAutrement dit, ce qui est faible@nseul devient plus fort à@ntrois...@p@m-1@c08(* Crac *)@p@v1209
+6226	@b0299@b10016@c02@m18@mv-16Attends, j'ai entendu un@n"crac"...@p@b1099@b11015@c01Un joli bruit...@p@b1199@b12014@c03Moi aussi, je l'ai entendu.@p@b1299@m-1@b02082@c08@v0616Vous... avez entendu... QUOI ?@p@b0299@m18@mv-16@b10017@c02R-Rien...@p@b1099@b11017@c01Pardon, j'ai dû rêver.@p@b1199@b12017@c03Erreur de ma part.@p@b1299@m-1@b02022@c08@v0617Bien ! Alors, oublions ces@nmesquines rivalités et faisons@nun super jeu ensemble !@p@b02082@c08Ou vous préférez qu'on vous@njette, vous ?@p@b0299@m15@v-1@b10016@c02Hmm... je vois.@nCe que les mots ne peuvent@nexpliquer, on le comprend@k@nvraiment en le ressentant...@p@b1099
+6227	@b11015@c01La persuasion par la réalité,@nhein ?@p@b1199
+6228	@b12014@c03Comme un triple combo... haut,@nbas et milieu.@p@b1299
+6229	@b02022@c08@v0618Voilà, c'est réglé !@p@b01066@c00@v0619E-Euh, on dirait moins que c'est@nréglé que tu nous as fait peur@njusqu'à céder...@p@bm102@c08@v0620T'en fais pas pour les détails !@nMaintenant, tout le monde,@nréveillons le directeur !@p@b0199@b0299@v-1@mv
+6230	@b10012@c02Alors... et si on distribuait@nles GD sur la place ?@p@b1099@b11014@c01D'accord, donnons chacun notre@nGD à ce gamin.@p@b1199@b12016@c03Oui, chacun donne un GD au@ngamin, puis on l'accompagne@npour réveiller le directeur.@p@b1299@c02Alors allons sur la place.@p
+6231	@c03Hmm... bizarrement, je deviens@nnerveux.@p
+6232	@b02057@c08Je serai sur la place, OK ?@p@b0199@b0299
+6233	@c02@m00Alors allons-y aussi.@pPasse devant, je t'en prie.@nJe suivrai celui qui nous mène@nsur la place.@p
+6234	@b10016@c02L'heure est-elle enfin venue du@njugement de nos trois années@nde travail... ?@p@b1099
+6235	@b11016@c01Avons-nous fait le "Jeu ultime"@nque voulait le directeur ? Je@nl'ignore, mais...@p@b1199
+6236	@b12016@c03En montrant tout ce qu'on a@nconstruit, on éprouvera les@nvraies intentions du directeur !@pOn compte sur toi, Segagaga !@p@b1299
+6237	@c05Obtenu : "3 GD" !@p@a07@b01087@c00J'ai trois GD, mais...@nJe fais quoi...@nJe les mets dans l'ordre ?@p@b0199
+6238	@b02021@c08Quoi, tu restes planté là ?@pDonne-les-moi une seconde !@p@b0299
+6239	@b01017@c00Tu fais quoi ?@p@b02051@c08Comme ça... on les assemble...@p@b01077@c00Hein ?! C'est... attends !@nC'est dingue... !@p@bm001@c05@xb@na assemblé les trois GD en un et@nles a fourrés dans la DC !@p@b0199@b0299
+6240	@c02Réveille le directeur dans ce@nhomard.@p
+6241	@c01Tu dois réveiller le directeur@ndans ce homard.@p
+6242	@c03Euh, réveille le directeur dans@nce homard.@p
+6243	@c08Allez, dépêche-toi de réveiller@nle directeur.@p@c05À côté de moi, @c08face au homard,@n@c05appuie sur le bouton A@c08.@p
+6244	@c04Bien joué. Maintenant, réveille@nle directeur dans ce homard.@p
+6245	@a08@c00@v0621Waouh, ça bouge !@p
+6246	@b10017@c02Hmm... quoi ?@nQuoiQUOIQUOI !!@p@b1099
+6247	@b11012@c01C'est... l'oracle...@nNONONOCOCOCO !!@p@b1199
+6248	@b12014@c03Gah, ma tête... GAGAGA !!@p@b1299
+6249	@b01077@c00Tout le monde, qu'est-ce que...@p@b02051@c08Q-Que se passe-t-il ?@p@b0199@b0299
+6250	@c04Quelque chose cloche,@nattention ! RORORORO !!@p
+6251	@b13017@c04Le système qui transmet la@nvolonté du directeur...@nIl est hors de contrôle !@k@nC-C'est grave !@p@b01011@c00Lanman ?!@p@c04C-Ce homard... disait...@nTATAGAGA...@p@b0199@b1399
+6252	@b02041@c08Attention !@nLe homard semble en être la@ncause !@p@b01077@c00Quoi ?!@p@a10@b0199@b0299
+6253	@c09@v0624Je... suis le Directeur...@nNe... m'enlevez pas...@nma raison d'être...@pTout le personnel...@nlavage de cerveau... lancé...@p@a10@c09@v0625Obstacles...@nà éliminer...@nLIBEEEERTÉÉÉ !!@p@a10
+6254	@c00C'était quoi, tout ça ?@nComment un simple homard a-t-il@npu nous attaquer...@p@m-1@c11Ce n'était pas un simple homard.@pLe système créé pour développer@nle "Jeu ultime" a fini par@nprendre conscience et voulu@k@nprendre le contrôle de cette@nsalle de développement...@p@v-1@b01017@c00Hein ?@p@b02051@c08..........@p@b0199@b0299@v1213
+6255	@c11@v0627Mais un système n'est qu'un@nmoyen d'atteindre un but. Un@nsystème sans but ne mène qu'au@k@nchaos et à l'errance.@pRien n'en naît jamais.@p@b02061@c08@v0628C'était... l'autre directeur...@nTout le monde a été manipulé@npar lui...@p@b0299
+6256	@m13@c09@v0629GAGA... un but ?@p@b01077@c00@v0630Wah ! Il est encore vivant !@p@b0199@c09@v0631Le but est la "RÉALITÉ" !@pLa réalité ultime est le chaos@net le néant !@pUn grand vide au chaos infini@nest le jeu ultime !@p
+6257	@c11Pauvre fantôme...@pAllez, équipe Segagaga !@nBattons ensemble ce homard@npathétique !@p@b01047@c00@v0633Oui !@p@b0199
+6258	@b01027@c00On a réussi !@nOn l'a enfin battu !@p@b02051@c08La paix revient au Labo B...@nhein ?@p@b0199@b0299@m19
+6259	@c11C'est le jeu que vous avez@nfait ?@pWaouh ! Je n'ai jamais vu un RPG@naussi jouable et accessible !@p@c05("RPG" est une marque déposée@nde Bandai Co., Ltd.)@p@b10017@c02Ha ! Vous me flattez !@p@b1099@c11Les films sont incroyables.@nBeau travail.@p@b11017@c01Merci !@p@b1199@c11Waouh ! Ce système de combat est@nsuperbe !@p@b12017@c03Quel honneur !@p@b1299@c11Oh !@k@nEn combinant le meilleur des@ntrois, on ferait un jeu encore@nplus ultime !@p@c11Bien ! On repart à zéro, tout le@nmonde !@pStage au lac Yamanaka !@nAllons-y !@nTrois ans de plus !@p@b10017@c02Oui !@p@b1099@b11016@c01Oui !@p@b1199@b12015@c03Oui !@p@b1299
+6260	@b02062@c08... Toujours motivés, hein ?@p@b0299@b01082@c00Euh... à propos de notre@ndemande...@p@bm001@c11Oh ?@nOui, vous aussi, vous avez fait@nun super travail !@pUtilisez le Labo B comme bon@nvous semble.@p@b0199@b0299
+6261	@c06Quoi... je me repose...@nFaire des films, c'est dur.@nFaut se reposer quand on peut.@p
+6262	@c06Reste pas là !@nTu gênes le tournage !@p
+6263	@c06Le tournage est en pause.@nPfff, cet oracle est une vraie@nplaie.@pTu sais combien de fois on a@nreconstruit ce décor ?@p
+6264	@c06Soignez les détails !@nRecréez un Hiratsuka parfait !@p
+6265	@c06Ici, à la Division Étoile, on@nfait des films ultra-beaux.@p
+6266	On soigne même ce qu'on ne@nverra pas dans le jeu.@p
+6267	@c06Pas mal, hein ?@nCe décor.@pIl est détaillé même là où@npersonne ne regardera !@p
+6268	@c06On l'a construit, d'accord, mais@nqui va regarder le dessous d'une@nplaque d'égout ?@p
+6269	@c06Construire les décors, c'est@ndur, mais les acteurs en bavent@naussi.@pUne prophétie, et tout est à@nrefaire.@p
+6270	@c00Pourquoi êtes-vous tous réunis@nici ?@p@c06On est figurants.@nOn se fait frapper, on tombe ou@non marche.@p@c00Vous êtes nombreux, hein ?@p@c06Oui, mais il n'y a qu'une star.@p
+6271	@c06Les figurants en bavent aussi...@p
+6272	@c06Un, deux, trois, soleil !@p@c00............@p@c06............@p@c00Il n'y a personne...@p@c06... Tu me laisses tranquille ?@p
+6273	@c06Faire un jeu de combat, ça@ncommence par bouger son corps.@p
+6274	@c06Ugh... q-quel coup spécial@ngénial...@p
+6275	@c06Ils disent qu'il faut comprendre@nla douleur d'être frappé...@pC'est toujours moi le cobaye@nde leurs coups spéciaux.@p
+6276	@c06Ce type... non, D-Depro...@p
+6277	@c06Même si les tapis valent mieux@nque le béton, la douleur reste@nla douleur...@p
+6278	@c06Ce crétin... même réduit à@nl'état d'homme à tout faire...@pSes coups sont plus affûtés que@njamais...@p
+6279	@c06Oh, ne t'en fais pas pour ce@nqui est écrit sur ce mur...@p
+6280	@c06C'est... le légendaire...@p
+6281	@c06C'est la salle de réunion du@nLabo B.@pAvant la division en trois, on@ny passait des nuits blanches.@pLe directeur dormait toujours,@ncela dit.@p
+6282	@c06C'est Depro !@nDepro est revenu !@p
+6283	@c06On progresse en arts martiaux en@nrépétant les mêmes katas.@p@c00........@p@c06On a changé de couleur pour@nqu'on nous distingue plus@nfacilement.@p@c00.........................@p@c00Mais le rouge n'est pas@ndifférent ?@p@c06Non, juste un m'as-tu-vu.@p
+6284	@c06... Un maître accompli, c'est@nvraiment si fort ?@p@c00... T'es coincé dans le mur.@p@c06Hmpf.@nDepro m'a projeté.@p
+6285	@c06Quoi de neuf ?@nTu veux te battre ?@pJe te préviens, je suis plutôt@nfort.@p@c06Niveau conseillé : 60+.@pTu veux te battre ?@n@l  Non, plus tard...@n  En garde !@p
+6286	@c06Si... si fort !@nTu es digne d'hériter de ma@ntechnique.@pTiens, prends ça.@p@c05Bluff @c06"FIRE! FIRE!"@n@c05appris !@p
+6287	@c06Quoi de neuf ?@nTu veux quelque chose ?@p@b01071@c00Un arbre... un arbre qui@nparle !!@p@b0199@c06Pourquoi t'es choqué ?@nCe genre de truc arrive tout le@ntemps au labo.@p@b01081@c00Ah bon... ?@p@b0199@c06Alors, tu viens me battre ?@pMais je te préviens, je ne@ntomberai pas aussi facilement@nqu'en niveau bonus.@p@c06Niveau conseillé : 60+@pTu veux m'affronter ?@n@l  Non, plus tard...@n  En garde !@p
+6288	@c06T'es fort.@nTu es digne d'utiliser ma@ntechnique.@pTiens, prends ça.@p@c05Bluff @c06"STAGE 4"@c05 appris !@p
+6289	@c06Ici, c'est la Division Lune.@nLe jeu ultime doit être un RPG !@pLes jeux de la Division Lune@nsont les meilleurs !@p@c05("RPG" est une marque déposée@nde Bandai Co., Ltd.)@p
+6290	@c06Je sais qu'on est en retard...@nmais... ça va, hein ?@pAllez... juste une heure...@nNon, même 30 minutes,@nlaisse-moi dormir...@p
+6291	@c06Il fait froid aux serveurs.@nSi je prends un bain sans faire@ngaffe, je vais m'enrhumer.@p@c00C'est pour ça que t'es habillé@ncomme ça ?@p@c06Bah, pas exactement.@p
+6292	@b01011@c00Alors c'est ça, le Labo C...@p@c00On dirait une usine.@p@c00Où est le responsable, je me@ndemande ?@p@b0199
+6293	@b30017@c06Je suis le messager, tu vois.@nSi je fais bien mon rapport, le@nchef me donne des cartes.@k@nIl est là-dedans, tu vois.@pOh, je veux trop des @c05cartes@nrares@c06. Dis, file-moi une carte ?@p@b3099
+6294	@b16017@c02Hmm ? Qui es-tu ?@p@b01011@c00Enchanté.@nJe suis @xa.@pJe viens rencontrer le directeur@ndu Labo C pour le projet@nSegagaga.@p@bm001@c02Oh, Segagaga... j'ai entendu@nparler de vous.@pVous prenez la tête des labos@nl'un après l'autre...@pTa venue signifie que le Labo C@nrejoint Segagaga ?@p@b01021@c00Oui.@nNous aimerions la coopération@ndu Labo C, et je voudrais parler@k@nà votre représentant.@p@bm001@c02Hmm, mais ici, c'est la classe@npauvre...@p@a28@b01081@c00La classe... pauvre ?@p@bm001
+6295	@c02Mmm. Le Labo C suit une@nstructure hiérarchique.@pCeux qui conçoivent les jeux,@ngèrent les budgets et les@nplannings forment la@k@n@c05"classe élite".@p@c02Ceux qui reçoivent le projet et@ndéveloppent les jeux forment la@n@c05"classe populaire".@p@c02Et ceux qui vérifient les jeux@nfinis forment la@n@c05"classe pauvre".@p@c02... Ces rôles sont totalement@ncloisonnés.@p@a08@b01011@c00P-Pourquoi ça ?@p@bm001@c02Il y a plusieurs raisons, mais@nla principale, c'est@nl'efficacité.@pEn systématisant le processus,@nle Labo C affiche les meilleures@nventes de toutes les salles@k@nde développement.@pIci, on se consacre @c05uniquement@c02@nà chercher sans fin les bugs des@nGD envoyés par la@k@n"classe populaire",@nau-dessus.@p@b01071@c00C-C'est...@p@bm001@c02Le responsable d'ici, qu'on@nappelle la "Grande Élite"...@k@nSi tu veux le voir, il faudra@ngrimper jusqu'au sommet.@pD'abord, tu dois faire tes@npreuves ici, en "classe@npauvre".@pFaisant partie de Segagaga,@ntu ne refuserais pas ce travail,@nn'est-ce pas ?@p@b01021@c00Non, laissez-moi le faire.@nJe crois que c'est une tâche@nimportante.@p@bm001@c02Bien. Je compte sur toi.@nT'en fais pas, les bugs que tu@ntrouves ne sont pas ta faute,@k@nalors reste détendu. D'abord,@nvisite l'atelier.@p@b01081@c00Euh... il y a une chose que@nj'aimerais demander.@p@bm001@c02Hmm ? Quoi donc ?@p@bm101@c00Le moe...@p@bm001@c02Une minute...@nNe me dis pas que tu es@namateur de "moe" ?@p@a28@b01061@c00Hein ?@p@bm001
+6296	@c02Hmm... en gros, ça désigne des@nadultes qui s'éprennent trop@nde @c05filles d'anime@c02 fictives ou@k@nde @c05robots cool@c02, entre autres.@p@a19@b01061@c00Je pensais que c'était assez@ncourant dans le jeu vidéo.@p@bm001@c02Mmm. Mais ici, au Labo C, c'est@nconsidéré comme une idéologie@ndangereuse et c'est@k@nstrictement interdit.@p@b01011@c00Pourquoi ?@p@bm001@c02Tu comprendras un jour.@p@b01011@c00Euh... d'accord...@p@bm001@c02Pour l'instant, observe.@p@bm101@c00Compris.@p@b1699@b01011@bm001@c00(Mieux vaut ne pas parler du@n"moe" pour l'instant.@nJ'attendrai le bon moment.)@p@b0199@b1699

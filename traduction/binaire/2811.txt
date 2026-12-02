@@ -1,0 +1,300 @@
+2811	=
+2812	=
+2813	=
+2814	=
+2815	=
+2816	=
+2817	=
+2818	=
+2819	=
+2820	=
+2821	=
+2822	=
+2823	=
+2824	=
+2825	=
+2826	=
+2827	=
+2828	=
+2829	=
+2830	=
+2831	=
+2832	=
+2833	=
+2839	=
+2845	Jeux développés
+2846	Qui est qui
+2847	Consoles new gen
+2848	Objets
+2849	Vidéos
+2850	Fins
+2851	Autres documents
+2852	Retour au titre
+2860	Rôle :
+2861	Aura :
+2862	Salaire :
+2863	Pour :
+2864	Contre :
+2865	PS :
+2866	Loisir :
+2867	Note :
+2873	Charismatique
+2874	Maniaque
+2876	Coopératif
+2877	Grand leader
+2878	Maître
+2879	Avatar
+2880	Idole doubleuse
+2881	Belle prof
+2882	Léviathan
+2883	Nom :
+2884	Énergie :
+2885	Environ. :
+2886	Taille :
+2887	Poids :
+2888	Prix :
+2899	=
+2900	=
+2901	=
+2903	SEGA Labo P
+2904	@c00@a23@c05C-Man@c00 rejoint le Labo.@p
+2905	=
+2906	@c00Faute de place au Labo de@nrecherche, quelqu'un a dû être@n@c05renvoyé@c00.@p
+2907	@c00@b01022Désolé ! @c05"%s"@c00@nC'est inévitable, à cause de@nl'histoire !@k@n
+2908	@b99@e@c06%s@nN-non...@p
+2909	@c00Et C-Man s'en alla.@p
+2919	Quitter et revenir au titre ?
+2920	Vous êtes sûr ?
+2934	Rangement de l'entrepôt
+2935	Chargez les cartons de Dreamcast
+2936	dans le camion en haut à droite
+2937	Appuyez sur A face au carton, dans
+2938	la direction où le pousser.
+2939	Il glisse jusqu'au premier obstacle.
+2940	Un carton bloqué ne glisse plus
+2941	dans cette direction.
+2942	Y : recommencer à tout moment.
+2943	Recommencer
+2944	Abandonner
+2945	Voir l'explication
+2946	Retour au travail
+2950	Recommencer ?
+2951	HI-TECH LAND SEGA - Nettoyage
+2952	Nettoyez les bornes !
+2953	Toutes ! Qu'elles brillent !
+2954	Déplacement : croix.
+2955	Appuyez vite sur A/B en rafale
+2956	pour nettoyer les bornes.
+2957	Nettoyez vite : gros score !
+2959	Rangement suivant
+2963	Sorcier assembleur
+2964	Doué
+2965	Rien de spécial
+2966	Algorithmique
+2967	Assemblage à la main
+2968	Recruté pour son talent, mais le stress l'a@nrendu ainsi. De bonne humeur ces temps-ci :@nil croit être devenu ami avec une fille aux@ncheveux bleus.
+2969	Rapide et efficace
+2970	Soupe au lait
+2971	Dessin
+2972	Dessine de tout
+2973	A déjà travaillé avec le type à grosse@ntête, une belle rivalité est née. Rêve@ntoujours de faire un truc énorme un jour.@p
+2974	Bluff
+2975	Vite amoureux
+2976	Shopping
+2977	Norme mondiale
+2978	Figure légendaire qui a bâti sa carrière sur@nune confiance sans fondement. Connaît@nquelqu'un qui tient une boutique de kimonos.@p
+2979	Akihabara hebdo
+2980	Doutes
+2981	Délires
+2982	Fouille-poubelle
+2983	Fait les courses de ses collègues@ndébordés en même temps que les siennes.@nDes amis du Labo B l'aident quand il y a@ntrop à porter.@p
+2984	Grand enfant
+2985	Ancien hacker
+2986	Jeux d'enfant
+2987	Pleurnicheries
+2988	Joue les durs, mais si timide qu'il a du@nmal à obtenir ce qu'il veut. Un enfant un@npeu à problèmes.@p
+2989	Grippe
+2990	Fragile
+2991	Contagieux
+2992	3 jours alité
+2993	Rien qu'un virus, au départ, mais@nil s'est matérialisé dans la salle@nde dév. Tout ce qui bouge étant@nutile ici, on l'a mis au travail.@p
+2994	Gestionnaire du parc
+2995	Mains habiles
+2996	Classement
+2997	Repli
+2998	Rêve de shopping à Akihabara mais trop pris@npar le travail pour y aller. Demande souvent@nà un collègue d'y aller à sa place.@p
+2999	Pique-assiette
+3000	Joue jusqu'à gagner
+3001	Tests de jeu
+3002	Depuis que son chef a été envoyé aux@nArchives, il ne pense qu'aux jeux et se@nbat pour le record avec quelqu'un du Labo B.@nIl ne bat pas le cracheur de feu, cela dit.@p
+3003	Loisir
+3004	Commentaire
+3005	Frimeur
+3006	Malchance
+3007	Ligne de nuit
+3008	Voyage à Hong Kong
+3009	Rédacteur de magazine
+3010	Motivation max
+3011	Feuilletage
+3012	Cartes oubliées
+3013	Venu juste interviewer le délirant du Labo B,@nil s'est mis à travailler dans la salle@nde dév, on ne sait comment.@p
+3014	Yokai flemmard
+3015	Démotivé
+3016	Évasion
+3017	Paie anticipée
+3018	Flemmarde plus que tout le monde, mais@nadore dénoncer les tire-au-flanc à son@nchef. Le type même de l'impopulaire.@p
+3019	Cadre moyen
+3020	Bronzage
+3021	Quota de larmes
+3022	Envoyé aux Archives faute de savoir utiliser@nun ordinateur. Plus il découvre la paresse@nde ses subordonnés, plus il verse des larmes@nde regret.@p
+3023	Roi nu
+3024	Malentendu
+3025	Pop-up
+3026	Surveille de près ses subordonnés. On lui a@nsignalé récemment que quelqu'un lui tirait@nla langue, et il envisage des@ncontre-mesures.@p
+3027	Fan de mechas
+3028	Transformation
+3029	Ignorer
+3030	Attaché à l'image des vieux robots, il a été@nfrappé par le design novateur de Mecha King@net le vénère désormais comme son maître.@p
+3031	Fan de mechas Mk2
+3032	Combinaison
+3033	Design avant tout
+3034	Le petit frère de Fan de mechas. Trouve ses@ndesigns plus novateurs que ceux de son frère@nmais ne lui a rien dit. Se demande ce que@nMecha King a de si génial.@p
+3035	Mecha King
+3036	Bon caractère
+3037	Entretien de la barbe
+3038	Asymétrie
+3039	Un pauvre type qui dormait sous terre et s'est@nréveillé dans la salle de dév. Il pourrait@nrentrer, mais il s'y est fait... bizarre.@p
+3040	Anti-bain
+3041	Assurance
+3042	Bourse
+3043	Odeur corporelle
+3044	Vit dans la salle des serveurs@ndu Labo B. Le chef lui a dit de@nrester caché, alors il se cache.@p
+3045	Moi moi moi
+3046	Trucs arty
+3047	Récidiviste
+3048	Graphiste à l'origine, mais incompris de@nCape Rouge, il est devenu directeur. Un@nambitieux qui compte bien faire ses@npreuves un jour.@p
+3049	Tentative ratée
+3050	Repousse
+3051	Des vilains enfants ?
+3052	Un artisan. On dit que ses créations ont@nune âme. Il fait peur, mais il est très@nsympa quand on le connaît.@p
+3053	Mauvaises pensées
+3054	Sculpture
+3055	Totalement inutile
+3056	Un vrai maître, au talent réel. Travaille@navec un grand dévouement. Autodidacte, il@nest ami avec ceux qui ont le même@nesprit.@p
+3057	Chef du groupe Lune
+3058	Lecture
+3059	Excuses
+3060	Un pauvre être capturé par quelqu'un de@nmenaçant aux deux mains. Se demande souvent@npourquoi il fait ça.@p
+3061	Joueur
+3062	Yoga mystique
+3063	Jeux vidéo
+3064	Tir rapide 16 coups
+3065	Le joueur originel. Au lieu de coups spéciaux@nà commandes, il utilise de vrais coups@nspéciaux pour faire des records.@p
+3066	Seigneur sieste
+3067	Sieste
+3068	Hanter
+3069	Une présence, au sens propre, qui traîne@ntoujours dans la salle de sieste. Il a@namené l'agent pathogène du Labo A.@p
+3070	Homme polygone
+3071	Modélisation
+3072	Ombrage
+3073	Vit dans la classe pauvre du Labo C.@nPris à faire des filles en polygones@nen cachette, il a été rétrogradé.
+3074	Copieur
+3075	Courses hippiques
+3076	Droits d'auteur ? Bof
+3077	Une silhouette de fumée qui se glisse partout.@nOn dit qu'il a vu les secrets d'autres@nsociétés ainsi. Ses doigts collants volent@nmême des trésors nationaux.@p
+3078	Artiste errant
+3079	Puzzle
+3080	Autodidacte
+3081	Il monte dans un milieu de niche, déterminé@nà faire reconnaître ses talents d'autodidacte@nau monde entier ! Il a des amis dans@nl'industrie du jeu.@p
+3082	Pharmacie
+3083	Énergie
+3084	Taurine 20 mg
+3085	Sa famille tient une pharmacie et ses@nparents lui envoient des boissons par@ninquiétude. Il répète : "Les boissons@nme suffisent."@p
+3086	Laissé-pour-compte
+3087	Effort
+3088	Anti-polygones
+3089	Grâce au dopage des boissons, il est très@nperformant au Labo A. Mais ces derniers@ntemps, les boissons lui donnent des@nhallucinations en 3D, et ça le perturbe.@p
+3090	Roi du pixel
+3091	Allure de jeu vidéo
+3092	Tout en 16 couleurs
+3093	Un personnage en pixel art animé par les@nartisans du Labo A. Reconnaissant qu'on lui@nait donné la vie, il veut se rendre utile.@p
+3094	Désordonné
+3095	Dans la lune
+3096	Idées farfelues
+3097	L'incarnation des rancœurs des désirs@ninassouvis d'autres directeurs. Sa pensée@nfragmentée le rend dur à comprendre et@nsource de malentendus.@p
+3098	Nuit blanche
+3099	Aérer la literie
+3100	Insomnie
+3101	Avant, il s'en tirait avec des cernes, mais@nles agents pathogènes du Labo A l'ont rendu@nainsi. La maladie est partie, mais son@napparence est restée.@p
+3103	Jolies filles
+3104	Moe
+3105	Un pauvre type fou des filles aux cheveux@nbleus, égaré dans un endroit étrange en en@npoursuivant une et forcé de travailler@ndepuis.@p
+3106	À refaire
+3107	Crier "NG"
+3108	Redessiner
+3109	Quelqu'un du Labo B aux critiques@ncinglantes. Changé en cette forme par un@nagent pathogène particulièrement vicieux.@nLe personnel trouve que c'est bien fait...@p
+3110	Mâchoire bizarre
+3111	Cosplay
+3112	14 ans
+3113	L'une de trois sœurs qui vivaient dans une@nboîte, mais un monstre à la tête énorme les a@nramassées et dispersées. Elle croit qu'en@nrestant dans la boîte, elles seront réunies.
+3114	Directeur du Labo A
+3115	Musculation
+3116	Développe-le !
+3117	Le rendre sociable en l'habillant en@nmascotte, ou lui donner de l'ambition avec@nde belles paroles : c'est un sacré travail.@nRespecte Alex.
+3118	Chef programmeur
+3119	Méditation
+3120	Cri de l'âme
+3121	Forcé par le directeur à porter un costume de@nmascotte. Brouillé avec le chef graphiste,@nson ancien meilleur ami, mais grâce à@nSegagaga, leur amitié est rétablie.
+3122	Chef graphiste
+3123	Chanceux
+3124	Pointillisme
+3125	Doigts de papier
+3126	Le meilleur ami du chef programmeur.@nFaible, il a cédé aux belles paroles,@nmais Segagaga l'a aidé à se retrouver.@p
+3127	Akiba bimensuel
+3128	Pèlerinage à Akiba
+3129	Connaît les bonnes adresses
+3130	Fait du shopping deux fois par semaine avec@ndes amis du Labo A. La deuxième fois, il fait@nles courses à contrecœur pour quelqu'un qui@nl'a menacé après s'être fait pipi dessus.@p
+3131	Cape Rouge
+3132	Bon relationnel
+3133	Fuite du réel
+3134	Disciple du chef du groupe Étoile. Ces@ntemps- ci, il frôle la dépression faute de@nfaire ce qu'il veut, mais il fait quand même@nle travail.@p
+3135	Nuage Vert
+3136	Errance
+3137	Droits d'auteur ? Mieux
+3138	Le petit frère de Copieur. Moins souple que@nson frère pour aller et venir. Il ne peut@nutiliser les mêmes pouvoirs que s'il les@nimagine sur ses propres dessins.@p
+3139	Gros buveur
+3140	Dégustation
+3141	Mixeur de boissons
+3142	Un pauvre employé changé par les boissons à@nl'excès et l'ambiance de la salle de dév. Il@ndistribue des boissons pour entraîner les@nautres avec lui.@p
+3143	Fille protégée
+3144	Charme félin
+3145	Chuchotements
+3146	Amenée avec sa sœur, mais placée ailleurs.@nElle reste elle aussi dans une boîte, en@nespérant retrouver sa sœur.@p
+3147	As Rose
+3148	Regarder des vidéos
+3149	Gère bien les choses
+3150	La cadette des trois sœurs. Prise par une@ngrosse tête dorée et forcée à être vendeuse.@nVive et culottée, elle a grimpé jusqu'au@ncercle des meilleurs.
+3151	Diable doré
+3152	Compil. complète
+3153	Algorithme d'or
+3154	Ami avec un type du même genre. Dit que son@nstyle, c'est de percer dans la niche avec un@nair de défi, mais ses compétences sont@nsolides.
+3155	=
+3157	Jogging
+3158	Flatterie
+3159	Ami de Depro du Labo B autrefois, mais@naprès le départ de Depro, Suzuki est@ndevenu instable. Segagaga l'a tiré@nd'un mauvais pas.
+3160	Programmeur Oka
+3161	Bof
+3162	Subordonné du chef programmeur. En fait, le@nplus calé du Labo A, qu'on appelle en secret@nson directeur de l'ombre.
+3163	Hong Kong type A
+3164	Infection
+3165	Harcèlement
+3166	Un Anti-bain a amené au Labo B un agent@npathogène encore plus fort que celui du@nLabo A. Même pathogène, on le force à@ntravailler, lui aussi.
+3167	Méga pique-assiette
+3168	Compteur bloqué
+3169	Jeu ultime
+3170	En pleine bataille de records avec quelqu'un@ndu Labo A, mais un mouchard le dénonce à son@nchef despotique, alors il ne peut pas trop@njouer : voilà le dilemme.
+3171	Macho de base
+3172	Entraînement
+3173	Coup Seiken
+3174	L'aîné de six frères. Il a été enlevé un@njour, mais il a tourné la page et vit plein@nd'énergie. Avoir un petit frère bizarre,@nc'est dur.
+3175	Macho Rouge

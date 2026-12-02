@@ -1,0 +1,199 @@
+10434	Renvoyer
+10435	Retour à l'effectif
+10436	Personnel du labo
+10437	%s/30 personnes
+10438	Frais du labo (total mensuel)
+10439	Budget total de développement
+10440	=
+10441	=
+10444	Le renvoyer ? Vous êtes sûr ?
+10445	Déplacer le directeur ?
+10446	Quitter le labo de recherche ?
+10447	Quitter et rentrer au QG ?
+10454	(Secret)
+10455	(Charismatique)
+10456	(Maniaque)
+10457	(OtaKing)
+10458	(Coopératif)
+10459	(Grand leader)
+10460	(Maître)
+10461	(Avatar)
+10462	(Seiyuu idole)
+10463	(Prof de beauté)
+10464	(Léviathan)
+10465	RÔLE
+10466	ENDU
+10467	MOTI
+10468	TALE
+10469	COOP
+10470	Salaire
+10471	a été convoqué...
+10472	"Ne me faites pas peur..."
+10473	"... Vous allez le regretter !"
+10474	Q-Quoi ? Pas possible !?
+10475	P-Pourquoi... ?
+10476	Pff, pas possible...
+10477	C'est comme ça, je suppose...
+10478	Hein ? Vous plaisantez ?
+10479	C'est moi, ou... ?
+10480	Euh, et le salaire du mois... ?
+10481	Uwaah !!
+10482	Ugyah !!
+10483	Hein ??
+10484	... Ils ont découvert ce truc ?
+10485	Hmpf... c'est comme ça.
+10486	... Bah, on n'y peut rien.
+10487	Non, non, non, non !
+10488	C'est l'autre qu'il fallait virer.
+10489	J'étais à peine en retard...
+10490	J'ai juste fait une pause...
+10491	Virez l'autre aussi...
+10492	Non mais... ces grands airs...
+10493	... Tch, peu importe.
+10494	          Attention !
+10495	En déplaçant le directeur, son
+10496	projet sera annulé et
+10497	repartira de zéro.
+10498	       Attention !
+10499	Il n'y a aucune place libre
+10501	Pour y déplacer quelqu'un,
+10502	échangez ou renvoyez quelqu'un.
+10504	@c05Félicitations !@nVous avez la première part de@nmarché des sorties du trimestre.@pGrâce aux ventes de ce jeu,@nvous avez évité la perte de@npart de marché@k@ncausée par Kaorin, directrice@nchez Dogma.@p
+10505	@c05Félicitations !@nVous avez la première part de@nmarché des sorties du trimestre.@pGrâce aux ventes de ce jeu,@nvous avez évité la perte de@npart de marché@k@ncausée par le directeur de Dogma@nForme de vie artificielle E.@p
+10506	@c05Félicitations !@nVous avez la première part de@nmarché des sorties du trimestre.@pGrâce aux ventes de ce jeu,@nvous avez évité la perte de@npart de marché@k@ncausée par le directeur de Dogma@nDr Dogma.@p
+10507	@c05Hélas, vous n'avez pas obtenu@nla première part de marché des@nsorties du trimestre.@pLe Tera Drive estime très élevé@nle risque de perdre des parts@nde marché ce trimestre@k@nà cause d'une sortie prochaine@nde Dogma.@p
+10526	@b99@w2@e@c10Aperçu du projet :@n@c05"Duel contre Kaorin"@p@c10Une bataille de ventes contre la@ndirectrice @c06Kaorin@c10 de Dogma@nsur les @c06ventes à la sortie@c10.@pDogma sortira le jeu de Kaorin@nle @c05%s@c10.@pPour éviter une chute de part de@nmarché, SGGG doit sortir un@nproduit concurrent avant.@pMais même en sortant avant, on@nperdra des parts si on vend@nmoins.@pLes anciens jeux de Kaorin ont@ndes fans fidèles et ciblés.@pSans un produit qui séduise plus@nde fans, la victoire est sans@ndoute hors de portée.@pSEGA a décidé de bâtir cette@nriposte autour du @c05prochain@ntitre du Labo C @c10comme@k@nproduit phare.@pVotre conquête du Labo C est@ninévitable.@pLe mystérieux Labo C détient la@nclé.@pObjectif du projet :@n@c05Vaincre Kaorin@p@c10Date limite de sortie :@n@c05%s @p@c10Stratégie :@n@c05Conquérir le Labo C, sortir un@nlogiciel concurrent@p
+10527	@b99@w2@e@c10Aperçu du projet :@n@c05"Duel contre Forme de vie@nartificielle E"@p@c10Une bataille de ventes contre@n@c06Forme de vie artificielle E@c10,@ndirecteur de Dogma : @c06qui sortira@nle plus vite@c10.@pDogma sortira le jeu de Forme de@nvie artificielle E le@n@c05%s@c10.@pPour éviter une chute de part de@nmarché, SGGG doit sortir un@nproduit concurrent avant.@pMais même en sortant avant, on@nperdra des parts si on vend@nmoins.@pLes anciens jeux de Forme de vie@nartificielle E se sont toujours@nvendus à plus de 300 000.@pSi on ne sort pas un jeu qui se@nvend mieux, on n'aura sans doute@naucune chance de gagner.@pLe Tera Drive a choisi @n@c05%s@c10 comme équipe de@ndéveloppement du projet.@pSEGA fera du prochain titre de@n@c05%s@c10 le produit@nphare de cette stratégie@k@ncommerciale.@pObjectif du projet :@n@c05Vaincre Forme de vie artif. E@p@c10Date limite de sortie :@n@c05%s@p@c10Stratégie :@n@c05Vendre 300 000 exemplaires@p@c10Équipe de développement :@n@c05%s@p
+10528	@b99@w2@e@c10Aperçu du projet :@n@c05"Duel contre Dr Dogma"@p@c10Une bataille de ventes contre le@ndirecteur @c06Dr Dogma @c10de Dogma@nsur les @c06ventes à la sortie@c10.@p@c10Dogma sortira un nouveau jeu@ndu Dr Dogma le@n@c05%s@c10.@pPour éviter une chute de part de@nmarché, SGGG doit sortir un@nproduit concurrent avant.@pMais même en sortant avant, on@nperdra des parts si on vend@nmoins.@pLes anciens jeux du Dr Dogma se@nsont toujours vendus à plus de@n800 000 exemplaires.@pSi on ne sort pas un jeu qui se@nvend mieux, on n'aura sans doute@naucune chance de gagner.@pLe Tera Drive a choisi@n@c05%s@c10 comme équipe de@ndéveloppement du projet.@pSEGA fera du prochain titre de@n@c05%s@c10 le produit@nphare de cette stratégie@k@ncommerciale.@pObjectif du projet :@n@c05Vaincre le Dr Dogma@p@c10Date limite de sortie :@n@c05%s@p@c10Stratégie :@n@c05Vendre 800 000 exemplaires@p@c10Équipe de développement :@n@c05%s@p
+10529	@e@c06%s@na utilisé le Pouvoir miracle.@k@n
+10530	@c00%s@nCes temps-ci, %s@na l'air en forme...@p
+10531	Oh !!@k@nUne sorte de révélation !@p
+10532	@c06%s@n"Youhou !"@p"C'est génial !"@n"C'est un chef-d'œuvre pour@nl'éternité !"@p@c00
+10533	@c06Grâce à un éclair@nd'inspiration, la motivation ne@nbaissera pas pendant 10 jours !@p@c00
+10534	@c00%s@nIl se passe de tout pendant@nle développement d'un jeu.@p
+10535	@c06%s@n"Hmm ? Qu'est-ce que c'est ?"@p"C'est quoi ?"@p"Qu'est-ce qui s'est passé ?"@p
+10536	@c00Une visite d'extraterrestres !!@p
+10537	@c00Par un mystérieux pouvoir alien,@nle temps du jeu s'est inversé !@pCe jeu n'a plus aucune règle !@k@n... Un présage, peut-être ?@k@n(Note des devs : c'est juste un@nbonus amusant. Ça ne veut@k@nrien dire.)@p@
+10538	@c06%s@n"Je me sens au top !"@c00@p
+10539	@c00%s@nest passé en mode Top.@p@c06Mode Top activé !@nPas de perte de talent pendant@n10 jours !@c00@p
+10540	@c00%s@n%s@ns'agite régulièrement.@p
+10541	@c06%s@n"Ça ne suffit pas..."@p@c00Hein ?@p@c06"Ça ne suffit pas...@k@nl'amour !"@p"Je n'en peux plus !!"@p
+10542	@c06"Je sors un moment !"@p
+10543	@c00Parti...@k@nOn a beaucoup de personnel@nagité, mais...@n
+10544	@c00 %s@nIl est revenu.@pOh... cette voix ?!@p
+10545	@c00Il est tout remonté.@nMais où était-il passé ?@k@n
+10546	@c00Hmm... voyons... qu'est-ce que@nc'est ?@p
+10547	@c00%s@nOh... cette voix ?!@p
+10548	%s@nDeux amis proches s'emballent@nsur un drôle de sujet.@p
+10549	@c06%s@nQuoi ?!@k@nToi aussi ?! Toi aussi, tu@ncomprends la grandeur de@n"%s" !@p
+10550	@c00... Je ne sais pas trop ce qui@nse passe, mais je suis content@nqu'ils s'entendent.@k@n@c06Grâce à l'amitié, les plafonds@nde talent et de coopération ont@naugmenté !@c00@p
+10551	@c00%s@n%s est@ntombé malade. Je l'ai surmené ?@p
+10552	@c06%s@n"Je ne me sens pas bien... la@nfatigue s'est accumulée..."@p
+10553	@c00%s@nCes temps-ci, %s@ndégage une ambiance@nmorose.@p@c06%s@n"Ugh...@k... ugh."@p
+10554	"Uwaah..."@p
+10555	@c00%s@nest parti en pleurant.@p
+10556	@c00%s est@nen pleine méforme !@pD'après ce que j'ai entendu, son@ntravail n'avançait pas et il@nsubissait beaucoup de@k@npression.@pIl lui faudra du temps pour@nrebondir.@p
+10557	@c00%s@n%s@nest revenu.@p
+10558	@c06%s@n"J-Je..."@k@n
+10559	@c00%s@nUne atmosphère tendue envahit@nla pièce.@p
+10560	@c00C'est grave !!@p@c00%s et@n%s@nse battent !@p
+10561	@c00... Que dois-je faire ?!@k\0@c00La motivation et l'endurance@ndes deux ont baissé !@p
+10562	@c06%s@n"Tais-toi, espèce de@n%s@k@n!"@p
+10563	@c06%s@n"Gh... ! T-Tu l'as dit, espèce@nde@n%s@k@n!"@p
+10564	@c00%s@nLe personnel de dev travaille@navec le danger à chaque coin.@p@c06%s@n"U-Uwaaahhh !!"@k@n
+10565	@c06"Attaque de bug !"@p
+10566	@c00Choisissez votre arme !@p
+10567	%s :@nson cri résonne dans la salle@nde dev.@p%s@nest sans effet sur les bugs !!@p%s est@nvaincu par le bug.@nEndurance et motivation -10.@p
+10568	%s :@nson cri résonne dans la salle@nde dev. Waouh !!@p%s@na vaincu le bug !@p%s :@nendurance et motivation max +3 !@p
+10569	@c00%s@nLe personnel commence à@npaniquer.@p@c06"Ce sont eux !"@k@n"Ils sont là !"@k@n"Aux armes !"@p@c00Qu'est-ce qui se passe ?!@nQue s'est-il passé ?!@p
+10570	@c06"Énorme essaim de bugs !!"@n@c00C'est quoi, ce délire ?!@p
+10571	@c06"Toutes les unités ! Alerte !"@k@n"Hostiles détectés à@n2 heures !"@k@n"Périmètre franchi !"@k@n"Plusieurs intrus dans la salle@nde dev !"@k@n"Je vais le détruire !"@n"Je sais que t'es là, Bug !"@n"Je vais t'éliminer !"@p"Je débranche tout !@n"Prends ça !"@n"Pourquoi tu meurs pas ?!"@p"B-Bon sang, je veux rentrer !"@p"Écrasez tout !"@n"Réduisez tout en miettes !!"@n"J-Je veux rentrer chez moiii !"@p@c00...........@p
+10572	@c00... La bataille acharnée a duré@ntrois jours.@p@c00On a fini par chasser les bugs,@nmais les dégâts de notre côté@nsont considérables.@p@c06L'avancement et les ressources@nont été touchés !@p@c00@e
+10573	@c00%s@nCes temps-ci, %s@nparle beaucoup tout@nseul.@p
+10574	@c00%s@nCe genre de chose arrive dans@nce milieu.@p
+10575	@c05Toc toc !@p@c00Hmm ?@nQuelqu'un est là.@p@c05Personne mystérieuse@n"Excusez-moi..."@p@c05"Y a-t-il un expert en@n%s@nici ?"@p
+10576	@c06%s@n"Euh, ce serait moi..."@p
+10577	@c05"Pardon de vous interrompre."@p"Je suis des RH de@n%s."@p
+10578	@c05"J'irai droit au but : pourquoi@nne pas travailler pour nous ?"@p"%s, ton talent en@n%s@n, c'est ce qu'il nous faut !"@p
+10579	"Pff, que faire..."
+10580	@c00Attends !@n%s !!
+10581	@c00%s@n%s@nse plaint beaucoup.@p
+10582	@e@c00À ce rythme, ça risque de@ntoucher le reste de@nl'équipe...@pQue faire ?@k
+10583	@c00%s@n%s dit@nsouvent ce genre de chose sans@k@nhésiter.@p
+10584	@c06%s@n"Pff, encore cette tâche...@k@n
+10585	@c00C'est grave...@nC'est censé être un argument@nde vente majeur...@k
+10586	@c00%s@nQuelque chose cloche chez@n%s.@p
+10587	"Quelque chose de dangereux !"@k@n
+10588	"Éveil des chakras !"@k@n"Passage en mode Hyper."@p
+10589	@c00%s@nLe personnel agit bizarrement !@p
+10590	"Quelque chose de très dangereux@n!"@k@n
+10591	"Les chakras du personnel se@nsont éveillés !"@k@n"Passage en mode Hyper !"@p
+10592	%s@n@c00Si on continue à bosser dur,@nil arrivera peut-être du bon.@k@n... Peut-être.@p@c00Ces temps-ci, rien de bon@nn'arrive...@p
+10593	@c06@xa !@nOn continue !@k@nDu bon finira par@narriver !@p
+10594	@c06Allez, quoi !@p
+10595	@c06Ne déprime pas !@p
+10596	@c06Grande nouvelle !@p
+10597	@c00@xa@na vérifié les numéros gagnants@ndu billet de loterie acheté@k@nen douce l'autre jour...@p
+10598	@c06Pas possible ! J'ai gagné 100@n000\ !@p@c00Bien sûr, je ne peux pas le@ndire au personnel...@p@c06Le salaire de @xa@na augmenté de 100 000\ !@p@c00Merci à tous !@nJe me sens plein d'énergie !@p
+10599	@c00%s@nCes temps-ci, %s@na un comportement suspect.@p
+10600	@c06%s@n"Ahh, que c'est bon...@nHéhéhé..."@p
+10601	@c06"Euh, pour ce truc, on@n%s@net ça s'est arrangé."@p
+10602	@c06Grâce aux @c00efforts@c06 de@n%s,@nressources améliorées de %s{.@c00@p
+10603	=
+10604	@c00%s J'ai un très mauvais@npressentiment...@pC'est grave !!!@pUn membre du personnel tente de@ns'enfuir.@k@n... Non, il S'ENFUIT !@p
+10605	@e@c06%s@n".......... ?!"@p"Hein... heiiin... ?"@p"C'est devenu très calme."@p"Où sont-ils tous passés ?"@p"Ils sont en retard..."@p"Qu'est-ce qu'ils font ?"@p"......................."@p
+10606	@c00Le personnel s'est enfui !!@p@c00Quel jeu scandaleux !!!@p
+10607	@c00%s@nOn dirait que %s@na fait quelque chose...@p
+10608	@c06%s@n"Ah... zut, j'ai merdé !"@p
+10609	@c00C'est grave !@nPar la négligence de@n@c06%s@c00, un virus@k@ninformatique est entré !@p
+10610	Donnez des consignes pour@nréagir !@k@n
+10611	%s@nOh ? On dirait que quelqu'un@nest venu nous voir.@p
+10612	@e@c00%s a utilisé@nde la polyvitamine E.@k@n
+10613	@c00%s@nÇa a été dur à bien des égards,@nmais on est enfin arrivés là.@k@nLa sortie est toute proche !@p
+10614	@c06Félicitations !@pL'équipe "%s"@na atteint 100{ d'avancement.@k@nLe jeu est prêt à sortir sous la@nmarque SGGG.@p
+10615	@c06"Ouais !"@n@c04"Ouaaais !"@p
+10616	@c00%s@nFinalement, %s@ns'est effondré.@p
+10617	@c06%s@n".............................."@p"... Ah, à partir de@nmaintenant..."@p"Je compte sur vous..."@p@c00"%s !!"@p
+10618	@c00La mort de@n"%s"@nne sera pas vaine !@k@n@c06(Il n'est pas mort...@nIl n'est pas mort...)@p@c00Il vivra à jamais dans nos@ncœurs !@k@n@c06(J'ai dit qu'il n'est pas@nmort...)@p@c00Le développement continue !@k@n@c06(Hééé...)@c00@p
+10619	@c00Waouh !!@n%s@nest complètement rétabli !@k@n
+10620	@c06%s@n"C'est parti !"@p
+10621	@c00Oh non !!@n%s@nest complètement inutile !@k@n
+10622	@c06%s@n"Hara-horo-hire..."@p
+10623	@c00Waouh !!@n%s@nrayonne de lumière !@k@n
+10625	@c00Oh non !!@n%s@nest englouti par les ténèbres !@k@n
+10626	@c06%s@n"Oh là là... uwaaa..."@p
+10627	@c00%s@nIl s'est passé quelque chose de@nmystérieux...@p
+10628	@c06%s@n"Hmm ? Hein... ?"@p
+10629	@c00Qu'y a-t-il,@n%s ?@p@c06"C-Ce truc..."@k@n"Je n'y crois pas, mais..."@p@c00Que s'est-il passé ?@p
+10630	@c06"Mon travail, dont je n'ai aucun@nsouvenir, est terminé !!"@p@c00Quoiii ?!@p@c08"Moi aussi !"@k@n@c09"Moi aussi !"@k@n@c10"Pareil de mon côté !!"@p@c08"Ce serait..."@k@n@c09"Aucun doute."@k@n@c10"C'est ça ! Ils sont venus !"@p@c06Tout le personnel en chœur :@n"Les lutins !"@k@n@c00(C'est quoi, ce délire ???)@p
+10631	@c06Personnel :@n"Merci, les lutins !"@p@c00(C'est vraiment normal ?)@p
+10632	%s@n%s@nest venu, l'air sérieux.@p
+10633	@c06%s "J'aurais besoin d'un@nconseil..."@k@n@c00Qu'y a-t-il ?@k@n
+10634	@c00%s@nRéunion d'urgence !@nSujet : stabilité du produit@p
+10635	@c00%s@nRéunion d'urgence !@nSujet : améliorer l'ergonomie@p
+10636	"Le design actuel est assez dur@nà comprendre pour les joueurs,@non voudrait améliorer@k@nles commandes, mais ça prendrait@nbeaucoup de temps."@k
+10637	@c00"C'est assez jouable. Pas le@ntemps, on sort tel quel."@p
+10638	@c00"Corrigez juste le plus grave."@p
+10639	@c00"Même si ça prend du temps,@nrevoyons tout en@nprofondeur."@p
+10640	@c00%s@nRéunion d'urgence !@nSujet : problèmes graphiques@p
+10641	"Le jeu est de qualité mais a@nquelques artefacts graphiques.@nIls ne se voient pas trop,@k@ncela dit..."@k
+10642	@c00"Ça se voit à peine. Pas le@ntemps, on sort tel quel."@p
+10643	@c00"Corrigeons au mieux dans les@ndélais."@p
+10644	@c00"Pas de compromis sur la@nqualité ! Corrigez tout !"@p
+10645	@c00%s@nRéunion d'urgence !@k@nSujet : révision de@nl'orientation du concept@p
+10646	@c06%s@n"La qualité graphique est haute,@nmais elle ne colle pas au@k@nthème du jeu.@k@nJe pense qu'il faut recadrer@nla direction..."@k
+10647	@c00"Respectons le concept@nd'origine. Allez-y, revoyez en@nconséquence."@p
+10648	@c00"Ça a l'air bien, revoyons dans@ncette direction."@p
+10649	@c00"Pas le temps. Ne vous attardez@npas trop sur les détails."@p
+10650	@c00%s@nRéunion d'urgence !@k@nSujet : réduire le chargement GD@p
+10651	@c06%s@n"Les chargements sont trop longs@nentre les écrans.@k@nIl faut les raccourcir, mais@nça augmentera notre charge@nde travail."@k
+10652	@c00"On peut jouer sur la mise en@nscène ? Un fondu ou un truc@ndu genre..."@p
+10653	@c00"Des chargements courts, c'est@ntoujours mieux. Réduisons-les.@nJe compte sur vous."@p
+10654	@c00"Ça ne va pas comme ça ? C'est@nlong, mais les effets sont@nplus spectaculaires..."@p
+10655	@c00%s@nRéunion d'urgence !@k@nSujet : manque d'attrait@p
+10656	@c06%s@n"Je le trouve assez fun tel@nquel...@k@nmais il manque quelque chose,@nje ne sais pas..."@k
+10657	@c00"C'est bien comme ça.@nIl me semble bien fait."@p
+10658	@c00"Il faudrait un gameplay plus@ninnovant, je pense."@p
+10659	@c00"Rendons la présentation plus@nspectaculaire. Ça aidera les@nventes, c'est sûr."@p
+10660	@c00%s@nHein... ?@p
+10661	@c05Annonce :@n"Responsable de projet SGGG@n%..."@p"Veuillez vous rendre en salle@nde réunion immédiatement."@p

@@ -1,0 +1,59 @@
+10662	@c00Qu'est-ce que ça peut être ?@p
+10663	@c00%s@n... Hein ?@p
+10664	@c05Annonce :@n"Responsable de projet SGGG@n%s..."@p"Le directeur des opérations@nspéciales Cool vous demande."@p"Veuillez vous rendre en salle@nde réunion immédiatement."@p
+10665	@c00%s@nQuelqu'un a@ncomplètement épuisé son énergie.@p
+10666	@c06%s@n"Je suis complètement à bout."@p@c00%s :@ncapacités au plus bas.@p
+10667	@c08"Bonjour...@k@n@c08%s est là ?"@p@c00............... ?!@k@nHein ? On vient nous rendre@nvisite.@p
+10668	@c08"Je viens suite à une demande@nde récupération d'endurance !@pJe suis Izumi. Enchantée !@pBien, je vais restaurer les@nparamètres de tout le monde !"@p
+10669	@c08"Hya !"@p
+10670	@c06La Source de soin agit !@p@c06Tout le personnel récupère@n50 points d'un coup !@c00@p
+10671	@c08@e"Alors ? Ça a marché ?"@p
+10672	@c08"@k@n@c08"Bon, à bientôt !"@p
+10673	@c10"Bonjour !@k@n@c10C'est bien chez %s ?"@p@c00....... ?!@k@nHein ? On vient nous rendre@nvisite.@p
+10674	@c10"Je viens aider tout le monde à@nrécupérer son endurance !"@p@c10"Je suis Sachi.@nEnchantée !"@p@c10"Bon, on commence les soins@npour tout le monde !"@p
+10675	@c10"Tenez !!"@p
+10676	@c06Le Don de la mer agit !@p@c06Capacités du personnel +100,@net stats max +5 points !@c00@p
+10677	@c10@e"Alors ? Ça va mieux ?"@p
+10678	@c10"On rejoue un de ces jours !@nSalut !"@p
+10679	@c10"Bonjour.@k@n@c10C'est bien ici que se@ntrouve %s ?"@p@c00....... ?!@k@nHein ? On vient nous rendre@nvisite.@p
+10680	@c10"Je viens restaurer l'endurance@nde tout le monde."@p@c10"Je suis Megumi.@nEnchantée."@p@c10"Bien, commençons la@nrécupération."@p
+10682	@c06Le Don de la nature agit !@p@c06Toutes les capacités@nrécupérées ! En bonus, stats max@n+10 points !@c00@p
+10683	@c10@e"Bon, au travail maintenant.@nÀ la prochaine fois.@nHihi."@p
+10684	@c00Tout le monde ! Super boulot !@pC'est soudain, mais... et si on@npartait aux sources chaudes ?@p@c05"Ohh, les sources chaudes !" @c06"Il@ny a des singes, là-bas ?" @c08"C'est@nbon pour les articulations,@k@nhein ?"@p@c09"Ahh, ça a l'air génial."@n@c10"Une petite pause, c'est vital."@n@c11"Allons-y tout de suite."@p@c00... Et ainsi commence un voyage@nde 10 jours aux sources chaudes@navec le personnel !@p
+10685	@c06Personnel :@n"Waouh ! Une source chaude !"@p@c08"Je suis trop content d'être@nvenu !" @c09"Je revis !" @c10"Ce@nparadis, le paradis pur."@p
+10686	Stats du personnel au maximum !@p
+10687	@c06@ePersonnel :@n"On ne veut pas rentrer..."@p
+10688	@c00Tout le monde ! On part à@nHawaï ! On part tous à Hawaï !!@p@c05"Genre... Hawaï, à l'étranger ?"@n@c06"Sérieux ?"@n@c08"C'est pas possible."@p@c09"Bah, ça tombe bien." @c10"Des trucs@nqui n'arrivent jamais..." @c11"Si@nseulement c'était vrai..."@p@c12"Bon, au boulot."@n@c13"Ne dites pas de bêtises, svp."@n@c14"J'y ai cru une seconde."@p@c00Pff... personne ne me croit !@p@c00... Et ainsi,@k@non part tous 30 jours@nà Hawaï !@p@c06Personnel :@n"Non ?! Pour de vrai ?!"@p
+10689	@c08"C'est Hawaï..."@n@c09"Waouh... c'est ça, Hawaï ?"@n@c10"C'est un rêve ?"@p@c11"C'est la première fois que je@nvais dans un endroit pareil."@n@c12"Waouh, regardez ces beautés !"@p@c13"C'est vrai que des stars@nviennent ici ?"@p
+10690	@c06Stats du personnel au maximum !@nEt les plafonds montent grâce@nà l'âme purifiée !!@p
+10691	@c06@ePersonnel :@n"On aura un mois de retard en@nrentrant..."@p
+10692	@c00%s@nÇa devait arriver un jour...@p
+10693	@c06Personnel :@n"Q-Quelque chose de terrible est@narrivé !!"@p@c00Mais qu'est-ce qui se passe ?@p@c06"La personne qu'on a renvoyée@nrécemment..."@k@n@c00Quoi, elle ?@k@n
+10694	@c06"Elle nous en veut pour son@nrenvoi, et a porté plainte@ncontre Segagaga !"@p@c00Q-Quoi !!!@p
+10695	@c06"Entre les frais d'avocat et@nles indemnités, on a perdu 5@nmillions de yens, facile."@p@c00Non mais !!@p
+10696	@c00............@k@nSoupir...@k@nDire qu'une chose pareille@npuisse arriver...@pÊtre adulte... c'est dur.@p
+10697	@c00%s@nAujourd'hui, c'est Noël.@p
+10698	@c00%s@nComme d'habitude, vous-savez-qui@nest venu.@p
+10699	@c05"Bonjour."@p@c00Hmm ? On dirait que quelqu'un@nest venu.@p
+10700	@c00Une interview pour un magazine@nde jeux vidéo !@p@c05%s@n"Salut, comment ça va ?@nMerci de nous recevoir."@p@c05"J'aimerais poser quelques@nquestions sur le jeu que vous@ndéveloppez."@p\0@c05"D'abord, quels sont ses@npoints forts, selon vous ?@p@c00Je dirais que ses points forts@nsont...@k
+10701	@c05"Allons droit au but : quand@ncomptez-vous le sortir ?"@p
+10702	@c05"Je vois... c'est encore secret,@nhein ?"@p"Dur... pas grand-chose à@nécrire, alors."@p"Je repasserai plus tard..."@p
+10703	@c05"Quoi ?!@nIl ne reste même pas un mois ?!"@p
+10704	@c05"D'accord, il reste environ un@nmois, hein ?"@p
+10705	@c05"Compris... donc environ deux@nmois, c'est ça ?"@p
+10706	@c05"Donc on parle d'une sortie@nen hiver ?"@p
+10707	@c05"Donc il sort au printemps ?"@p
+10708	@c05"Donc il sort en été !"@p
+10709	@c05"Je vois... donc sortie prévue@nvers l'automne !"@p
+10710	@c05"Je vois ! La bataille des@nventes de fin d'année !"@p
+10711	@c05"Oui ! Quel scoop !"@k@n"Je dois filer !@nMerci beaucoup !@nAu revoir !"@p
+10712	@c00%s@nL'équipe sous-traitante doit@nêtre en train de finir...@p
+10713	@c06%s "À propos de la tâche@nsous-traitée récemment...@p
+10714	@c06On dirait qu'elle a été terminée@ncomme prévu."@p
+10715	@c06Il y a eu de petits soucis,@nmais ils ont fini par la@nterminer."@p
+10716	@c06On dirait que ça n'a pas avancé@ncomme prévu...@k@nLa date de fin n'était pas@nidéale..."@p
+10717	@c06Sans nouvelles, je suis allé@nleur demander directement...@k@n... et en fait, ça n'a pas@navancé du tout !"@p
+10718	@c06"Par précaution, j'ai récupéré@nune partie de ce qu'ils avaient@nfait."@k@n@c00C'est incroyable...@k@nVous n'avez pas l'air contrarié,@nmais ça arrive souvent ?@p
+10719	=
+10720	Encore une journée paisible.@p
+10721	@c06... Franchement, j'ai beau@nimaginer, je n'ai que des idées@nde jeux que j'ai déjà faits.@k@nJe n'ai aucune idée nouvelle...@k@n

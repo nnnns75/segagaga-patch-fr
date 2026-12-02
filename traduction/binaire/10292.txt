@@ -1,0 +1,129 @@
+10292	Un classique du "puzzle en mouvement".@nC'est juste... l'écran LCD de la Game Gear@nfatigue un peu les yeux.
+10293	Des quiz tranquilles sur Game Gear !@nParfait avec un onigiri en voyage.
+10294	Le mystérieux Headdy qui lance sa tête :@non ne sait toujours pas ce que c'est.
+10295	Un titre légendaire. Les ennemis animés@nétaient révolutionnaires. Tomber sur cinq@nzombies d'un coup, c'était la tragédie...
+10296	Une fonction spéciale connue des initiés.@nJouer via modem ! Si vous l'avez,@nvantez-vous autant que vous voulez.
+10297	Une compilation à la jaquette tape-à-l'œil.@nElle contient des jeux plutôt rares,@net reste populaire aujourd'hui.
+10298	Encore une compilation à jaquette voyante.@nMoins populaire que la première, allez savoir,@nmais une trouvaille rare et précieuse.
+10299	Un RPG à l'univers unique. Le jeu original@nétait assez choquant : après tout, les ennemis@ndes démons étaient des aliens.
+10300	=
+10301	Un classique culte !@nUn contenu riche, de beaux graphismes,@net une jaquette absolument magnifique.
+10302	Un titre qui a poussé la Saturn à ses limites.@nDes astuces techniques intenses pour recréer@nun monde de rêve. Ils ont tout donné.
+10303	Un action-RPG soigné.@nChaudement recommandé, en toute confiance,@nalors achetez-le.
+10304	Ecco le dauphin CD@nUltrasons - Défilement raster -@nLa jaquette étrangère est terrifiante.
+10305	Un grand RPG pour le Mega CD.@nIl a mis une éternité à sortir, c'était@nangoissant, mais c'est une œuvre passionnée@net ambitieuse.
+10306	Un shoot-action à défilement vertical.@nLe mode 2 joueurs va, mais juste une chose :@nrendez la difficulté un peu plus douce.
+10307	Un jeu d'action de la fin de la Master System.@nGraphismes plutôt bons, mais encore une fois :@nrendez la difficulté un peu plus douce.
+10309	Il arrive avec le dernier train de la nuit.@nUn contrôleur classe qui a envoyé tant de@nsalariés droit au dépôt ! C'est un train dans@nlequel vous ne voulez pas monter !
+10310	Un shoot vertical de la fin de la Master@nSystem. Rare et assez populaire, paraît-il.@nLe thème principal héroïque est un plus.
+10311	C'est du golf de niveau Masters.
+10312	Un labyrinthe exclusivement en 3D.@nLa perspective intense impressionne,@nmais la difficulté est assez élevée...
+10313	Le hérisson mondialement connu, pas besoin@nd'explication. Continue de protéger SEGA.
+10314	La suite d'un chef-d'œuvre connu.@nC'était fun... c'était fun...
+10315	Vous connaissez Puyo : cette fois, un épisode@nbourré d'énigmes. Encore.
+10316	Les aventures familières d'Arle.@nC'est devenu une série, et chaque épisode@nest assez populaire.
+10317	Un titre tardif de la Saturn.@nTrès bien fait et fun.@nWah-wah-wah-ra-ra-ra-ra...
+10318	Un garçon qui rêvait d'aller plus loin que@ntous mise sa fortune sur la course finale !@nIl ne peut pas perdre ! Son épreuve de courage@nsent le danger... qui tire les ficelles ?
+10319	Il n'a pas marché au Japon, mais a cartonné à@nl'étranger. Comme prévu, la difficulté est@nrude : très style occidental.
+10320	Un shoot horizontal très ambitieux.@nSon univers, construit avec soin depuis la base,@nest intéressant, mais peut-être pour ça, les@nvisuels sont un peu sombres dans l'ensemble.
+10321	C'est la fête ! C'est un quiz !@nUn jeu de quiz très bien fait qui devient@nvraiment fun à plusieurs.
+10322	Le hérisson le plus célèbre du monde, encore.@nContinue de protéger SEGA, encore plus.
+10323	"Seul le fun compte !" : un ragoût d'ego de@ndéveloppeurs donne un plat brouillon.@nPas mauvais, mais l'odeur rebutante est dure@nà ignorer.
+10324	La série Puyo bien connue : cette fois, un@npuzzle où il faut vider le plateau@nen un nombre de coups donné.
+10325	Un classique emblème du SEGA d'antan.@nUn pingouin mignon en est la star, mais@nsérieux, c'est quoi ce pingouin rouge ?
+10326	La suite du populaire jeu à blocs qui tombent.@nPlein de nouvelles variantes de jeu@nont été ajoutées.
+10327	Sonic devient flipper ?!@nLa démo d'intro est étonnamment agréable.
+10328	Ouvert au bout du monde ! Sauvez une pharmacie@nen crise dès l'ouverture ! Les aventuriers ne@nviendront pas pour "Herbe". Relancez la boutique@navec le légendaire "Yakult" !
+10329	La divination au tarot sur Game Gear ! Pensé@npour le format portable : tirez les cartes@ndehors, où et quand vous voulez !
+10330	La grande aventure d'Arle, bien connue.@nLe premier jeu de la série.
+10331	Un mystérieux jeu de golf à filles.@nLes ennemis avaient un bon côté parodique.
+10332	Un titre scandaleux et simplement génial.@nAvec le nom d'ennemi tout aussi déroutant@n"Vookimedro", il a laissé un souvenir@ntraumatisant.@p
+10333	On ne berne pas sa femme avec des souvenirs...@n"3560\" : la voix du taxi résonne froidement.@nL'ombre menaçante de l'épouse démoniaque...@nTenez bon, mari ! Demain, on retourne bosser !
+10334	Baignez-vous dans d'innombrables sources et@nmontez de niveau ! Bien au chaud, on gagne des@nniveaux ! Même les ennemis sont K.O.@npar les aperçus séduisants sous la serviette !
+10335	On ne racolerait sans doute pas sur un champ@nde bataille...@nVoici un nouvel épisode de la "Série des@nconcepts absurdes" ! Le 7e est un shoot !@nSera-t-il jouable cette fois !?
+10336	Armé d'une mitrailleuse, volez la marmite et@nlancez des grenades pour capturer le crabe.@nRegrettez tant que vous voulez, trop tard pour@nle rendre discrètement !@nVous seul pouvez les arrêter !
+10337	Entraînement au sabre ! Tranchez les chiens@nerrants qui arrivent ! Mais ne les tuez pas !@nLa moindre pression du bouton peut décider@nde l'issue dans cette action au sabre.
+10338	Faites tomber les forts de leur piédestal !@nPas le temps de plaindre les faibles !@nCe n'est pas le moment de s'inquiéter d'un@nkimono raide ! La voie de la courtisane est@nlongue et périlleuse.
+10339	Il y a des tonnes de mini-jeux.
+10340	Il y a encore plus de mini-jeux.
+10341	Il y a des tonnes de devoirs...@nNon, attendez. C'est un pack 2-en-1 pas cher.
+10342	Il y en a encore plus dans le couloir...@nNon, attendez. C'est aussi un pack 2-en-1.
+10343	Un puzzle-action amusant avec des cartes.@nUn système unique qu'on voit rarement,@nmais plutôt bien fait.@nÇa tourne et ça vire.
+10344	Une des dernières sorties de la console.@nC'est un jeu d'aventure, mais il installe@nplutôt bien l'ambiance.
+10345	C'est du foot de classe mondiale.
+10346	Vous le connaissez : le hérisson préféré du@nmonde. Continue de protéger SEGA.
+10347	Un perso maladif enrhumé se déchaîne !@nSon air fragile attire la compassion,@nmais esquivez les obstacles !@nUn lit douillet attend à l'arrivée !
+10348	Vivez l'excitation de Monaco sur Game Gear !@nCroustillant dehors, cœur de haricots rouges@nfondant... oups, ça, c'est un monaka.
+10349	La suite du populaire "Arliel".@nBeaucoup ont réclamé un portage sur console@nde salon, mais ça reste le dernier@népisode.
+10350	Wonder Boy, désormais jouable sur Game Gear !@nEmportez-le en voyage, avec quelques@nchikuwa aussi !
+10351	Pour une raison inconnue, il est considéré@ncomme un titre légendaire.
+10352	Un RPG de donjon dans un labyrinthe obscur.@nRamassez des touffes de laine des moutons@nguides en chemin. Tout est essai et erreur@ndans le dédale souterrain !@nC'est quoi, "Milwa" ? Connais pas !
+10353	Un chef-d'œuvre bien connu.@nD'une qualité exceptionnelle, avec même@nun éditeur de niveaux en bonus.
+10354	Sonic qui drifte !?@nUn titre surprenant possible seulement sur GG.
+10355	Sonic dans un labyrinthe !?@nAssez obscur : vous connaissez ?
+10356	Un portage fidèle de l'arcade.@nÀ l'époque, une sortie très bienvenue.@nLa version Mega Drive a une jolie touche perso.
+10357	Vêtus de pourpre, leur regard transperce le@nmal tandis qu'ils fixent le ciel ! Avec une@nténacité sans faille, ils traquent le mal dans@nun jeu d'action stylé !
+10358	Ninja ! Gaiden !@nUn portage à rebours adoré à l'étranger.@nAura-t-on un jour un épisode officiel ?
+10359	Un RPG roguelike bien connu.@nIl était en fait assez pionnier...@nAh, s'il était sorti à une@nautre époque...
+10360	Le titre se traduit en japonais par@n"Kage no Mai". Le chien ninja est adorable.@nLa jaquette étrangère, elle, est plutôt@nhilarante.
+10361	C'est du minigolf !@nUn mini-jeu jouable dans la Game Library,@nplutôt fun, en fait.
+10362	C'est un jeu de basket super réaliste.
+10363	Un jeu de combat à la saveur intense.@nLe logo "Bushido" lui donne un air viril.@nMême si, franchement, rien n'y fait@nvraiment samouraï...
+10364	Un chef-d'œuvre légendaire de l'arcade qui a@nchangé le monde. Le portage a fait un bel@neffort : après tout, il avait sa propre puce.
+10365	Désormais au pluriel !@nPeu le savent, mais la version arcade@ns'est plutôt bien vendue à l'étranger.
+10366	Le premier titre du Mega RPG Project !@nUne conception plutôt complexe, mais la@njaquette était hilarante.
+10367	Un chef-d'œuvre qu'on pourrait appeler@nl'étincelle de la Saturn. Beaucoup ont acheté@nune Saturn pour ce jeu précis.
+10368	Une super ligue !
+10369	Un mahjong plein de personnages hauts en@ncouleur. "Mahjong COP" ? Je ne crois pas que@nce soit un vrai métier...
+10370	Un action-RPG à la musique d'intro superbe.@nMaître Hiro y aurait mis tout@nson cœur.
+10371	Un mahjong bien fait.
+10372	Un chef-d'œuvre qu'on pourrait voir comme le@n2e étage de la fusée Saturn. Encore plus de@ngens ont acheté une Saturn grâce à lui.
+10373	Un animal numérique pour partager votre vie@nest arrivé !@nSes gestes adorables ont lancé une mode@ninattendue chez les quadras.@nRéservez vite !
+10374	Un rare titre en écran partagé.@nÇa fait un peu étriqué du coup,@nmais c'est tout à fait jouable.
+10375	Un shoot horizontal atypique dans la série.@nPorté de nombreuses fois, mais la version@nMega Drive déçoit un peu...
+10376	Un jeu d'action où le type d'anneau compte.@nEmpilez assez d'anneaux et...@noh là là, ohohoho.
+10377	Virtua Fighter 1 avec textures !@nC'était si excitant à l'époque.
+10378	Une substance mystérieuse vieillie en fût se@nchange en créature bizarre. À vous de voir@nl'usage ! En maître des saumures, faites@ncomme bon vous semble !
+10379	Une jolie fille en jaquette est la star de@nce shoot horizontal.@nLa chute de colonie du niveau 1 a vraiment@nmarqué.
+10380	Un jeu de foot façon Coupe du monde.
+10381	Un shoot à cinématiques très "Mega CD".@nLes doubleurs donnent tout, mais comme tout@nle monde porte un casque, dur de@ns'attacher...
+10382	Un jeu de quiz amusant.
+10383	Une compilation bien garnie des succès de@nSEGA. Tous géniaux, de quoi jouer@ndes heures.
+10384	L'épisode CD a des graphismes un peu plus@nclasse. Les niveaux 3D sont superbes.
+10385	C'est un jeu (façon) country dynamique.
+10386	Un titre Mega CD ambitieux.@nUne suite est sortie plus tard sur Saturn.
+10387	Un chef-d'œuvre du jeu de course.@nTrès bien fait, il a même eu une suite.
+10388	Maintenant avec turbo !@nIl est passé inaperçu, mais s'il avait marché,@non aurait peut-être eu un@n"Rocket OutRun".
+10389	Un jeu de course futuriste.
+10390	Un shoot en 3D.@nJe me souviens de la version arcade sur le@ntoit d'un grand magasin...
+10391	Un jeu bourré d'histoire de Sega.@nIndispensable pour les fans hardcore.
+10392	La célèbre série de stratégie Daisenryaku.
+10393	=
+10394	Le célèbre Daisenryaku passe en mode@nWorld et Advanced.
+10395	Un coup de corne et c'est l'extase pure !@nVoir tomber les énormes bêtes, c'est intense !@nLes éléphants basculent ! Les girafes tombent !@nLes hippos roulent ! Visez le high score !
+10396	Le premier jeu avec Pepperouchau, conçu comme@nmascotte post-Sonic. Le volume suivant est@nsorti en pack : à ne pas manquer !
+10397	Un légendaire jeu de course bourrin. Le pilote@nse retourne et vous envoie des bisous en@npleine course : dur de se concentrer.
+10398	Ce Hang-On est passé en GP !
+10399	La suite de Mansion of Hidden Souls sur Mega@nCD. Les visuels sont encore plus beaux sur@nSaturn.
+10400	Un RPG soigné où ennemis et alliés se jettent@nensemble dans une mêlée chaotique.@nC'est ça, son charme.
+10401	Pas de la "confiture" à tartiner.@nCelui-ci est bien rempli : une affaire !
+10402	Un RPG tactique aux personnages très classes.@nChaudement recommandé.
+10403	Un jeu d'action-horreur terrifiant.
+10404	Un jeu d'athlétisme très bien fait, devenu un@nsuccès mondial. Il paraît que "décathlon" veut@ndire dix épreuves !
+10405	Séduisez-la avec des friandises ! Si elle mange@ndans votre main, c'est presque gagné ! Il n'y a@nqu'un seul grand amour : visez son cœur avec un@ncoup de cou !
+10406	Si tordu qu'il ne ressemble plus du tout au@nclassique d'origine. Sorti sous la rare bannière@n"vente à durée limitée", ce titre farfelu@nremporte la palme de l'excentricité.
+10407	Un jeu qui a poussé la Mega Drive à ses limites@nabsolues. Visuels ridiculement détaillés : si@nseulement le rythme était meilleur.
+10408	Parfait comme cadeau de Noël !@nUne vraie affaire à l'époque.
+10409	Il faut un permis pour conduire à 18 ans !@nMais des gamins impatients brûlent la gomme@nsans retenue ! Écran de fumée, foncer sans@nregarder en arrière !@nSurveillez votre carburant !
+10410	Consumée ! Consumée jusqu'au blanc !@nLa soubrette qui a envoûté tous les hommes@nfait son entrée ! Pas le temps de plaisanter :@nson charme étourdi est à son comble !
+10411	Obtenez la légendaire "sauce Usuda" et rentrez@npour le dîner, ou la vie de la fille est@nperdue ! Le temps presse ! Un RPG à haut risque@navec une deadline serrée arrive !
+10413	Malgré sa jolie jaquette, ce titre bizarre@nmontre des insectes ultra-réalistes : des@nfourmis. Il dépeint leur rude survie, et@nparvient même à devenir un jeu romantique.
+10414	Un jeu pour ressentir la douceur oubliée de@nla nature et la joie paresseuse de s'y lover.@nSuspendu à un arbre, le regard vers demain,@nvous vous souviendrez@ndu passé désagréable.
+10415	Être princesse, c'est faire des courses à haut@nrisque. Esquivez les assassins avec pour@nseules armes votre sac et un radis daikon !@nFinirez-vous vos courses sain et sauf ?
+10416	Cherchez la bagarre à tout le monde dans la rue,@nvolez à l'étalage comme si demain n'existait@npas ! Si la police vous attrape, c'est fini ! Un@naction-RPG de chaos absolu !
+10417	On ne sait pas trop d'où vient le "bara". On@npourrait croire à un titre blague vu le nom,@nmais il est étonnamment bien fait et vous@nprendra au dépourvu.
+10419	Rare de trouver un titre et un contenu aussi@ndirects. Avec tous les outils de l'Antiquité à@nnos jours, livrez-vous à la torture.@nFaites-les avouer à temps et@nvous gagnez !
+10420	Le braconnier se lève ! Faites accuser@nd'innocents animaux de vos crimes sans vous@nsalir les mains, et laissez la loi de la nature@nfaire le reste. Ce shoot scandaleux est@narrivé !
+10421	Le coup qui fige l'ennemi en l'air revient !@nCe jeu d'action fou plein d'attaques absurdes@nrevient, à peine (non, certainement pas) dans@nles limites des lois de protection animale !
+10422	J'aurais préféré ne pas voir... Les directeurs@ndu projet ont connu des fins mystérieuses les@nuns après les autres. Personne n'a fini le jeu,@npas même les développeurs. Un jeu entouré de@nrumeurs glaçantes.
+10423	"Si seulement j'avais choisi un autre dîner..."@nQu'est-ce qui a cloché ? Le menu ?@nVos courses du soir déclenchent un meurtre.

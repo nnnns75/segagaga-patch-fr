@@ -1,0 +1,546 @@
+8775	Attrait prévu :
+8776	Inconnu
+8777	à
+8778	 pts de hausse
+8779	Cette équipe mène déjà une autre action promotionnelle.
+8780	Pas de nouvelle action promo avant le mois prochain.
+8781	Nous allons mener cette action.
+8783	Attrait inchangé.
+8784	L'attrait a un peu augmenté.
+8785	Attrait en hausse de %s{
+8786	Impact de l'action promo :
+8788	@e@c00Haut/Bas : choisir un@nprestataire, puis A pour@nvalider. (Annuler : bouton B)
+8789	Prestataire : %s
+8790	(Pas de contrat possible)
+8791	Remarque : %s
+8792	Niveau de risque : %s
+8793	@e@c00Haut/Bas : choisir la commande,@npuis A pour valider.@n(Bouton X : frais d'urgence)
+8794	Détail de la tâche : %s
+8795	Coût : %s
+8796	 (Frais d'urgence)
+8797	Avancement : + %s{  Délai : %s
+8798	@e@c00Valider : A@nRefuser : B
+8799	Prestataire : %s
+8800	Tâche : "%s"
+8801	Budget %s, délai : %s
+8802	La commande va être passée. OK ?
+8804	La tâche est "%s"
+8805	Commande passée.
+8806	Fin prévue : %s
+8807	Quel salaire modifier ?@n
+8808	=
+8810	@eHaut/Bas : choisir le montant,@npuis A pour valider.
+8811	@   Montant : %s
+8812	 actuel
+8813	 hausse
+8814	 baisse
+8815	Salaire de %s
+8816	%s modifié
+8821	(Équipe chargée de la riposte : %s)
+8822	Sortie du jeu de Kaorin :
+8823	Sortie du jeu Forme de vie artif. E :
+8824	Sortie du jeu du Dr Dogma :
+8825	@e@c00Équipe %s :@nL'avancement est sous les 100{.@nIl faudrait faire un effort.@k@n
+8826	@e@c00Équipe %s :@nIl est enfin temps de sortir le@njeu.@k@n
+8827	Un chef-d'œuvre choc qui fait@nbouillir le sang et danser@nla chair
+8828	Un chef-d'œuvre inachevé
+8829	@c06Avec ce niveau de finition,@nje pense qu'on peut sortir..."@p
+8830	@c06Avec un personnel pareil,@nla route s'annonce dure..."@p
+8831	"Le budget est de %s0000\ par@nmois, hors personnel.@nQu'en pensez-vous ?"@p
+8832	@c06Je vois. Dans ce cas, faisons@ncomme ça.@p
+8833	@c06"C'est ça ! Voilà l'esprit !@nPréparez le budget, encore et@nencore !"@p
+8834	@c06"Hmm... vous dites ça, mais on@nest déjà à fond."@p
+8835	@c06"Hmm... même si vous dites ça,@nc'est un peu... enfin..."@p
+8836	@c06"Je vois... osons peut-être@nrevoir le plan."@p
+8837	@c06"Je le refais et je reviens."@p
+8838	@c06"Je le rapporterai."@p
+8839	@c06"J'ai ma fierté, moi aussi. Je@nne peux pas descendre plus@nbas..."@p
+8840	@c06"Je vois... si c'est votre avis,@non prendra la voie facile."@p
+8841	@e@c06On n'en est pas au stade où je@npeux parler des détails.@nLaissez- moi un peu d'air ?@k@e
+8842	@e@c06L'alpha étant terminée,@nj'aimerais revoir les détails@nde ce jeu.@k@e
+8843	@e@c06La bêta étant terminée,@nj'aimerais revérifier le contenu@ndu jeu.@k@e
+8844	@e@c06Le développement touche à sa@nfin. J'aimerais vérifier une@ndernière fois le contenu.@k@e
+8845	@e@c06%s@n@c00Il s'en est passé, mais au@nfinal...@p@c00L'image est...@n@c06"%s"@c00@p@c00Le thème est...@n@c06"%s"@c00@p@c00Le genre est...@n@c06"%s"@c00@p... voilà notre choix.@c00@p
+8846	@e@c06Ça commence à prendre forme.@nMaintenant, le contenu du jeu...@p
+8847	@e@c06Le travail avance bien. J'ai@nl'impression qu'un thème se@ndessine...@p
+8848	@e@c06Hmm ? Le contenu du jeu ?@nL'image commence à se@npréciser...@p
+8849	@e@c06On n'en est pas au stade où je@npeux parler du contenu.@nVous pouvez attendre un peu ?@k@e
+8850	@e@c06L'image de ce jeu, c'est...@n@c05"%s"@n@c06C'est l'ambiance, je pense.@p
+8851	@e@c06Le thème de ce jeu, c'est...@n@c05"%s"@n@c06C'est ce que j'aimerais faire.@p
+8852	@e@c06Quant au genre...@n@c05"%s"@n@c06... qu'en dites-vous ?@p
+8853	@e@c06"Hmm, dans ce cas, il faudrait@nenviron %s0000\@npar mois. Ça vous va ?"@k
+8854	@c06"Je vois... on devra continuer@ncomme ça."@p
+8856	@c06Je vois. Dans ce cas, on va@nforcer un peu plus."@p
+8857	@c06Je vois... je suppose qu'on@nn'y peut rien."@p
+8858	@ Retourner au QG ?
+8861	Utiliser un objet
+8862	Orientation du jeu
+8863	Promo et publicité
+8864	Ressources humaines
+8865	Investissement
+8866	Ajuster les salaires
+8867	Planning de Dogma
+8868	Sortir le jeu
+8869	Retour au QG
+8870	État catastrophique
+8871	Dev presque impossible
+8872	Gros obstacles au dev
+8873	Obstacles importants
+8874	Développement difficile
+8875	Développement en retard
+8876	Problèmes de développement
+8877	Petits problèmes de dev
+8878	Manque de consommables
+8879	Légère usure des ressources
+8880	Aucun désagrément
+8881	Nouveau logiciel d'aide au dev
+8882	PC haut de gamme
+8883	Logiciel CG haut de gamme
+8884	PC dernier cri
+8885	CG dernier cri
+8886	Station de travail dernier cri
+8887	Studio de capture
+8888	Locaux à Hawaï
+8889	Filiale studio de cinéma
+8890	C'est exagéré
+8891	L'équipe mène une autre action promo.
+8892	Aucune promo avant le mois suivant.
+8893	Postez sur un forum si vous
+8894	voulez faire connaître le jeu.
+8895	Poster sur un forum
+8896	Notoriété par l'effort constant
+8897	Engager des doubleurs célèbres
+8898	Conquérir le cœur des fans
+8899	Engager des grands designers
+8900	Impressionner les passionnés
+8901	Pub d'une page en magazine
+8902	Faire connaître le nom
+8903	Pub de 2 pages en magazine
+8904	Accroître la notoriété
+8905	Panneau géant à Shibuya
+8906	Toucher le grand public
+8907	Sortir un CD single
+8908	Notoriété par tie-in
+8909	Pubs magazine pendant 4 semaines
+8910	Attirer l'attention avec éclat
+8911	Pub à la radio
+8912	Discret mais efficace
+8913	Affréter un bus promo
+8914	Faire tourner un bus promo
+8915	Pubs sauvages dans les trains
+8916	Surprendre et se faire remarquer
+8917	Démos en boutique partout
+8918	Envahir les boutiques de démos
+8919	Démo pour les magazines
+8920	Faire jouer, créer le buzz
+8921	Pub sur une télé locale
+8922	La pub télé, c'est la clé
+8923	Caravane promo nationale
+8924	Grande campagne sociale
+8925	Pub télé nationale de 15 s
+8926	La force d'une campagne nationale
+8927	Adaptation anime confirmée
+8928	Deux saisons + pubs télé
+8929	Pub télé nationale de 30 s
+8930	Le créneau de rêve en prime time
+8931	Animation des personnages
+8932	Effets 3D en combat
+8933	Production de motion 3D
+8934	Toutes les cinématiques en CG
+8935	Travaux généraux, toutes tâches
+8936	CG des démos de l'héroïne
+8937	Graphismes des événements
+8938	Cinématiques de démo en CG
+8939	Écriture du scénario
+8940	Objets 3D des cartes
+8941	CG des ennemis
+8942	Modèles 3D des cartes
+8943	Scénarios secondaires
+8944	Mini-jeux intégrés
+8945	Programmation générale
+8946	Interface utilisateur
+8947	Bruitages généraux
+8948	Musiques générales
+8949	Routines de mouvement ennemi
+8950	Optimisation du chargement
+8951	Optimisation de l'affichage
+8952	IA des ennemis
+8953	IA des personnages
+8954	Bibliothèque 3D rapide
+8955	Société "A"
+8956	Une société moyenne réputée.
+8957	Gestion rigoureuse, bon travail.
+8958	(Plutôt fiable)
+8959	Société "B"
+8960	Jeune société issue d'un grand groupe.
+8961	Équipe aguerrie, devs expérimentés.
+8962	(Plutôt excellente)
+8963	Société "C"
+8964	Équipe vétéran, rodée aux portages.
+8965	Travail inégal, mais le patron aide un peu.
+8966	(Un peu inquiétante)
+8967	Société "D"
+8968	Freelances ayant quitté le salariat.
+8969	Vivent du doujinshi. Pas chers.
+8970	(Peu fiable)
+8971	Société "E"
+8972	Dev solitaire mystérieux, très doué.
+8973	Travail génial, mais a tendance à lâcher.
+8974	(Un pari)
+8975	4 mois
+8976	3 mois
+8977	2 mois
+8978	1 mois
+8979	2 semaines
+8980	1 semaine
+8981	3 jours
+8982	Le jour même
+8983	Cette équipe sous-traite déjà
+8984	du travail à un prestataire.
+8985	Fin prévue des travaux :
+8987	Sortie du jeu de Dogma :
+8988	Aucune sortie prévue chez Dogma
+8989	Travailler encore un peu
+8990	Sortir le jeu
+8991	La décision a été prise
+8992	de lancer la sortie.
+8993	Les ventes commencent aussitôt.
+8994	Le jeu n'est encore qu'au
+8995	stade pré-bêta.
+8996	Dans l'état actuel,
+8997	impossible de le sortir.
+8998	Image
+8999	Thème
+9000	Genre
+9001	@c06"Franchement, je ne vise pas@nle succès cette fois...@k@n
+9002	@c06"Je pense tester le marché avec@nun jeu simple et léger cette@nfois...@k@n
+9003	@c06"Je vais jouer la prudence avec@nun jeu pas cher...@k@n
+9004	@c06"Un budget modéré pour augmenter@nles ventes cette fois...@k@n
+9005	@c06"Cette fois, je veux pousser un@npeu et faire un jeu qui marche@net fasse parler de lui...@k@n
+9006	@c06"Je veux que l'équipe se donne@nà fond pour viser un succès...@k@n
+9007	@c06"Je pense pousser fort pour@nfaire un gros vendeur, un pilier@nde nos revenus...@k@n
+9008	@c06"On met le paquet : un jeu@népique ! Je pense tout miser@nsur celui-là...@k@n
+9009	@c06"On vise un énorme succès !@nDigne du panthéon. Je pense@nmême à une franchise...@k@n
+9010	@c06"Hmm, cette fois, on le tient.@nC'est une superproduction !@k@n
+9011	À ce rythme, on devrait y@narriver sans problème."@p
+9012	À ce rythme, je pense que tout@nira bien."@p
+9013	Avec le personnel actuel, on y@narrivera peut-être de justesse."@p
+9014	Avec le personnel actuel, il@nfaudra sans doute plus de@ntemps."@p
+9015	Vu l'état du personnel, ça@nrisque d'être un peu@ndur..."@p
+9016	Vu l'état du personnel, ça@nrisque d'être très dur."@p
+9017	Vu l'état du personnel, on ne@nfinira jamais. On peut avoir@ndes renforts ?"@p
+9018	Il faut plus de monde. On ne@nfait pas un succès en étant@npingre."@p
+9019	Faire moins cher.
+9020	Continuer tel quel.
+9021	Faire plus d'efforts.
+9022	C'est vain. Laisse tomber.
+9023	Fonce et jette-toi à l'eau !
+9024	Tu peux encore, continue !
+9025	Eh bien, adieu !
+9026	@c05Au fond, ce n'est pas très@ndifférent de nos autres jeux.@c06"@p
+9027	@c05Ça devient répétitif... je dois@npeut-être tout repenser.@c06"@p
+9028	@c05À ce rythme, je vais finir par@nfaire un jeu trop proche de mes@nprécédents...@c06"@p
+9029	@c05On n'a pas déjà fait un truc@ncomme ça ?@c06"@p
+9030	@c05Il n'y a pas déjà eu des jeux@nsemblables ?@c06"@p
+9031	@c05J'aimerais faire quelque chose@nde différent...@c06"@p
+9032	@c05... Il est peut-être temps de@npasser à autre chose...@c06"@p
+9033	@c05Je devrais peut-être laisser la@nplace aux jeunes ?@c06"@p
+9034	@c05... Je devrais arrêter ?@c06"@p
+9035	@c05... J'ai peut-être atteint ma@nlimite...@c06"@p
+9036	@c05... Je commence à être@népuisé...@c06"@p
+9037	@c05... J'ai envie de faire autre@nchose...@c06"@p
+9038	@c05... Je ne peux peut-être plus@nêtre en première ligne...@c06"@p
+9039	@c05... Ma créativité s'est@npeut-être tarie...@c06"@p
+9040	@c05... Je ne suis peut-être pas@nfait pour ce métier...@c06"@p
+9041	Cette équipe n'a pas de directeur,
+9042	impossible de rendre compte du dev.
+9043	... Et ainsi, le directeur fit ses
+9044	valises et rentra au pays natal.
+9045	(Indemnité : 3 millions de \)
+9046	Commande indisponible.
+9047	Commande indisponible sur ordre
+9048	du directeur spécial Cool.
+9049	L'équipe ne peut plus développer,
+9050	donc commande inutilisable.
+9051	Planning des sorties Dogma
+9133	@e@c00Tout déséquiper@k@eVous êtes sûr ?@n@l  Non@n  Oui@p
+9135	@c00@eSi vous le jetez, c'est@nla fin de la partie.@p
+9137	@c00@eJeter %s ?@k@eVous êtes sûr ?@n@l  Non@n  Oui@p
+9138	@c00@eInutilisable
+9139	@c00@eNe peut être équipé
+9141	@e@sAucun bluff utilisable
+9142	@e@sPetite récup. de PV
+9143	@e@sGrande récup. de PV
+9146	@ePas assez de rêves.@p
+9147	@eFausse énergie utilisée.@nEndurance +%d points.@p
+9148	@eSieste sur une chaise.@nEndurance au maximum.@p
+9149	@eQuitter ?@n@l  Non@n  Oui@p
+9153	@c00@e%s utilisé.@nENDU au maximum.@p
+9154	@c00@e%s utilisé.@nENDU +%d points.@p
+9155	@c00@e%s utilisé.@nRÊVES au maximum.@p
+9156	@c00@e%s utilisé.@nRÊVES +%d points.@p
+9159	@e@c00@sÉquiper armes/armures ou@nutiliser des objets.
+9160	@e@c00@sPersonnel recruté en donjon.
+9161	@e@c00@sUtiliser les bluffs appris.
+9162	@e@c00@sRetour au QG pour se reposer.@nQuitter la salle de dev fait@npasser 30 jours.
+9163	@e@c00@sUtiliser l'objet choisi.
+9164	@e@c00@sÉquiper l'objet choisi.
+9165	@e@c00@sRetirer tout l'équipement.
+9166	@e@c00@sJeter l'objet choisi.
+9167	@e@c00@sImpossible de fuir maintenant.
+9168	@e@c00@sRetour au QG.
+9175	=
+9176	Segagaga sans fin
+9177	Voir les archives
+9178	Options
+9179	Mini-jeux
+9180	Nouvelle partie
+9181	Continuer
+9185	Jouer l'histoire principale
+9186	Commencer une nouvelle partie
+9188	Jouer au mode Segagaga sans fin
+9189	Hériter d'un fichier et jouer
+9190	Mode Segagaga sans fin
+9193	Voir les objets débloqués (archives)
+9201	=
+9217	Un monde perdu
+9218	Fille médium
+9219	Action
+9220	=
+9222	Rallye
+9224	=
+9225	Jeune fille à la peau douce
+9226	Soleil brûlant et sueur
+9227	Course d'endurance sans limite
+9228	=
+9230	Zombies
+9231	Pistolet optique
+9232	Légende éternelle
+9234	Éveil
+9236	=
+9237	Long voyage
+9238	Royaume lointain
+9239	Alisa, secrétaire Moe Moe
+9240	La femme apparaît
+9241	Secrétaire tueuse
+9242	Aventure
+9243	=
+9244	Encore des zombies
+9246	=
+9247	Allemagne
+9248	Stratégie éclair
+9249	Simulation
+9250	=
+9251	Magie et épées
+9252	Héroïne
+9253	=
+9254	Action BMX
+9257	=
+9258	Princesse capturée
+9259	Action miracle
+9260	=
+9261	Planète animée
+9262	Action surprenante
+9263	=
+9264	Au milieu du ciel
+9265	Action espiègle
+9266	=
+9267	Vaisseau profilé
+9268	Shoot de conte de fées
+9269	=
+9270	Suite
+9271	Nostalgie
+9272	=
+9273	Nouvelle sensation
+9276	=
+9277	Personnages louches
+9279	Action combat
+9280	=
+9282	Mouvements secrets
+9283	Panique !
+9284	On/Off
+9285	Téléporter la salle
+9286	=
+9287	Moto
+9288	GP
+9289	=
+9290	Riche
+9291	2 joueurs
+9292	=
+9293	Ruines du futur proche
+9294	Carte spéciale incluse
+9295	RPG solo
+9296	=
+9297	Épées et temps
+9298	Héritier
+9299	=
+9300	Un certain pays
+9301	3 assistants
+9302	=
+9304	Mini
+9306	=
+9307	Le garçon chevaucheur de dragon
+9308	Shoot 3D
+9309	=
+9310	=
+9311	Le dragon et le garçon
+9312	Conflit
+9313	=
+9314	Mahjong
+9316	=
+9317	Le petit frère de Sonic
+9318	Parfois seul
+9319	=
+9320	Dynamite
+9321	Durs à cuire
+9322	=
+9323	Black-bass
+9324	Défi de pêche
+9325	Sport
+9326	=
+9327	Style latino
+9328	Énergique
+9329	Action musicale
+9330	=
+9331	Pro
+9332	Base-ball
+9333	=
+9334	Planète étrange
+9335	Garçon médium
+9336	Shoot à grande vitesse
+9337	Garçon médium (version Saturn)
+9338	Garçon médium (version GG)
+9339	=
+9340	Voiture rouge
+9341	Plaisir abordable
+9342	Sensations de conduite
+9343	Version Mega Drive
+9344	Fidèle à l'arcade
+9345	Jeu de course
+9346	=
+9347	Combat aérien
+9348	Avions de chasse
+9349	=
+9350	Chasseur supersonique
+9351	=
+9352	Culture japonaise
+9353	=
+9354	Trois guerriers musclés
+9355	Épées et magie
+9356	Action fantasy
+9357	=
+9358	Fusion de bête et d'homme
+9360	=
+9361	Ennemis grotesques
+9362	Frisson de la destruction
+9363	=
+9364	Ne meurt pas facilement
+9365	Sauvetage
+9366	Action spectaculaire
+9367	=
+9368	Homme des cavernes
+9369	Protéger l'île paisible
+9370	=
+9371	Plein de monstres
+9372	Équipement préhistorique
+9373	Pseudo-RPG
+9374	=
+9375	Fille excentrique
+9376	Aventure d'une jeune fille
+9377	Action-RPG épée et bouclier
+9378	=
+9379	Persos en style chibi
+9381	Action-RPG
+9382	=
+9383	Lunettes
+9384	=
+9385	Vieil homme médium
+9386	=
+9387	Encore plus sauvage
+9388	=
+9389	Un peu plus mature
+9390	=
+9391	Jeu de billes en acier
+9393	Variété
+9394	=
+9395	Chine
+9396	Trois Royaumes
+9397	=
+9398	Grand voyage en mer
+9399	Style traditionnel
+9400	=
+9401	Ange
+9403	Divination
+9404	=
+9405	Sur une planète
+9406	Combat façon pingouin
+9407	=
+9409	Batailles spatiales
+9410	=
+9411	Nouveau
+9412	=
+9413	Un certain continent
+9414	Combat aérien
+9415	=
+9416	Combat aérien inconscient
+9418	Maître du ciel
+9419	=
+9420	Poings
+9421	Fureur du poing de fer
+9422	=
+9423	Quatre combattants musclés
+9424	Requiem d'une lutte à mort
+9425	=
+9426	Je suis fort
+9427	Survie
+9429	Version Game Gear
+9430	=
+9431	Encore un ninja
+9432	Vu le succès, sur Game Gear
+9433	=
+9434	Mystère d'une certaine planète
+9435	Tous des héros
+9436	=
+9437	Super ninja
+9438	Trancher le mal moderne
+9439	=
+9440	Pistolero
+9441	Héros des étoiles
+9442	Action héroïque
+9443	=
+9444	Tête de pierre
+9445	Scène mécanique
+9446	=
+9447	Chevalier en armure
+9448	Vaincre le mal
+9449	=
+9451	Alien contre alien
+9453	L'étoile qui a un visage
+9454	Étoile filante
+9455	=
+9456	Héros enchaîné
+9457	Légende de cristal
+9458	=
+9459	=
+9460	Sac surprise
+9461	=
+9462	Équipe de 5
+9463	Héritage des dieux
+9464	=
+9465	Équipe de 4 + 1 monstre
+9466	L'ancien sceau
+9467	=
+9468	Style graphique revu
+9469	RPG nouvelle génération
+9470	=
+9471	Équipe de 4
+9472	Le géant de la cité royale
+9473	=
+9474	Au-delà de la mer
+9475	La prêtresse ciblée
+9476	=
+9477	Hommes et femmes
+9478	=
+9479	Cible solo
+9480	Fortune de l'empereur
+9481	=

@@ -1,0 +1,260 @@
+2497	Promu Directeur, mais
+2498	comme le Labo était plein,
+2499	un employé débutant a été
+2500	renvoyé.
+2501	               Attention !
+2502	Il n'y a actuellement aucune place
+2503	libre au Labo de recherche.
+2505	En passant un employé Directeur,
+2506	un employé débutant sera
+2507	automatiquement renvoyé.
+2508	Impossible de dissoudre l'équipe :
+2509	des employés y sont encore présents.
+2510	Libérez d'abord une place au Labo
+2511	de recherche, puis réorganisez.
+2524	Harisen
+2525	Marteau Piko
+2526	Batte à pointes
+2527	Bâton spirituel
+2528	Sabre de bambou
+2529	Veste +1
+2530	Blouson en cuir
+2531	Pull tricoté
+2532	Costume Armani
+2533	Armure tatou
+2534	Polivitan E
+2535	=
+2536	Unkel Étoile
+2537	=
+2538	Mochi cérébral
+2539	Eau de Jukai
+2540	Figurine bishoujo
+2541	Numéro de femme
+2542	Ticket repas
+2543	Pass sous-traitance
+2544	Pain du génie
+2545	Roulé oméga-3
+2546	Goutte d'amitié
+2547	Extrait passion
+2548	Pass onsen
+2549	Voyage à Hawaï
+2550	Source thermale
+2551	Don de la nature
+2552	Don de la mer
+2553	Graine drapeau d'or
+2554	Carte commune
+2555	Carte peu commune
+2556	Carte rare
+2557	Eau à drapeau
+2558	Drapeau d'or
+2559	Tél. portable
+2560	Poster moe
+2561	LAN mobile
+2562	Mobile de Lanman
+2563	GD-A déverrouillé
+2564	GD-B déverrouillé
+2565	GD-C déverrouillé
+2566	Carte populaire
+2567	Carte élite
+2568	Objet de troc
+2569	Orange
+2570	Rouleau de tissu
+2571	Branche légendaire
+2572	Légende du moe
+2573	=
+2574	Posterguedon
+2575	Carte de visite
+2576	Numéro de projet
+2577	Passion
+2578	Son
+2579	Technique
+2580	Force
+2581	Pourriture
+2582	Fun
+2583	Gentillesse
+2584	Rêves
+2585	Cheval
+2586	Rire
+2587	Vitesse
+2588	Beauté
+2589	Sagesse
+2590	Poisson
+2591	Étoiles
+2592	Mots-clés
+2593	Aucun objet disponible
+2594	Éventail de papier des moines@npour la discipline. Porte les@nmots "Discipline mentale".
+2595	Mieux qu'un harisen.@nDégâts d'humiliation au top.
+2596	Ça a l'air douloureux, mais les@npointes sont en caoutchouc.
+2597	La planche dont un moine vous@nfrappe, gravée "Injection@nspirituelle". Ça fait mal.
+2598	On pourrait vous prendre pour@nquelqu'un d'important. Sert à@nintimider l'ennemi.
+2599	Comme ce que vous portez@nd'habitude, mais la doublure@naugmente un peu la DÉF.
+2600	Un simple blouson en cuir.@nDÉF supérieure à la Veste +1.
+2601	Pull tricoté main par le rêve de@ntout homme : une copine. L'"esprit@nféminin" donne une forte DÉF.
+2602	Costume coûteux.@nUne allure soignée intimide le personnel,@nd'habitude négligé à 100{.
+2603	Fausse armure. Personne ne veut@nêtre vu avec qui la porte. DÉF@nmax.
+2604	Boisson énergétique.@nRestaure un peu de PV.@nUtile aussi sur le personnel.
+2605	Aliment solide.@nRestaure pas mal de PV.
+2606	Pilules.@nRestaure tous les PV.
+2607	Livre technique. Restaure les@nRêves, mais comme il est ancré@ndans le réel, un peu seulement.
+2608	Mochi au DHA. Stimule la partie@ndu cerveau qui rêve et restaure@nun peu les Rêves.
+2609	Eau de Jukai. Restaure tous les@nRêves grâce à un contenu@nmystérieux qui fait bien rêver.
+2610	Efficace sur le personnel@nManiaque. Restaure beaucoup de@nMOTIV.
+2611	Efficace sur le personnel@nCharismatique. Restaure beaucoup@nde MOTIV.
+2612	Efficace sur le personnel@nCoopératif. Restaure beaucoup de@nMOTIV.
+2613	Fait venir des sous-traitants@nqui aident au développement et@nfont progresser l'avancement.
+2614	Restaure un peu le Talent.
+2615	Restaure tout le Talent +@nhausse du plafond.
+2616	Restaure moyennement les PV.@nUtile aussi sur le personnel.
+2617	Restaure beaucoup de PV.@nUtile aussi sur le personnel.
+2618	Restaure la Coopération.
+2619	Hausse le plafond Coopération.
+2620	Tout le personnel part en voyage@n10 jours. Récupération totale.
+2621	Tout le personnel part à Hawaï@n30 jours. Récupération totale@net hausse de tous les plafonds.
+2622	Restaure beaucoup toute l'équipe@nde dév. par un pouvoir@nmystérieux.
+2623	Graine qui devient un drapeau.@nNécessite un pot et de l'Eau à@ndrapeau, vendue à la boutique.
+2624	"Développeur en détresse"@nUne fois jouée, tout le@ndéveloppement panique.
+2625	"Directeur en colère"@nUne fois jouée, les réunions@ndeviennent chaotiques.
+2626	"Statue d'or du président"@nUne fois jouée, vous êtes viré.
+2627	Indispensable pour faire pousser@nun drapeau. Plantez, arrosez@navec, et un drapeau poussera.
+2628	Permet d'avancer...@nvers certains endroits.
+2629	Portable reçu dans la salle@nfumeurs du Labo A.
+2630	Un poster que quelqu'un des@nArchives veut.
+2631	Terminal donné par Lanman.@nPermet de passer par les ports@nde transfert actifs.
+2632	Terminal pris sur le bureau de@nLanman. Fonctionne comme un LAN@nmobile normal.
+2633	GD reçu du chef de la Division@nLune. En réunir trois réveille le@ndirecteur.
+2634	GD reçu du chef de la Division@nÉtoile. En réunir trois réveille@nle directeur.
+2635	GD reçu du chef de la Division@nFleur. En réunir trois réveille le@ndirecteur.
+2636	Carte d'accès.@nPermet d'entrer en classe@npopulaire.
+2637	Carte d'accès.@nPermet d'entrer en classe@nélite.
+2638	Un brin de paille.@nQuelqu'un le veut sûrement.
+2639	Orange obtenue contre de la@npaille. Quelqu'un la veut@nsûrement.
+2640	Tissu obtenu contre une orange.@nPour s'emmitoufler si la clim@nest trop froide.
+2641	Branche mystérieuse qui attire@nscarabées ou filles. La classe@npopulaire la voudrait peut-être.
+2642	Objet rare de l'ancien chef de@nla classe populaire. Un de ses@nadmirateurs le voudrait.
+2643	Une sorte d'unité ; en réunir@ndonne peut-être un bonus. La@nclasse pauvre la veut.
+2644	Jeu extrême où l'on lâche des@nmétéores sur l'humanité. Le chef@nde la classe pauvre est fan.
+2645	Carte du célèbre créateur moe.@nIl soutiendrait ceux qui visent@nl'indépendance.
+2646	On ne peut lancer le@ndéveloppement qu'après l'avoir@nobtenu.
+2647	Âme de la Passion@nDonnée par Baku Baku Animal
+2648	Âme du Son@nDonnée par Amigo
+2649	Âme de la Technique@nDonnée par Baku Baku Animal
+2650	Âme de la Force@nDonnée par Dragon
+2651	Âme de la Pourriture@nDonnée par Zombie
+2652	Âme du Fun@nDonnée par Opa-Opa
+2653	Âme de la Gentillesse@nDonnée par Alex Kidd
+2654	Âme des Rêves@nDonnée par NiGHTS
+2655	Âme du Cheval@nDonnée par Baku Baku Animal
+2656	Âme du Rire@nDonnée par Baku Baku Animal
+2657	Âme de la Vitesse@nDonnée par Sonic
+2658	Âme de la Beauté@nDonnée par Nei
+2659	Âme de la Sagesse@nDonnée par la fille du président
+2660	Âme du Poisson@nDonnée par Get Bass
+2661	Âme des Étoiles@nDonnée par Ristar
+2662	Idées récoltées en classe@npopulaire ; pas toutes@nutiles.
+2663	Papier spécial, plié de@nnombreuses fois. Fragile, mais@nmieux que rien.
+2664	Dégâts d'humiliation au top,@nmais sans le bruit "paf paf".
+2666	Planche des moines. "Injection@nspirituelle" sur le côté.
+2667	On pourrait vous prendre pour@nquelqu'un d'important.
+2668	Comme ce que vous portez@nd'habitude, mais DÉF meilleure.
+2669	Tricoté par le rêve de tout@nhomme : une copine. Forte@ndéfense.
+2670	Une allure soignée intimide le@npersonnel, négligé à 100{.
+2671	Fausse armure. Personne ne veut@nêtre vu avec qui la porte. DÉF@nmax.
+2672	Boisson énergétique.@nRestaure un peu de PV.
+2673	Aliment solide.@nRestaure pas mal de PV.
+2674	Pilules@nRestaure tous les PV
+2675	Restaure les Rêves, mais ancré@ndans le réel, un peu seulement.
+2676	Mochi au DHA. Stimule le cerveau@net restaure un peu les Rêves.
+2677	Eau de Jukai. Restaure tous les@nRêves grâce à un contenu@nmystérieux.
+2678	Appelle une équipe@nsous-traitante qui fait avancer@nle développement.
+2679	Restaure un peu le talent.
+2680	Restaure tout le talent et@nhausse le plafond.
+2681	Restaure moyennement les PV.@nUtilisable sur le personnel.
+2682	Restaure beaucoup la santé.@nUtilisable sur le personnel.
+2683	Restaure toute l'entente.
+2684	Hausse le plafond d'entente.
+2685	Tous les plafonds en hausse +@npersonnel restauré.
+2694	=
+2695	=
+2696	=
+2697	@w2@c00@b01011Cet endroit, c'est...@p@c08@b02057Fusion...@p@c00@b01081Hein ? Quoi ?@p@b0100@b0200@c07Pourquoi êtes-vous venus ici ?@p@c00@b01071Wah ! V-Vous m'avez fait peur !@nEuh, pardon. Je m'appelle@n@xa.@p@c07@bm001Je suis le professeur Asobin...@pCelui qui veille sur l'histoire@nde SEGA depuis l'intérieur du@nTera Drive.@p@c00@b01011Enchanté.@nAu fait, on est où, ici ?@p@c07@bm001Ici ? C'est la "Chambre de@nfusion des âmes".@p@c00@b01081Hein ? Des âmes ?@p@c07@bm001Quand des âmes fusionnent ici,@nune console de jeu naît.@p@c00@b01091Une console ! C'est justement@nce qu'on cherche !@p@c07@bm001Hmm. Vous voulez atteindre le@ncœur du Tera Drive...@k@nAller au Labo D, n'est-ce pas ?@p@c00@b01011Oui ! Pour tenir tête à Dogma...@nIl nous faut la puissance du@nLabo D !@p@c07@bm001C'est inutile. Le Labo D existe@nuniquement pour soutenir SEGA@ndans l'ombre.@pUn sanctuaire intouchable, qu'on@nne dérange pas à la légère.@p@c00@b01031Malgré tout, je...@p@c07@bm001Hmm... vous dites vous appeler@n@xa ?@nVous l'entendez ?@p@c00@b01011Entendre quoi ?@p@c07@bm001La voix des "âmes des jeux".@p@c00@b01011L'âme des jeux ?@p@c07@bm001Oui. Ici reposent d'innombrables@npersonnages qui ont contribué@nà l'essor de SEGA.@pSonic, Virtua Fighter, Doki Doki@nPenguin Land...@p@c00@b01011Je les connais ! Je les@nconnais !@p@c07@bm001Ce sont les vrais héros qui ont@nmené SEGA vers la grandeur.@pSi vous cherchez vraiment de@nvrais jeux, et voulez créer une@nconsole pour les faire naître,@k@nalors pourquoi ne pas d'abord@nles écouter ?@p@c00@b01011Mais... ce ne sont que des@npersonnages numériques, non ?@pComment entendre leur voix ?@p@c07@bm001Vous pensez ainsi parce que@nvotre cœur est encore troublé@npar le doute.@pCe n'est que lorsque votre cœur@ncomprendra ce qu'est un "vrai@njeu" que leur voix@k@nvous parviendra.@p@c08@b02057Je comprends un peu... mais@ndésolée, je...@pNon, NOUS n'avons pas beaucoup@nde temps.@p@c07@bm002Hmm... ? Seriez-vous...@nnon, peu importe.@pQuoi qu'il en soit, le Labo D ne@nlaisse pas entrer n'importe qui.@pL'éprouver par vous-même vous@nferait sans doute du bien.@pRevenez si vous parvenez à@nrecevoir @c05trois@c07 âmes d'eux.@p@b99@w0
+2698	@w1@c07Il semble que vous n'ayez pas@nassez d'âmes.@pPour créer une console, il faut@ntrois âmes de la même@ncouleur.@p@w0
+2699	@w1@c07Vos âmes ne donneront pas@nnaissance à une console de@nnouvelle génération.@k@nTrouvez-en d'autres.@p@w0
+2700	@w1@c07Ces âmes ne sont pas@ncompatibles entre elles.@nEssayez-en d'autres.@pAlignez des âmes de même@ncouleur.@p@w0
+2701	@c07Lors de la fusion, la couleur@ndes âmes change.@pLes âmes cherchent alors les@npoints où elles peuvent@nfusionner.@pAppuyez sur le @c05bouton A@c07 pour@narrêter leurs changements.@pQuand trois âmes ont la même@ncouleur, elles commencent peu à@npeu à fusionner...@p@w0
+2702	@w1@c07Vous avez contrarié les âmes ?@n@c05Attrait : %s@p@w0
+2703	@w1@c07Les âmes ont commencé à@nfusionner. @c05Avancement : %s@p@w0
+2704	@w1@c07Une superbe console semble@nprendre forme.@n@c05Attrait : %s@p@w0
+2705	@w1@c07Oh ! Votre argent de poche@nvient d'augmenter !@n@c05Argent de poche : %s\@p@w0
+2706	@w1@c07La super console de nouvelle@ngénération est terminée.@pVous devez maintenant entendre@nla voix des âmes.@p@c00@b01011Oui.@p@c07Je ne peux aller plus loin.@nLa suite dépend de vous.@pCette console est née de la@nfusion des âmes, incarnation@ncollective de l'esprit@k@ndu jeu.@pNe gâchez pas la volonté des@nâmes des jeux.@p@c00@b01011Promis.@p@c07Bien. Allez.@pJe ne sais pas si nous nous@nreverrons, mais portez-vous@nbien.@p@c00@b01101Oui ! Vous aussi, professeur@nAsobin !@p@b0199
+2707	@w1@c07Cette combinaison vous va ?@n@c00@l  Non@n  Oui@p
+2708	@c07Comptez-vous écouter ce que@nj'ai à dire ?@p@c00Bien sûr.@p@c07... Je n'ai plus grand-chose@nà vous dire.@pSi vous voulez créer une console@nde nouvelle génération, allez@nvoir ceux qui sont plus loin,@k@net recevez leurs âmes.@nPuis revenez ici.@p@c00Des âmes...@p@c07Si votre passion les touche,@nils vous les confieront@nsûrement.@p@c00..........@p@c07Réunissez trois âmes.@p
+2709	@c07"Les âmes des jeux"...@pIl en existe trois types :@nrouge, vert et bleu.@pCombiner des âmes de même@ncouleur donne naissance à une@nconsole de nouvelle génération.@pCombiner des âmes de même@ncouleur, voilà le principe@nde base.@p
+2710	@c07Quand vous posez les âmes sur@nle piédestal, elles commencent@nà fusionner, et leur couleur@k@nse met à changer.@pVous devez les aider.@nAppuyez sur le @c05bouton A@c07 pour@narrêter la transformation.@pSi les couleurs concordent,@nl'Attrait et l'Avancement@nchangent en conséquence.@pProfitez-en pour faire monter@nl'Avancement et l'Attrait.@p
+2711	@c07"L'Avancement..."@pQuand il atteint 100{,@nune console de nouvelle@ngénération est terminée.@p
+2712	@c07"L'Attrait..."@pPlus ce chiffre est élevé, plus@nla console sera populaire.@pEn clair, vous pouvez espérer@nde bonnes ventes.@p
+2713	@c07Ici, l'écoulement du temps est@ncontrôlé par les "âmes des@njeux".@pChaque fois qu'une âme change@nde couleur, une journée@ns'écoule.@pN'oubliez jamais cela.@p
+2714	@c07Ce n'est qu'une rumeur, mais...@pMême avec des couleurs@ndifférentes, il existerait une@ncombinaison spéciale@k@nparfaite.@p
+2715	@c07Une dernière chose...@pUne âme posée ne peut plus être@nretirée avant que la console@nsoit terminée.@pNe venez pas vous plaindre de ne@npas pouvoir la reprendre.@p
+2716	@c05La console de nouvelle@ngénération @c06MMR4@c05 est terminée.@pÉnergie : 15 piles AAAA@nEnvironnement : machine à@nremonter le temps en zashiki@pTaille : 30 x 16 x 20 cm@pPoids : 2 kg Prix : 54 notes@nlongues, 3 courtes@p@c05Note :@nIdéale pour tuer le temps en@nvoyageant dans le temps.@p
+2717	@c05La console de nouvelle@ngénération @c06System Master@c05 est@nterminée.@pÉnergie : motivation@nEnvironnement : adversaire@nrequis@pTaille : 7 x 42 x 25 cm@pPoids : 21 kg@nPrix : 30000\@p@c05Note :@nPas faite pour ceux qui veulent@njouer seuls.@p
+2718	@c05La console de nouvelle@ngénération @c06Mark-san@c05 est@nterminée.@p@c05Énergie : technologie antique@nEnvironnement : fuir la@npoussière@p@c05Taille : 5 x 35 x 13 cm@pPoids : 1 kg@nPrix : 19800\@p@c05Note :@nLes jeux sont durs à trouver@naujourd'hui.@p
+2719	@c05La console de nouvelle@ngénération @c06Turn-S@c05 est terminée.@p@c05Énergie : ressort@nEnvironnement : idéal dans@nl'espace@p@c05Taille : 5 x 8 x 3 m@pPoids : 2 t@nPrix : selon le marché@p@c05Note : Supporte la rentrée@natmosphérique.@p
+2720	@c05La console de nouvelle@ngénération @c06Bio Boy@c05 est terminée.@p@c05Énergie : déchets combustibles@nEnvironnement : porte de@nderrière ou entrée principale@p@c05Taille : 40 x 30 x 30 cm@pPoids : 3 kg@nPrix : 50000\@p@c05Note : Recycle les déchets non@nbrûlables. Devient du terreau en@nune semaine.@p
+2721	@c05La console de nouvelle@ngénération @c0632XX@c05 est terminée.@p@c05Énergie : Mega Drive@nEnvironnement : lieu plat où@nelle ne tombera pas@pTaille : 100 x 20 x 20 cm@pPoids : 680 kg@nPrix : 7000\@p@c05Note :@nExcessif.@p
+2722	@c05La console de nouvelle@ngénération @c06FM Unit@c05 est terminée.@p@c05Énergie : voix de qualité@nEnvironnement : studio@nd'enregistrement@pTaille : 3 x 15 x 20 cm@p@c05Poids : 483 kg@nPrix : 20000\@p@c05Note :@nSons simultanés infinis.@p
+2723	@c05La console nouvelle génération@n@c06Gagamet@c05@nest terminée.@p@c05Énergie : pile à combustible@nEnvironnement : champs de@nbataille, loi martiale@pTaille : 32 x 30 x 35 cm@pPoids : 1 kg (3 kg avec@ncarburant)@nPrix : prix libre@p@c05Note :@nBrevets anti-chaleur, chocs et@nIEM déposés dans 20 pays,@k@ndont le Japon.@p
+2724	@c05La console de nouvelle@ngénération @c06Mark-san Twin@c05 est@nterminée.@p@c05Énergie : prise domestique@nEnvironnement : à l'abri du@nsoleil@pTaille : 8 x 46 x 13 cm@pPoids : 1 kg@nPrix : 39800\@p@c05Note : Plus de sons et meilleure@nqualité sonore que la Mark-san.@p
+2725	@c05La console de nouvelle@ngénération @c06X23@c05 est terminée.@p@c05Énergie : électricité@nEnvironnement : devant la télé@pTaille : 20 x 40 x 10 cm@pPoids : 320 kg@nPrix : 2000\@p@c05Note :@nSeule, elle ne fonctionne pas@ncomme console.@p
+2726	@c05La console de nouvelle@ngénération @c06DCX@c05 est terminée.@p@c05Énergie : polygonium@nEnvironnement : 5 m carrés@nrequis@pTaille : 5 x 5 x 5 m@pPoids : 200 kg@nPrix : 19999999\@p@c05Note :@nOn peut toucher les polygones.@n(Gants spéciaux@nrequis)@p
+2727	@c05La console de nouvelle@ngénération @c06SWASTICA@c05 est@nterminée.@p@c05Énergie : prise domestique@nEnvironnement : aucun souci en@nusage normal@pTaille : hauteur, largeur,@nprofondeur... 2 m@pPoids : 630 kg@nPrix : selon le marché@p@c05Note :@nBizarrement, les jeux d'autres@nconsoles marchent aussi.@p
+2728	@c05La console de nouvelle@ngénération @c06Goggle Kid@c05 est@nterminée.@p@c05Énergie : insouciance nécessaire@nà la survie@pEnvironnement : en pleine nature@n(parfois)@pTaille : 70 x 40 x 23 cm@pPoids : 2 kg@nPrix : à négocier@p@c05Note :@nDébordante d'une énergie qui@npourrait s'échapper.@p
+2729	@c05La console de nouvelle@ngénération @c06Choco Egg@c05 est@nterminée.@p@c05Énergie : pâte de cacao@nEnvironnement : à conserver sous@n3 degrés@pTaille : 5 x 3 x 2 cm@pPoids : 17 kg@nPrix : environ 100\@p@c05Note :@nLivrée avec une manette en@nbarre de chocolat.@p
+2730	@c05La console de nouvelle@ngénération @c06J I N M E N@c05 est@nterminée.@p@c05Énergie : sébum Environnement :@nse porte sur le visage@pTaille : 20 x 20 x 5 cm@pPoids : 147 g@nPrix : gratuit@p@c05Note : Risque de ne plus pouvoir@nl'enlever.@p
+2731	@c05La console de nouvelle@ngénération @c06ALTERMIRA@c05 est@nterminée.@p@c05Énergie : ondes cérébrales@nEnvironnement : sommet du crâne@pTaille : 3 x 20 x 30 cm@pPoids : 300 g@nPrix : demandez à votre médecin@p@c05Note :@nRisque de lésions nerveuses.@nLimitez le jeu à 1 heure@k@npar jour.@p
+2732	@c05La console de nouvelle@ngénération @c06Mega C@c05 est terminée.@p@c05Énergie : CD Environnement : si@nelle ne marche plus, la mettre@ndebout@pTaille : 6 x 37 x 16 cm@pPoids : 1 kg@nPrix : 20000\@p@c05Note : Peut aussi porter un pot@nde fleurs.@p
+2733	@c05La console de nouvelle@ngénération @c06Vive Papy@c05 est@nterminée.@p@c05Énergie : solaire@nEnvironnement : monuments,@ncour d'école@pTaille : 1 m x 30 cm x 30 cm@pPoids : 6 tonnes@nPrix : 1,4 M\@p@c05Note :@nLe polir la fait briller.@nJ'aime l'angle de 45 degrés@k@nen bas à droite.@p
+2734	@c05La console de nouvelle@ngénération @c06Segasen@c05 est terminée.@p@c05Énergie : électricité@nEnvironnement : à l'abri du@nsoleil@pTaille : 10 x 46 x 27 cm@pPoids : 2 g@nPrix : 100000\@p@c05Note :@nAh oui, il y avait une console@ncomme ça.@p
+2735	@c05La console de nouvelle@ngénération @c06Seganisen@c05 est@nterminée.@p@c05Énergie : cartouche vendue@nséparément@nEnvironnement : 10 h - 22 h@pTaille : 60 x 40 x 15 cm@pPoids : 2 kg@nPrix : 87600\@p@c05Note :@nLes cartouches se font rares.@p
+2736	@c05La console de nouvelle@ngénération @c06Game Ball@c05 est@nterminée.@p@c05Énergie : un tour donne 2 heures@nde jeu.@nEnvironnement : support vertical@k@nrequis pour la stabilité@pTaille : 7 x 7 x 7 m@pPoids : 50 t@nPrix : 198000\@p@c05Note :@nSans support vertical (vendu@nséparément), elle roule.@k@nC'est très dangereux, alors@nachetez-le, s'il vous plaît.@p
+2737	@c05La console de nouvelle@ngénération @c06Sunnyside@c05 est@nterminée.@p@c05Énergie : beurre ou huile@nEnvironnement : 180 C au@ndémarrage, 60 C ensuite@pTaille : 4 cm de diamètre@pPoids : 20 g@nPrix : selon le marché@p@c05Note :@nSauce soja, sel, poivre, etc.,@nselon vos goûts.@p
+2738	@c05La console de nouvelle@ngénération @c06Lurker@c05 est terminée.@p@c05Énergie : pile Environnement :@nintérieur ou extérieur@pTaille : 4 x 16 x 3 cm@pPoids : 60 g@nPrix : 1000\@p@c05Note :@nUtilisez le flash dans le noir !@p
+2739	@c05La console de nouvelle@ngénération @c06Dome@c05 est terminée.@p@c05Énergie : peluches@nEnvironnement : entrée des@nsalles d'arcade, etc.@pTaille : 1,8 x 2,0 x 0,9 m@pPoids : 300 kg Prix : 38000\@n(peluches non incluses)@p@c05Note : Vous pouvez gagner un@ngros nounours.@p
+2740	@c05La console de nouvelle@ngénération @c06HAM@c05 est terminée.@p@c05Énergie : hamster@nEnvironnement : dans une cage@pTaille : 3 x 2 x 7 cm@pPoids : 123 g@nPrix : 2380\@p@c05Note :@nProcesseur hamster intégré.@nDurée de vie : 3 ans.@p
+2741	@c05La console de nouvelle@ngénération @c06GG Special@c05 est@nterminée.@p@c05Énergie : ondes radio@nEnvironnement : toit d'immeuble,@npar exemple@pTaille : 15 x 20 x 5 cm@pPoids : 2 kg@nPrix : 29800\@p@c05Note :@nL'unité se pilote avec la@ntélécommande fournie.@p
+2742	@c05La console de nouvelle@ngénération @c06Miso Super Épicé@c05 est@nterminée.@p@c05Énergie : nouilles fermes@nEnvironnement : égoutter, puis@nutiliser des baguettes@pTaille : bol de 10 x 26 cm de@ndiamètre@pPoids : selon la portion@pPrix : environ 600\, ce@nserait raisonnable@p@c05Note :@nJe veux y jouer avant que ça@nrefroidisse.@p
+2743	@c05La console de nouvelle@ngénération @c06Prank Call@c05 est@nterminée.@p@c05Énergie : prise domestique@nEnvironnement : température@nambiante@pTaille : 16 x 20 x 25 cm@pPoids : 800 g@nPrix : 12800\@p@c05Note :@nÉmet parfois un bruit étrange,@nmais fonctionne@k@nsans problème.@p
+2744	@c05La console de nouvelle@ngénération @c06Juke@c05 est terminée.@p@c05Énergie : 10\@nEnvironnement : toit de grand@nmagasin@pTaille : 1,2 x 0,6 x 0,5 m@pPoids : 12 kg@nPrix : 50000\@p@c05Note :@nL'ambiance rétro est sympa,@nnon ?@p
+2745	@c05La console de nouvelle@ngénération @c06GG Advance@c05 est@nterminée.@p@c05Énergie : 6 piles D@nEnvironnement : extérieur@nTaille : 15 x 20 x 5 cm@pPoids : 8 kg@nPrix : 39800\@p@c05Note :@nLivrée avec un environnement@nfacile pour les développeurs.@p
+2746	@c05La console de nouvelle@ngénération @c06Chimimouryou@c05 est@nterminée.@p@c05Énergie : énergie vitale@nEnvironnement : l'enfer@nTaille : H : 45 m / L : 72 m@pPoids : 25 t@nPrix : 1000 âmes les cinq@nminutes@p@c05Note :@nDangereux en cas d'abus.@nLimitez le jeu à une@k@nheure par jour...@p
+2757	Fausse énergie
+2758	Sujet brûlant
+2759	Processing Crash
+2760	16 t
+2761	Récit glaçant
+2762	Avis choc
+2763	FIRE! FIRE!
+2764	STAGE4
+2765	Moe Moe
+2766	Hérisson
+2767	OVNI
+2768	Sieste sur chaise
+2769	UFO800
+2792	=
+2793	=
+2794	=
+2795	=
+2796	=
+2797	=
+2798	=
+2799	=
+2800	=
+2801	=
+2802	=
+2803	=
+2804	=
+2805	=
+2806	=
+2807	=
+2808	=
+2809	=
+2810	=

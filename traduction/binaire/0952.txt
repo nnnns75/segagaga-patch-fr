@@ -1,0 +1,120 @@
+952	BUDGET:%d
+2207	COMBAT
+2221	EN FORME
+2222	AMIS
+2223	CHAKRA
+2224	JACKPOT
+2225	CAMARADE
+2228	SOURCE THERMALE
+2229	DON DE LA NATURE
+2230	DON DE LA MER
+2244	PROCÈS
+2252	(moe):SOIN SPÉCIAL
+2287	Hélas, nomades
+2288	La société Dogma a lancé sa nouvelle@nconsole, la "Dogma M.E.T.2". L'accueil fut@nd'abord discret, mais en une semaine, un@nmilliard d'unités furent expédiées.@n@nL'industrie du jeu s'est effondrée à la@nsortie de la Dogma M.E.T.2.@n@nSEGA a connu un déclin sans précédent et@ntous ses employés sont devenus nomades.
+2289	Salarié
+2290	Chef ! Vous buvez trop !@n@nQuoi... ? Laissez-moi vous dire, de mon@ntemps...@n@nEt c'est reparti. L'histoire de Segagaga ?@n@nC'est une légende. Il paraît que c'était le@nplus gros pari de SEGA. SE-GA, SE-GA, Tokyo,@nOta-ku ! Ha, je plaisante !@n@nChef ! On rentre ! On travaille demain !
+2291	Développeur au sommet
+2292	Il devint ainsi un simple employé de SEGA.@nIl n'avait plus ses privilèges d'antan.@nAlisa était devenue quelqu'un bien au-dessus@nde lui. Et puis...@n@nC'est censé être fini quand ? Dans trois@njours, non ? Pfff, c'est pénible...@nJe veux juste en finir vite. Je veux juste@nrentrer...@nEncore un petit effort. Faisons de notre mieux.
+2293	Réussite ! Mais...
+2294	La part de marché de SEGA monte et descend@nsans grande stabilité, mais elle a réussi à@nrester au-dessus de 50{.@n@nElle n'atteindra sans doute jamais 100{,@nmais il n'y a pas de souci pour l'instant.
+2295	Félicitations !
+2296	Il prit en charge de nombreux projets et les@nmena tous au succès.@n@nOn dit que l'entreprise gagne peu à peu des@nparts de marché.@n@nLa conquête de 100{ du marché devient réalité.
+2297	Momotaro
+2298	Ayant renoncé à son rêve de faire des jeux,@nle héros rentra dans son village natal.@nIl reprit l'affaire familiale, et le temps@npassa. Un jour, devenu vieux, il partit@ncouper de l'herbe sur la montagne.@n@n* ...Flip... flop... ploc... flip... *@n@n... Quoi ? Il vit quelque chose flotter sur@nla rivière.@n@nC'était une énorme, énorme pêche.
+2299	O V N I
+2300	VOTRE MESSAGE A ÉTÉ REÇU.@nVOYAGEONS MAINTENANT VERS NOTRE PLANÈTE !@n@nAttendez une seconde ! Ça finit vraiment@ncomme ça ?!@n@nVENTURA... VENTURA...@n@nLa lumière mystérieuse disparut au loin en@nun éclair. Personne ne le revit jamais. Là@noù il se tenait, le sol était brûlé en@ncercle et l'herbe aplatie en motifs@nmystérieux.
+2301	La Voie du Porteur de Fardeau !
+2302	Il continua à charger le camion, aveuglément.@nIl chargeait sans s'arrêter. Oui, il mettait@ntoute sa passion à charger les cartons.@nEt puis... il connut l'éveil !@n@nNe pense pas ! Ressens !@n@nDésormais, personne ne charge les camions@nmieux que lui.
+2303	GENGIS KHAN
+2304	Comme pour reconquérir le rêve perdu de@ndominer l'industrie du jeu, il avança sans@nrelâche avec ses troupes.@n@nIl finit par bâtir un empire d'une ampleur@ninédite, la dynastie Yuan, au cœur de@nl'Asie, laissant son nom résonner dans le@nmonde entier.
+2305	Effondré chez Dogma...
+2306	Gya, Gyagigyugyogyo ! (J-Je ne peux pas@nparler !) Gyeooooo ! (Nooooon !)
+2307	GAME OVER
+2308	C'est fini... tout est fini...@n@nComment en est-on arrivé là ?@n@nRéfléchissons à ce qui a manqué.@nPuis recommençons.@n@nVers ce fugace moment de gloire.
+2309	@b05017@c04Salut, je suis Flagman !@nJe gère les drapeaux de cette@nsalle de développement !@p@b0500@b01011@c00Euh, bonjour. Enchanté.@p@bm001@b05017@c04Tu te demandes ce qu'est un@ndrapeau.@p@b0500@b01081@c00Pas vraiment...@p@bm001@b05017@c04Tout, dans le monde des jeux,@nest géré par des drapeaux.@pLes grandes aventures... Les@nhistoires d'amour... même la vie@net la mort, ce n'est@k@nqu'une question de drapeaux@nlevés ou non.@p@b0500@b01081@c00D'accord...@p@bm001@b05017@c04Grâce à une technique de@ndéveloppement novatrice, ces@ndrapeaux sont visibles ici !@pCherche-les ; si tu es bloqué,@nils t'indiqueront la voie !@p@b0599@b01011@c00Des drapeaux visibles...@p@b0199@a13@c05(On a entendu un drapeau@npousser !)@p
+2312	@b01071@c00Aïe !@p@b0199
+2313	@c06Ugh... j'ai encore perdu la tête@nsans m'en rendre compte ?@p@b01012@c00Ça va ?@p@bm001@c06Bah, je dors deux heures par@njour...@pJe ne te connais pas. T'es@nnouveau ?@p@b01012@c00Oui. Je cherche des gens pour@nfaire un jeu.@p@bm001@c06Faire un jeu, hein ?@nQuel genre de jeu ?@p@b01082@c00Oh... euh... un jeu que personne@nn'a jamais fait !@nUn jeu que nous seuls pouvons@nfaire !@p@bm001@c06Hmm...@p@b01112@c00... C'est bizarre ?@p@bm001@c06Bah, peu importe combien de gens@ntu recrutes, sans convaincre@nle directeur,@k@nrien ne se fera.@p@b01012@c00Il suffit de le convaincre ?@p@bm001@c06Oui, mais... ici, un bleu comme@ntoi ne peut pas aller lui@nparler comme ça.@p@b01022@c00Je vais essayer !@p@bm001@c06T'as de l'énergie. Hmm...@nmaintenant que j'ai repris mes@nesprits, ça m'échauffera.@p@b01012@c00Hein ?@p@bm001@c06Je vais t'aider à faire ce jeu@nspécial.@p@b01022@c00Vraiment ?! Merci !@p@bm001@c06Héhé, fais gaffe, gamin.@p@b01012@c00Pourquoi ?@p@bm001@c06Peu te suivront aussi vite.@k@nIls t'imposeront des@n@c05négociations@c06. Vois-les comme@nune @c05occasion@c06.@p@b01012@c00Une occasion ? De quoi ?@p@bm001@c06De @c05baisser les salaires@c06.@nVois à quel @c05petit prix@c06 tu@npeux les recruter.@p@c00.......@p@c06Un conseil : retiens les@nréponses @c05qui leur plaisent@c06.@p@b01012@c00Les réponses qui leur plaisent ?@p@bm001@c06J'ai trop parlé.@nJe serai au Labo.@nFais de ton mieux pour@k@nconvaincre le chef de service.@p@b0100@a13@c05Un drapeau, tout près !@p
+2314	@b01062@c00Tu bouges sans tes pieds ??@p@b0199
+2318	@c06Le chef programmeur a dû porter@nun costume de mascotte...@ndepuis, il a craqué.@p@c00À cause d'un costume ??@p@b06017@c06Sous-estime pas ces costumes.@nOn perd 5 kilos par jour rien@nqu'en se dandinant.@pPour des types comme nous, assis@ntoute la journée et pas en@nforme, ça peut être fatal.@p@b0600@b01061@c00Euh, d'accord...@p@b0100@b06017@c06Pour couronner le tout, son@ncostume pesait 120 kilos, avec@ndes chaînes et des sabots@k@nen bois... c'était dingue.@p@b01011@c00... on dirait l'histoire d'Oppel@net l'éléphant.@p@b0699@b0199@c06@a15En plus, l'événement réunissait@n700 000 fanatiques venus pour@ndes goodies exclusifs...@p
+2319	@c06La police et l'armée ont été@ndéployées, c'était le chaos,@ncomme au lancement de "---".@p@c06Le chef a passé la journée à@ngérer la foule et à signer@ndes autographes.@pEn plus, il a dû jouer le rôle@nde celui que l'invité spécial,@nle DD Crew, malmène.@p@b01071@c00Y a de quoi devenir fou.@p@b0100@b06017Et le chef graphiste n'est@njamais venu prendre le relais.@p
+2324	@b01042@c00Le chef en a parlé !@p@b06017@c06... Je vois, le chef...@p@b0100@b0600@b06017@c06Le drapeau F6, appelé aussi@nDrapeau d'or...@nC'était lui qui gérait la@k@nconnexion spatiale entre la@nsalle de programmation et@nla salle de graphisme.@p@b0600@b01081@c00Connexion spatiale ?@p@b06017@c06En gros, une clé qui reliait@nles deux zones.@p@b0100@b0600@b01061@c00D'où le "d'or"... c'est@nplutôt simple.@p@b0100@b06017@c06Pas vrai ?@p@b0600@b01011@c00... Mais seuls les vieux joueurs@ncomprendront la référence.@p@b06017@c06Aujourd'hui, on peut même y@njouer sur les consoles portables@ndes concurrents... je ne peux@npas@k@ndire laquelle, bien sûr.@p@b0199@b0699@c05Exactement.@p
+2325	@c06Après cet événement,@nnos relations avec l'équipe@ngraphique se sont dégradées.@pLes deux chefs se sont battus,@net le drapeau qui reliait les@ndeux zones a été@k@nretiré.@p@c00P-Pourquoi aller aussi loin ?!@p@c06Programmeurs et graphistes sont@nennemis par nature, en un sens.@nIls se disputent une mémoire@k@nlimitée pour leurs objectifs.@nLa coexistence est impossible.@p@c00Quand même, c'est exagéré !@nDis-moi : comment obtenir le@nDrapeau d'or ?@p@c06Et tu comptes en faire quoi ?@p@m04
+2326	@b01042@c00Je vais convaincre le chef...@nnon, je vais convaincre tout le@nmonde ! Pour qu'on puisse tous@k@nfaire un jeu ensemble !@p@b0100@b06017@c06Tu crois qu'un gamin comme toi@npeut y arriver ?@p@b0600@b01042@c00Ça a marché sur toi, non ?@p@b0100@b06017@c06... Hmpf, bon, oui.@nArrête de me fusiller du regard.@p@c06Peut-être, juste peut-être, que@nsi le chef a parlé du drapeau,@nc'est que tu l'as touché@k@nquelque part, au fond.@p@b06017@c06La graine...@p@b01011@c00Hein, quelle graine ?@p@b0100@b0600@b06017@c06Une graine de drapeau est cachée@npar ici.@pC'est la dernière du Labo A.@nApporte-la à la salle des@ndrapeaux : elle y deviendra@ndrapeau.@pSera-ce un Drapeau d'or...@nça dépend.@pÇa dépend de ta détermination.@p@c05Fouille les bureaux @c06ici.@nPlace-toi @c05devant @c06l'un d'eux et@n@c05appuie sur A@c06.@p@b0600@b01021@c00Merci beaucoup !@p@b0199@b06017@c06Garde tes remerciements pour@nquand tu auras convaincu les@ngraphistes.@p@b0699@a13@c05@m00Un drapeau a poussé !@p
+2329	@b06017@c06@v0504Génial ? Je me demande...@nQu'est-ce qui rend génial ?@pC'est une vieille histoire, mais@nle chef et moi étions plongés@ndans le développement d'une@k@ngrande borne d'arcade.@p@b0600@m02@v-1
+2330	@c06@v0505La qualité était au top, mais@nça coûtait trop cher.@nOn nous a dit de finir en un@k@nmois, sinon c'était annulé.@p@b0600@v-1
+2332	@c06Résultat : le projet a été gelé.@nEt on a eu le titre si généreux@nde "personnel en vrac".@p@v-1@b01072@c00@v0510C'est injuste... ce n'était pas@nseulement votre faute !@p@b0100@b06017@c06@v0511Écoute bien, gamin.@p@c06@v0512Ceux qui font de vraiment bons@njeux, ce n'est ni l'entreprise@nni la direction.@k@nC'est nous.@pAussi folle que soit la demande,@nsi on s'en sert d'excuse pour@nfaire un truc fade,@k@nc'est là qu'on a perdu.@p@v-1@c06@v0513... On n'est que d'humbles devs.@nMais on a notre fierté.@p@c06@v0514C'est ça, notre âme !@nTu comprendras un jour.@p@b0699@b01011@c00@v0515... l'âme des créateurs de@njeux...@p@b0199@v-1
+2337	@c00@v0516J-Je... vais avoir mon nom au@ngénérique !@p@v-1
+2338	@m05@b02051@c08@v0517... Ça va ?@p@v-1@b01017@c00Hein, où... suis-je ?@p@b0200@b0100@b02051@c08Je t'ai trouvé alors que tu@ndevenais un monstre.@pTu voulais vraiment négocier@navec... ce truc ?@p@b0200@b01087@c00Négocier ?@nAh oui... je dois le@nconvaincre...@p@b02051@c08Tu crois pouvoir ?@nC'est du personnel en vrac.@p@b0100@b0200@b01017@c00Du personnel en vrac ?@p@b0100@b02051@c08Une carrière ternie... qu'on@nembauche pour pas cher.@p@b01017@c00Carrière ternie...@p@m02@b0199@b0299
+2343	@c01Je compte sur toi. Traverse la@npièce suivante, tu arriveras à@nla salle de graphisme.@p
+2345	@b02051@c08T-Tu es arrivé jusqu'ici...@p@b01017@c00Qu'est-ce qui ne va pas ? Tu@nn'as pas l'air bien.@p@b0100@b0200@b02051@c08C'est la fumée. Mes fonctions@nvont baisser si ça continue...@p@b0299@b01017@c00Quoi ?@p@b0100@b02051@c08Rien... cette fumée...@ntu peux y faire quelque chose ?@p@b01017@c00Je peux allumer le ventilateur ?@p@b0199@b0299
+2348	@b02051@c08Tu es étonnamment utile.@p@m05@b01087@c00C'est dur...@p@b0100@b0200@b02051@c08Ha, c'est un compliment.@nTiens.@p@b0200@b01017@c00C'est quoi ?@p@b02051@c08Un téléphone portable. Je@nt'appellerai de temps en temps.@p@b0199@b0299@c05@a07Obtenu : "Téléphone portable" !@p@m00
+2350	@c06Ouais, le poster moe Dotcomko@nde printemps est fini !@nMoe moe !@pCette époque, c'est lunettes,@npoitrine plate et formes@ntoutes douces !@pPourquoi le chef ne comprend pas@nla grandeur du moe...@nil dit que le "moe" n'a pas sa @k@nplace dans les jeux... il me@nlaissera sûrement pas@nl'afficher...@p
+2351	@c06Ouais, le poster moe Dotcomko@nd'été est fini !@nMoe moe !@pCette époque, c'est les filles-@nchats pulpeuses en soubrette !@pMais... hélas, personne ne@nles regarde.@p@b01081@c00Euh... quelqu'un des Archives@nveut un poster "moe"...@p@b0100@c06Qu'est-ce que tu diiiis ?!@p@b01072@c00H-Hééé !@p@b0100@c06Enfin quelqu'un qui comprend le@n"moe" ! Prends-le ! C'est la@npreuve que j'ai existé !@p@c05* Boum *@p@v1204@b01072@c00Waouh, un seul suffira !@nMerci beaucoup !@p@b0100@c06J'attendais quelqu'un comme toi.@pSi tu vas au Labo C,@nsauve-les, eux aussi.@p@b01011@c00@a16Le Labo C ?@p@b0199@m06@c00(Il y en a d'autres comme lui ?)@p
+2352	@a07@c05Obtenu : poster moe Dotcomko !@p@c05   Collaboration à la production@n@n@c06   Shinji Katakura@p@m00@c05On entend un drapeau se lever@nquelque part !@p@a13
+2356	@b08017@c02Idéalisme !@p@a17@b0800
+2357	@b08016@c02Pinaillage !@p@a18@b0800
+2358	@b08015@c02Ordres soudains d'en haut !@p@b0800
+2359	@b08017@c02Au bout du compte, c'est des@navis éparpillés, et personne ne@nse soucie de ma peine pour tout@k@nrassembler !@p@c02J'ai pris ma décision.@nLa loi, c'est moi !@nFaites ce que je dis, et tout@k@nira bien !!@p@b01091@c00Mais un jeu ne se fait pas@nseul ?!@p@b0800@b0100@b08017@c02Tais-toi !@nMmm... ce que tu tiens là...@k@nc'est un Drapeau d'or !@pDonne-le-moi !@nC'est moi qui commande ici !@p@b0899@b01041@c00Pas question que je le donne !@p@b0199
+2360	@c05Bluff @c06"Processing Crash"@c05@nappris !@p@c02Tu m'as ramené à la raison...@nincroyable...@p@b01011@c00J'ai fait une promesse au chef@nprogrammeur.@pDe te convaincre, pour qu'on@npuisse faire des jeux ensemble.@p@bm001@c02Une promesse...@nQu'a-t-il dit de moi ?@p@b01011@c00... Que vous étiez meilleurs@namis.@p@m03@bm001
+2362	@b01092@c00Faisons-le !@nEncore une fois !@p@bm001@b08017@c02Ha ! Facile à dire ! Qu'est-ce@nqu'un gamin y connaît ?@p@b0800@b01011@c00... Vu comme ça, rien.@pJe n'ai ni savoir ni expérience.@pMais je donne tout ce que j'ai.@p@b01092@c00Je le répéterai autant qu'il le@nfaudra. Faisons-le !@nEncore une fois !@p@b0100@b08017@c02C'est même pas un argument...@nimbécile !@p... un imbécile spécial...@k@n... mais il y a eu un imbécile@ncomme toi, autrefois...@pTch ! Je devrais pas aimer ça...@nmais j'aime ça !@p@c02Hé, gamin !@nSi t'as besoin d'un graphiste,@nviens me voir quand tu veux.@pEt si quelqu'un refuse@nd'écouter, je le ferai@ndisparaître.@p@b0800@b01061@c00Euh... évitez, peut-être.@p@b01011... Et les gens qui ont@ndisparu ?@p@bm001@b08017@c02T'en fais pas.@nJe les ramènerai.@p@c00@bm101Je vais convaincre le@ndirecteur...@p@b0199@b08017@c02Le directeur... ?@nToi... ?@nNon, si c'est toi...@k@ntu pourrais bien y arriver.@p@c02Le Drapeau d'or ouvrira le@n@c05mur@c02. Je compte sur toi.@p@b0899@a13@c05@m00Un drapeau a poussé !@p
+2365	@b08017@c02Oh, c'est toi. Besoin de quoi ?@p@b01011@c00Euh, il me faut un poster@n"moe"...@p@b0100@b0800@b08017@c02Un poster "moe" ? Ah, ces filles@nd'anime aux grands yeux que les@notakus adorent ?@k@n@c02Un idiot de graphiste ne@ndessinait que ça.@pJe lui ai dit que s'il aimait@ntant ça, il n'avait qu'à en@ndessiner pour toujours.@pÇa tombe bien.@nTrouve-le et laisse-le dessiner.@pS'il râle, je le fais@ndisparaître.@p@b0800@b01011@c00Ah, non, je vais le convaincre@ncomme il faut...@p(Fou ou pas, ce type est@nvraiment dangereux...)@p@b08017@c02Tu dis quelque chose ?@p@b0899@b0100@b01011@c00Euh, non ! Merci beaucoup !@p@b0199
+2370	@c06Oh, c'est toi... c-ce@nserait... ?@p@b01021@c00Oui, c'est le poster moe@nde Dotcomko-chan !@p@b0199@c06Chut chut !@k@n@c06Moins fort !@p@c06... Moe moe !@p
+2376	@c00Le mur est d'une autre couleur.@nSe pourrait-il... ?@p@c05Niveau conseillé : 10+ !@p@c05L'ouvrir ?@n@l  Oui@n  Non@p
+2377	@c05Drapeau d'or utilisé !@p@c05C'est ouvert !@p@m17@c00Hein ? Qu'est-ce qu'ils font ?@p@m00
+2378	@b01011@c00Q-Quoi ?!@p@c00Mais que se passe-t-il ici ?@p@b0199@c05Sérieusement.@p@a12
+2379	@b0199@c11@v0525Gwahaha !@nOui... développez !@p@v0526Écoutez !@nLes jeux sont des produits !@pSuivez les modes, produisez en@nmasse des clones, et tant que@nles chiffres suivent, rien@k@nd'autre ne compte !@p@v0527"Copie ce qui se vend !"@pC'est la règle d'or !@p@v0528Oubliez l'émotion, soyez des@nmachines !@pVous êtes les développeurs@nélus !@p@b0999
+2381	@b09017@c11Il reste donc des gens comme@ntoi dans le milieu.@p@b01011@c00S'il vous plaît, laissez-moi@nfaire un jeu !@p@bm001@c11Hmpf.@nAvec une telle détermination...@nvas-y.@p@bm101@c00Merci, merci !@p@b0199@b0999
+2382	@c05Obtenu : "Graine de drapeau@nd'or" !@p@a07@c05Un sachet de graines. Mode@nd'emploi :@p@c051 : Nécessite un pot de fleurs.@k@n2: Nécessite de l'Eau à drapeau.@k@n3 : Planter dans le pot,@k@narroser et attendre.@pCe sachet s'échange contre de@nl'Eau à drapeau à la boutique.@p@c00@c05Battons en retraite@c00 pour@nl'instant et allons à la@nboutique.@p@a13@c05Un drapeau a poussé, quelque@npart !@p
+2383	@c05Rien de bien intéressant.@p
+2387	@c00Excusez-moi !@p@c06Oui ?@nOh là, qu'est-ce que c'est ?@p@c00Euh, ça...@p@c05"Graine de drapeau d'or"@nremise !@p@c06Une graine de drapeau ? Ça@nfaisait longtemps.@p@c06... Oh, attends ! C'est une@nGraine de drapeau d'or !@p@c00O-Oui, c'est ça.@p@c06Ça veut dire... hmm...@nC'est toi qui vas sauver cette@nsalle de développement...@pIl te faut de l'Eau à drapeau,@nc'est ça ? Tiens !@p@c05Obtenu : "Eau à drapeau" !@p@a07@c06C'est la dernière Eau à drapeau.@p@c00Merci !@p@c06Tu le sais sûrement déjà,@nmais...@p@c00Oui ?@p@c06Il faut un pot spécial pour@nfaire pousser une graine de@ndrapeau.@p@c00Compris.@p@c00(Il y en a un quelque part ?)@p
+2388	@c00Celui-ci n'a pas d'étiquette...@nUtilisons-le.@p@c05Graine de drapeau d'or plantée !@p@c00Maintenant, l'Eau à drapeau...@p@c05Arrosage !@p@c00...@k...@k...@k...@k...@k...@k...@p
+2389	@c05@a13Le Drapeau d'or a poussé !@p@c05Drapeau d'or obtenu !@p
+2391	@c05Il y a une étiquette sur la@nplante. Devant, on lit :@n"Rencontre avec Flagman"@pAu dos :@n"Mon 1er obstacle"@p
+2392	@c05Il y a une étiquette sur la@nplante. Devant, on lit :@n"L'histoire d'un programmeur"@pAu dos :@n"Va à la boutique du siège"@p
+2393	@c05Devant, on lit :@n"Chef programmeur"@pAu dos :@n"Il n'y a pas de fumée sans@nfeu"@p
+2396	@c05On lit :@n"Rencontre avec Flagman"@p
+2401	@c05On lit :@n"Il n'y a pas de feu sans@nfumée"@p
+2406	@c00Euh... qu'est-ce que vous@nfaites ?@p@c06Je suis là pour t'apprendre@nun truc utile.@p@c00Vous n'êtes pas coincé dans@nle mur ?@p@c06T'en fais pas pour ça.@p@c00D'accord...@p@c06Écoute.@p@c06Si tu maintiens B en bougeant,@ntu vas plus vite et tu évites@nles gens suspects.@p@c00Vraiment ?@p@c06Oui.@nAllez, file, gamin.@p
+2409	@c06Un maître du nabe des ténèbres@nrôde dans l'ombre de l'ère@nTaisho.@pLe Magistrat maléfique écume@nla mousse ! Edo dans le chaos !@p@c00C'est quoi ?@p@c06Un jeu qui sort le mois@nprochain. Ça a l'air marrant,@nnon ?@p
+2415	@c06Hé, écoute...@nmon sac de couchage...@nil a brûlé... * snif *...@p
+2418	@c06Je te jure, le bouton de@nventilation était par ici.@p
+2419	@c06C'est le salon des employés.@nOn s'en sert juste pour fumer.@pUn lieu de neutralité@néternelle...@pTu peux tout y dire, mais c'est@ndur d'en repartir une fois@nentré.@p
+2420	@c06Franchement, pourquoi c'est@nmoi qui dois faire ça...@p@c06* Marmonne *@p
+2421	@c06Keh keh keh...@nTant de dessins que je ne me@nsouviens pas avoir faits...@p
+2422	@c06Évite les archives de documents.@nL'"Esprit du Must-Read" te@npiégera.@p
+2425	@c00Maintenant que j'y pense...@p@c06Quoi, gamin ?@p@c00Tout le monde ici a l'air...@nfin comme du papier ?@p@c06Ah, ça ? Je t'explique.@pLe matériel ici émet des ondes@nélectromagnétiques extrêmes.@nÇa réduit l'épaisseur des gens.@p@c00... C'est sans danger ?@p@c06On s'y fait.@nC'est toi qui as l'air bizarre,@nà mes yeux.@p@c00..........@p@c06Oh, t'en fais pas. Ce n'est pas@nnotre cœur qui manque@nd'épaisseur.@p
+2426	@c06Les miasmes ici sont terribles@npour les gens normaux.@pMême en n'y mettant les pieds@nqu'un instant, tu resteras@nalité un mois en sortant.@p
+2427	@c06Tu es venu jusqu'ici !@nTiens, prends ça !@p@c05Obtenu : "Source thermale" !@p@a07
+2429	@c00... Hein ? C'est quoi ?@n@c05"Manuel du R-720"@c00 ???@p@c05R-720@nCroix directionnelle : déplacer.@nA, B, X et Y servent@k@nà attaquer.@pA - Normal  B - Large@nX - Missile  Y - Bombe@p@c00... Qu'est-ce que ça veut dire ?@p
+2430	@c05SG-1000@nLa première console de salon@nde SEGA. Il existe aussi le@k@nSC-3000, sa version ordinateur.@p
+2431	@c05SEGA Mark III@nJamais deux sans trois, après@nla SG-1000 II.@pLa puce sonore FM était@nvraiment géniale.@p
+2450	@w2@e@c00L'équipe %s@na sorti un nouveau titre :@n%s@pVentes : %s@nRecettes : %s@nNote du projet : %s@p
+2451	Le jeu reprenait un jeu@nprécédent, le public s'y est peu@nintéressé.@p
+2452	@c06Félicitations !@nPlus d'1 million d'exemplaires@nvendus.@k@nUne prime de 100000\ vous@nest accordée.@p
+2453	@c06Félicitations !@nPlus de 500 000 exemplaires@nvendus. Une prime de 50000\@k@nvous est accordée.@p
+2454	@c06Félicitations !@nPlus de 300 000 exemplaires@nvendus. Une prime de 30000\@k@nvous est accordée.@p
+2455	@c06Félicitations.@nPlus de 100 000 exemplaires@nvendus. Une prime de 10000\@k@nvous est accordée.@p
+2456	=
+2457	Promouvoir Directeur ?
+2458	Dissoudre l'équipe ?
+2459	@w2@m39@c13Félicitations !@nVous avez développé les 104@njeux !@pBeau travail !@p@m00@c13Pour saluer cet exploit, de@nnouveaux @c06avantages@c13 sont offerts.@p@c05Plus d'employés peuvent devenir@nDirecteurs !@p@c05Vous pouvez créer plus de jeux !@p@c13Continuez à profiter de@n"Segagaga".@p@w0
+2470	La date de sortie n'ayant jamais@nété annoncée, les médias se sont@npeu intéressés au jeu.@p
+2471	Le jeu est sorti bien après la@ndate annoncée, il a donc reçu@npeu d'attention.@p
+2472	Le jeu est sorti un peu après la@ndate annoncée, sans nuire à@nl'intérêt du public.@p
+2473	Le jeu est sorti près de la date@nannoncée, ce qui a dopé les@nventes.@p
+2474	Le jeu est sorti pile à l'heure@net a attiré l'attention en@nmagasin : ventes en hausse.@p
+2475	Le marché était très morose ce@nmois-ci, au détriment des@nventes.@p
+2476	Le marché était un peu morose@nce mois-ci, ce qui a légèrement@npesé sur les ventes.@p
+2477	Rien de notable sur le marché ce@nmois-ci : ventes stables.@p
+2478	Le marché était porteur ce@nmois-ci, d'où une légère hausse@ndes ventes.@p
+2479	Un marché animé ce mois-ci a@nfortement dopé les ventes :@nles magasins sont bondés !@p
+2480	Un marché fantastique ce mois-ci@na fortement dopé les ventes.@p
+2489	           Changement de classe
+2490	Grâce à de nombreux projets réussis,
+2491	il peut maintenant devenir Directeur.
+2492	Continuer ?
+2493	      Félicitations !
+2494	Promu Directeur.
+2495	Direction le Labo de recherche.
+2496	   Restructuration inévitable

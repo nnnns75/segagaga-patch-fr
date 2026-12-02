@@ -1,0 +1,639 @@
+7397	à Shonan en hiver
+7398	dans un hôpital désert
+7399	dans un hôpital inavouable
+7400	aux urgences près de la gare
+7401	à l'infirmerie de l'école
+7402	dans une bibliothèque calme
+7403	dans une supérette
+7404	dans un centre de formation
+7405	à la prépa
+7406	au rayon traiteur du soir
+7407	au pied d'une falaise
+7408	au fin fond du Jukai
+7409	sur une île déserte des mers@ndu Sud
+7410	au portail de l'école, à la@nsortie
+7411	à une audience au tribunal
+7412	en perdition en montagne l'hiver
+7413	à l'aéroport de Narita
+7414	à l'aéroport de Haneda
+7415	dans un café de gare
+7416	au pachinko au bord de la route
+7417	dans une papeterie près du siège
+7418	chez le primeur du coin
+7419	au bureau de poste du coin
+7420	dans un izakaya de gare
+7421	dans une boutique d'Akihabara
+7422	au rayon logiciels
+7423	dans une ancienne entreprise
+7424	dans un sanctuaire désert
+7425	à une fête de quartier
+7426	à un feu d'artifice dans un parc
+7427	à un tournoi de base-ball@nlycéen
+7428	sur la scène du Budokan
+7429	dans une chaîne de télé
+7430	chez un disquaire
+7431	dans une hutte préhistorique
+7432	devant un coffre à la banque
+7433	dans un certain studio de jeux
+7434	à une station de taxis la nuit
+7435	à la gare après le dernier train
+7436	dans le métro
+7437	dans un tripot de paris@nhippiques
+7438	dans une boutique chic
+7439	=
+7440	=
+7441	=
+7442	=
+7443	=
+7444	=
+7445	=
+7446	=
+7447	=
+7448	=
+7449	=
+7450	=
+7451	=
+7452	=
+7453	=
+7454	=
+7455	=
+7456	=
+7457	=
+7458	=
+7459	=
+7460	=
+7461	=
+7462	=
+7463	=
+7464	=
+7465	=
+7466	=
+7467	=
+7468	=
+7469	=
+7470	=
+7471	=
+7472	=
+7473	=
+7474	=
+7475	=
+7476	=
+7477	=
+7478	=
+7479	=
+7480	=
+7481	=
+7482	=
+7483	=
+7484	En vous cognant dans le@ncouloir
+7485	En attendant sous l'arbre@nlégendaire
+7486	En parlant du passé
+7487	En plaçant une corde à linge
+7488	En tombant du bord de la piscine
+7489	En faisant un petit boulot
+7490	En téléchargeant
+7491	En plein duel
+7492	En construisant un deck
+7493	En échangeant des cartes
+7494	En allant au karaoké
+7495	En vous abritant de la pluie@nsous un auvent
+7496	En jouant au foot devant un@nsanctuaire
+7497	En luttant pour le high score
+7498	En échangeant un journal intime
+7499	En apprenant que tu changeais@nd'école dans 3 mois
+7500	En débarquant dans une certaine@nagence
+7501	En échangeant des e-mails
+7502	Après s'être connus sur un forum
+7503	Invités à une fête somptueuse
+7504	En enquêtant sur le continent@nperdu de Mu
+7505	En appelant un OVNI depuis le@ntoit
+7506	En jouant sur une borne@nd'arcade
+7507	Dans un manga café
+7508	En allant acheter des doujinshi
+7509	En proposant de faire du cosplay
+7510	En plein cosplay
+7511	En jouant au mahjong
+7512	En fabriquant une figurine
+7513	En raccompagnant un enfant perdu
+7514	En jouant de la guitare
+7515	En jouant de la basse
+7516	En tapant sur la batterie
+7517	En jouant du clavier
+7518	En faisant la sieste sur le toit
+7519	En déjeunant sur le toit
+7520	En regardant le soleil se@ncoucher sur l'océan
+7521	En contemplant le ciel étoilé@nau-dessus de la mer
+7522	En descendant l'Amazone
+7523	En buvant du vin
+7524	Pendant une virée à moto
+7525	En faisant la queue pour@nDragon Quest
+7526	En faisant la queue pour@nFinal Fantasy
+7527	En jouant au ping-pong
+7528	Après avoir fait une démo
+7529	En gambadant dans la nature
+7530	Après une course de dragsters
+7531	En chronométrant un 100 mètres
+7532	Après une chute de dominos@ngéante
+7533	En promettant d'entrer à@nl'université de Tokyo
+7534	En apprenant qu'on était@npromis l'un à l'autre
+7535	En buvant à tour de rôle dans@nune bouilloire
+7536	Après trois heures d'affilée@nà un buffet à volonté
+7537	Après un headbang endiablé
+7538	En pleine battle de danse
+7539	En parlant de notre avenir
+7540	En fuyant ensemble
+7541	En invoquant les esprits
+7542	En jouant au ouija
+7543	En se battant pour la Terre
+7544	Après avoir vaincu le génie@ndu mal
+7545	En chassant les cartes à@ncollectionner rares
+7546	En faisant de l'équitation
+7547	En faisant la course sur la@nShuto Expressway
+7548	En échangeant des coups
+7549	En traversant le champ de@nbataille
+7550	En remplissant ses impôts
+7551	En rêvant sur une balançoire
+7552	En écoutant les insectes dans@nla plaine
+7553	En fouillant la ferraille
+7554	Autour d'un feu de camp
+7555	En échangeant des goûters
+7556	En se battant
+7557	En préparant des ramen tonkotsu
+7558	En tenant une boutique de fleurs
+7559	En manquant de trébucher sur@nles marches
+7560	En manquant de tomber dans@nl'escalier
+7561	En faisant tomber une pile de@npapiers dans le couloir
+7562	Wouuuuuh...
+7563	Kaï-kaï...
+7564	Miaou...
+7565	Mofu...
+7566	Grrr...
+7567	Ouaaaaaf...
+7568	Les chars allemands
+7569	L'étalon italien
+7570	Les bombardiers russes
+7571	Les oreilles de chat
+7572	La robustesse du chêne rare
+7573	Les filles à lunettes
+7574	Les magical girls des années 80
+7575	Les filles à tresses
+7576	Les westerns spaghetti
+7577	L'oden en boîte d'Akihabara
+7578	Cosmos 1999
+7579	La Dague infinie
+7580	La Tornade d'annulation
+7581	Le Missile triple
+7582	=
+7583	Les mechas à foreuse
+7584	Le FM-7 d'origine
+7585	Le X1 d'origine
+7586	Le X68000 d'origine
+7587	Le légendaire TK-80
+7588	Les minijupes en vinyle
+7589	Les bunny girls en noir
+7590	Les bunny girls en rouge
+7591	Les bunny girls en blanc
+7592	Les maillots d'école blancs
+7593	Les maillots d'école bleu marine
+7594	La Zone 51
+7595	=
+7596	=
+7597	=
+7599	La Garde impériale
+7600	Le curry d'otarie
+7601	=
+7602	=
+7603	Les marinières à rayures noires
+7604	Les marinières à rayures bleues
+7605	Les blazers bleu marine
+7606	Les blazers pas bleu marine
+7607	=
+7608	=
+7609	=
+7610	=
+7611	=
+7612	Avoir 14 ans
+7613	Être en 2e année
+7614	S'asseoir les genoux repliés
+7615	Le genre déléguée de classe
+7616	Le cran
+7617	L'infirmerie au crépuscule
+7618	L'arc du collège
+7619	=
+7620	L'Unité 01
+7621	La doctrine des gros canons
+7622	Les marques agressives
+7623	Les marques absurdes
+7624	Les marques impossibles
+7625	Le business des licences
+7626	=
+7627	=
+7628	=
+7629	=
+7630	Le canon satellite
+7631	Angelan (ADN)
+7632	Angelan (ARN)
+7633	=
+7634	=
+7635	La remontada du niveau 3-4
+7636	=
+7637	La robe chinoise
+7638	=
+7639	Les multiplicateurs de Lagrange
+7640	Le tri à bulles
+7641	Le coupleur acoustique
+7642	Les disquettes 5 pouces
+7643	Le trésor des Tokugawa
+7644	Le premier trio du mal
+7645	La voix de Kikuko Inoue
+7646	La voix de Yukimasa Kishino
+7647	La voix de Junko Noda
+7648	La voix de Ryotaro Okiayu
+7649	La voix de Tetsu Inada
+7650	=
+7651	@c06%s@nPour être honnête...@k@nj'aime vraiment beaucoup@n"%s"@k@n.@p
+7652	@c06%s@n... Alors, tu vois, au final...@k@n"%s"@nc'est le top, non ?@p
+7653	@c06%s@nNon, réflexion faite...@k@n"%s"@nc'est le meilleur.@p
+7654	@c06%s@n"%s"@n(chuchoté)@p
+7655	Oui, c'est fondamental.
+7656	C'est génial, trop classe.
+7657	Oui, c'est vraiment le top.
+7658	Oui, c'est indispensable.
+7659	C'est le meilleur du genre.
+7660	Les gens normaux ne pigent pas.
+7661	Franchement, c'est le top.
+7662	Les connaisseurs savent.
+7663	C'est génial, imbattable.
+7664	On ne s'en lasse jamais.
+7665	Qui trouve garde, non ?
+7666	C'est un rêve, c'est romantique.
+7667	Ça réveille l'âme du@ncollectionneur.
+7668	"... Bon, ça va mieux !"@p
+7669	"... Pas encore, je continue !"@p
+7670	"... Je vais tout donner !"@p
+7671	"... Je ne perdrai pas !"@p
+7672	"... Après tout, le travail@nd'abord !"@p
+7673	"... Manger m'a remis les idées@nen place !"@p
+7674	"... Dormir m'a remis les idées@nen place !"@p
+7675	Laisser faire.
+7676	Les arrêter coûte que coûte.
+7677	Les gronder tous les deux.
+7678	@c06%s "Tch ! Pas question@nd'accepter un changement de@ndesign à ce stade !"@p
+7679	@c06%s@n"Hé ! Tais-toi et fais ce que je@ndis !"@p
+7680	@c06%s Bon sang ! C'est quoi, ça ?@nC'est toi qui as fait ces@ndonnées ?!@p
+7681	@c06%s@n"Hé, hé... Qui a pondu cette@nspec débile.. ?@p
+7682	@c06%s@n"Te fiche pas de moi !@nÉvidemment que c'est ta faute !"@p
+7683	@c06%s@n"Pff, avec un type pareil, on@nne finira jamais !"@p
+7684	@c06%s@n"Hé ! Tu ne te croirais pas un@npeu trop, ces temps-ci ?!"@p
+7685	@c06%s@n"Ahhhh !!!@nJe n'en peux plus !!!!"@p
+7686	@c06%s@n@c00* Bam ! * @n(Bruit de poing sur un bureau)@p
+7687	chignon de samouraï
+7688	pied d'athlète chronique
+7689	poule mouillée
+7690	imitation de **
+7691	anime érotique
+7692	feu de paille
+7693	otaku
+7694	gros otaku
+7695	lolicon
+7696	visage de marbre
+7697	espèce rare du monde
+7698	SDF en carton
+7699	club doujin
+7700	amateur
+7701	voleur de salaire
+7702	gamin attardé
+7703	joueur invétéré
+7704	auteur de doujin hard
+7705	** amateur
+7706	attentat à la pudeur
+7707	presque criminel
+7708	tireur à 16 coups/seconde
+7709	piégeur de chopes
+7710	singe à annulations
+7711	binaire
+7712	tête en pixel art
+7713	chute de framerate
+7714	scrolling tremblotant
+7715	donnée corrompue
+7716	pattern unique
+7717	mouchard
+7718	fuiteur de forum
+7719	harceleur de cosplayeuses
+7720	dragueur en ligne
+7721	ex-passionné passé pro
+7722	abuseur de congés
+7723	=
+7724	cumulard
+7725	partageur de fichiers
+7726	joueur infantile
+7727	grande gueule professionnelle
+7728	sous-fifre de **
+7729	=
+7730	créateur bidon
+7731	insensible
+7732	soi-disant créateur
+7733	roi des bugs
+7734	vieux aux goûts de fillette
+7735	quadra obsédé par les filles@nen 2D
+7736	reporteur de sortie perpétuel
+7737	campeur de file d'attente
+7738	harceleur de seiyuu idoles
+7739	fan de suites sans cervelle
+7740	fétichiste des uniformes
+7741	fanatique d'uniformes marins
+7742	fan des tenues de soubrette
+7743	fan des filles à lunettes
+7744	fan des filles en polygones
+7745	collectionneur de figurines
+7746	tête en polygones
+7747	lèche-bottes
+7748	paria social
+7749	adulte de taille seulement
+7750	nid à maladies ambulant
+7751	gastrite nerveuse
+7752	je-sais-tout du métier
+7753	pseudo-***
+7754	cumulard bien payé
+7755	accro à Internet
+7756	harceleur de bureau
+7757	voleur d'indemnités
+7758	menteur de CV
+7759	falsificateur de carrière
+7760	faux revenus
+7761	pirate de droits d'auteur
+7762	spammeur de marques
+7763	spammeur de faux copyrights
+7764	rafleur de tout
+7765	rêveur sans talent à gros budget
+7766	vagabond de l'industrie
+7767	gouffre à fric
+7768	panier percé
+7769	abuseur de notes de frais
+7770	parasite du jeu vidéo
+7771	brûleur de budget
+7772	escroc
+7773	abuseur de pouvoir
+7774	poids mort de la boîte
+7775	Épée en bois de cerf
+7776	Claymore
+7777	Sabre
+7778	Épée courte
+7779	Sabre Sinclair
+7780	Petite épée
+7781	Épée de Damas
+7782	Épée bâtarde
+7783	Baselard
+7784	Fauchon
+7785	Épée large
+7786	Rapière
+7787	Épée longue
+7788	Dague
+7789	Hache croissant
+7790	Trident
+7791	Hallebarde
+7792	Arme d'hast
+7793	Lance
+7794	Marteau de guerre
+7795	Hache de guerre
+7796	Fléau
+7797	Masse
+7798	Arbalète
+7799	Lance-grenades
+7800	Canon à main
+7801	Javelot
+7802	Tomahawk
+7803	Morgenstern
+7804	Épée du dragon
+7805	Dreamcast
+7806	Épée radieuse
+7807	Lance courte
+7808	Poêle à frire
+7809	Lessive neutre
+7810	Insecticide
+7811	Katana
+7812	Épée
+7813	Estoc
+7814	Espadon
+7815	Coutelas
+7816	Katzbalger
+7817	Xiphos
+7818	Falcata
+7819	Flamberge
+7821	Épieu à sanglier
+7822	Katar
+7823	Couteau
+7824	Lame de décapitation
+7825	Couteau de chasse
+7826	Lance Kikuchi
+7827	Chandelier
+7828	Glaive
+7829	Lance en bambou
+7830	Hache
+7831	Bâton
+7832	Jitte
+7833	=
+7835	Gastraphète
+7836	Arc
+7837	Arquebuse
+7838	Pistolet
+7839	Fronde
+7840	Chakram
+7841	Kusarigama
+7842	Canne-épée
+7843	Mine
+7844	Éventail de fer
+7845	Coup-de-poing américain
+7846	Sarbacane
+7847	Couteau de cuisine de maman
+7848	Marmite en fonte
+7849	Plateau
+7850	Planche à découper
+7851	Bouilloire
+7852	Fouet
+7853	Support vertical de console
+7854	Manette de pêche
+7855	Bandeau torsadé
+7856	Canne à pêche
+7857	Snowboard
+7858	Skis
+7859	Kadomatsu
+7860	Cloche du Nouvel An
+7861	Batte en métal
+7862	Gant
+7864	Panier
+7865	Sabots en bois
+7866	Couteau suisse
+7867	Bassine
+7868	Perceuse
+7869	Agrafeuse
+7870	Frisbee
+7871	Torche
+7872	Bâton
+7873	Planche en bois
+7874	Stylo-bille
+7875	Tournevis cruciforme
+7876	Tournevis plat
+7877	Serre-joint
+7878	Marteau
+7879	Rabot
+7880	Terre du stade de Koshien
+7881	Larmes de jeune fille
+7882	"Ce n'est pas mon seul choix@nde boulot."@p
+7883	"Il y a des places mieux@npayées."@p
+7884	"Je commence à chercher un@nautre boulot."@p
+7885	"On ne reconnaît pas ma valeur@nici."@p
+7886	"Ça ira sûrement très bien@nsans moi..."@p
+7887	"Je suis VRAIMENT jetable..."@p
+7888	"Un ami proche m'a contacté."@p
+7889	"On dit que le travail, ce n'est@npas que l'argent, mais..."@p
+7890	"J'ai du mal à joindre les deux@nbouts."@p
+7891	"Je suppose qu'on ne m'aime pas,@nhein ?"@p
+7892	"Vous devriez engager quelqu'un@nde mieux que moi..."@p
+7893	"Ne pas être apprécié, ça@ncraint, hein..."@p
+7894	"Est-ce que ça va vraiment de@nrester comme ça... ?"@p
+7895	une certaine société célèbre
+7896	=
+7897	=
+7898	=
+7899	=
+7900	=
+7901	=
+7902	=
+7903	=
+7904	jeux de mots nuls
+7905	collection de figurines
+7906	puissance de frappe directe
+7907	défense absolue
+7908	créativité
+7909	planification de projet
+7910	leadership
+7911	talent musical
+7912	oreille absolue
+7913	tir ultra-rapide
+7914	technique d'investissement
+7915	esquive de balles
+7916	traitement de texte
+7917	cours de manga
+7918	feuilleton du journal interne
+7919	permis de tuer
+7920	enthousiasme débordant
+7921	excès de vitesse
+7922	port d'arme sur le campus
+7923	ancien chef de gang
+7924	passé un peu douteux
+7925	éleveur de premier ordre
+7926	resto basket
+7927	conduite
+7928	contacts avec des mangakas
+7929	secrets de l'industrie
+7930	contacts avec plein de filles
+7931	ancien duelliste
+7932	ancien cosplayeur
+7933	ancien auteur de doujin
+7934	faire la queue des jours
+7935	repousser les monstres géants
+7936	capacité un peu étrange
+7937	arts martiaux d'autodéfense
+7938	autosuggestion
+7939	manque de motivation
+7940	survie
+7941	piètre causeur
+7942	insistance acharnée
+7943	persuasion
+7944	décontraction
+7945	titre de propriété
+7946	charisme
+7947	conduite impeccable
+7948	transformation
+7949	collection de jeux
+7950	culot
+7951	peau dure
+7952	sensibilité
+7953	sens esthétique
+7954	drague
+7955	art de la séduction
+7956	sens de la mode
+7957	pilotage
+7958	cruauté
+7959	invocation de monstres femelles
+7960	guitare
+7961	voix forte et sonore
+7962	physique remarquable
+7963	notoriété
+7964	journal secret
+7965	fuite rapide
+7966	résistance
+7967	endurance
+7968	sens du commandement
+7969	formation de gouvernement
+7970	prévention du crime
+7971	alimentation électrique
+7972	magie
+7973	Kamehameha
+7974	(Comment le savez-vous... ?)
+7975	(C'est si connu que ça... ?)
+7976	(Vous avez beau dire...)
+7977	(Qui a vendu la mèche... ?)
+7978	(Je le gardais secret.)
+7979	Augmentation de 100 000\.
+7980	Osons : 200 000\ de plus !
+7981	Pas besoin de m'attendre.
+7982	@c06Je veux faire un jeu de@nbase-ball !"@p
+7983	@c06Je ne supporte plus de dormir@nau bureau !"@p
+7984	@c06Je veux faire une simu@nromantique !"@p
+7985	@c06Je n'en peux plus !"@p
+7986	@c06Cette boîte n'est pas faite@npour moi !"@p
+7987	@c06Je veux créer un RPG à gros@nbudget !"@p
+7988	@c06Je veux vraiment être dans un@nmagazine !"@p
+7989	@c06Ma prime en liquide, svp !"@p
+7990	@c06J'ai toujours rêvé d'avoir une@nprime !"@p
+7991	@c06J'ai toujours rêvé d'être@nchassé par un recruteur !"@p
+7992	@c06Je vais faire un mahjong@nstrip-tease !"@p
+7993	@c06Je veux faire un shoot !"@p
+7994	@c06Ma femme et ma fille comptent@npour moi !"@p
+7995	@c06Je déteste les changements de@ndesign !"@p
+7996	@c06Les contenus risqués me font@npeur !"@p
+7997	@c06C'était mieux du temps du@ndoujin !"@p
+7998	@c06Je veux juste des vacances !"@p
+7999	@c06En vrai, je veux de l'argent !"@p
+8000	@c06J'en ai marre d'être entouré@nque de mecs !"@p
+8001	@c06Il est temps que je me mette à@nmon compte !"@p
+8002	"Pff, cet ordi est beaucoup trop@nlent. Je n'en peux plus."@p
+8003	"Pff, cette bibliothèque est@nnulle. Je n'en peux plus."@p
+8004	"Pff, ce projet est si ennuyeux.@nJe n'en peux plus."@p
+8005	"Pff, ce design est le pire.@nJe n'en peux plus."@p
+8006	"Pff, leur programme est si@nlent. Je n'en peux plus."@p
+8007	"Pff, ce type n'y connaît rien.@nJe n'en peux plus."@p
+8008	"Pff, le salaire est trop bas.@nJe n'en peux plus."@p
+8009	"Pff, impossible pour moi de@nfaire ça. Je n'en peux plus."@p
+8010	"Pff, ce jeu ne se vendra pas de@ntoute façon. J'arrête."@p
+8011	"Pff, ce type réussit trop bien.@nJe n'en peux plus."@p
+8012	"Pff, chaque jour est si@népuisant. Je n'en peux plus."@p
+8013	"Pff, je veux juste rentrer.@nJe n'en peux plus."@p
+8014	"Pff, si seulement j'avais un@njour de repos. J'en peux plus."@p
+8015	Laisser faire, exprès.
+8016	Essayer de l'apaiser.
+8017	Lui parler sévèrement.
+8018	C'est impossible avec ce budget.@nJe ne peux pas."@p
+8019	Vu la conception de cette@nbibliothèque, c'est impossible.@nJe ne peux pas."@p
+8020	Ce genre de contenu est@nimpossible. Je ne peux pas."@p
+8021	On ne peut pas faire ça avec une@nmachine pareille."@p
+8022	J'ai cherché, mais il n'y a pas@nde doc. Je ne peux pas."@p
+8023	C'est trop compliqué.@nLaissons tomber."@p
+8024	Si on commence maintenant, ça@nprendra trois mois. Laissons."@p
+8025	Si on commence maintenant, ça@nprendra six mois. Laissons."@p
+8026	Si on commence maintenant, ça@nprendra un an. Laissons."@p
+8027	Je ne sais même plus de quoi@ntu parles."@p
+8028	Je pourrais le faire... mais le@ndébogage serait pénible.@pÀ quoi bon ?@nÇa a l'air d'une corvée..."@p
+8029	Les joueurs ne verront pas la@ndifférence de toute façon."@p
+8030	Ce n'est pas ma responsabilité.@n(dit d'un ton plat)"@p
+8031	Tu veux que j'aille jusque-là ?@nOn ne m'a rien dit à ce sujet.@k2nCe n'était pas à quelqu'un@nd'autre de le faire ?"@p
+8032	Je suis occupé. Donne ça à@nquelqu'un d'autre."@p
+8033	Hein ? Je dois faire ça aussi ?@nJe suis déjà débordé."@p
+8034	Impossible de faire des@nchangements à ce stade."@p
+8035	Abandonner, tant pis.
+8036	Les forcer à le faire.
+8037	Confier à un autre membre.
+8038	a changé le clavier
+8039	"C'est la base, tu sais."

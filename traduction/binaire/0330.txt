@@ -1,0 +1,170 @@
+330	@c06Pfff, je veux pas l'entendre !
+331	@c06Tu crois parler à qui, là ?
+332	@c06Ça n'a aucune importance !
+333	@c06Tu te moques de moi ?!
+334	@c06J'ai pas le temps !@nPas une seconde à perdre !
+335	@c06Tu dis n'importe quoi !
+336	@c06Tu prends tes grands airs sans@npenser aux autres !
+337	@c06Toujours traité avec froideur...@ntu peux comprendre ce que@nça fait ?!
+338	@c06D'habitude, on n'a pas le@ntemps de rigoler.
+339	@c06Les gentils finissent derniers !
+340	@c06Un par un... mes amis partent...@nTu vas encore me prendre@nquelqu'un ?!
+341	@c06La fierté du travail accompli...@nje ne peux pas l'oublier !
+342	@c06Une promesse aux joueurs ?@nMe fais pas rire !
+343	@c06La gloire passée est éternelle !
+344	@c06Si tu piges pas, tais-toi !
+345	@c06Réfléchis avant de parler !
+346	@c06T'as que des chimères, gamin !
+347	@c06Me parle pas de haut !
+348	@c06Ose pas m'ignorer !
+349	@c06Mêle-moi pas à ça !
+350	@c06Tu me gonfles !
+351	@c06Mon salaire n'augmente pas !
+352	@c06Y a personne iciiiii !
+353	@c06J'arrive pas à tenir les@ndélaiiiis !
+354	@c06Je fais ça depuis avant ta@nnaissance !
+355	@c06Tu feras jamais passer ça !
+356	@c06J'ai pas à me justifier devant@ntoi !
+357	@c06Qui peut bosser juste par@ndevoir et loyauté ?!
+358	@c06C'est quand, ma pause ?!
+359	@c06C'est pas un jeu !
+360	@c06Tu crois que c'est facile ?!
+361	@c06La loi, c'est MOI !
+362	@c06Ta gueule !
+363	@c06Dégage !
+364	@c06Rentre chez toi !
+365	@c06On s'en fiche, des joueurs !
+366	@c06Je fais ça depuis 40 ans !
+367	@c06Tout le monde le fait.
+368	@c06C-C'est pas moi, le méchant !
+369	@c06Même quelqu'un comme moi peut@nfaire ce boulot.
+370	@c06Tu veux rêver ? Rentre chez toi.
+371	@c06Plein de gens peuvent me@nremplacer.
+372	@c06Si je pouvais démissionner,@nce serait fait depuis longtemps.
+373	@c06Qui peut bosser pour si peu ?!
+374	@c06C'est moi qui en juge !
+375	@c06Vendre son âme au diable pour@nune bouchée de pain !
+376	@c06On vend notre talent morceau@npar morceau.
+377	@c06Bosse pas dans un endroit pareil@ntant que t'es jeune.
+378	@c06Je suis destiné à m'éteindre@ncomme ça.
+379	@c06On peut pas bosser sans fermer@nles yeux sur certaines choses.
+380	@c06Toi, au moins, tu peux rentrer !
+381	@c06Vas-y, frappe-moi !
+382	@c06Je fais plus de 400 heures@npar mois !
+383	@c06Tu connais le droit du travail,@nau moins ?
+384	@c06Assez d'autodérision !
+385	@c06J'ai même pas le temps de@nprofiter de mon argent.
+386	@c06A-Appelez une ambulance...@n* se tient le cœur *
+387	@c06J'ai dit "ok", pas "vas-y" !
+388	@c06C'est faisable.
+389	@c06C'est pas marrant ?
+390	@c06Moi, trois secondes me@nsuffisent !
+391	@c06Joue pas les artistes si tu@nacceptes un salaire !
+392	@c06Pourquoi un développeur@ndevrait-il être beau ?!
+393	@c06Essaie de faire tenir toutes@ntes idées sur un GD-ROM !
+394	@c06Arrête de chanter que des@ngénériques d'anime au karaoké !
+395	@c06Tu piges pas ?! Tu détestes les@notakus parce que tu leur@nressembles !
+396	@c06Comparer des currys instantanés@nne fait pas de toi un gourmet !
+397	@c06Tous les jeux sont coincés@nen enfer du développement ?!
+398	@c06Réinstallation de la vie...
+399	@c0632 pixels et 16 couleurs@nsuffisent pour tout exprimer !
+400	@c06Tu appelles ça une fonction ?!
+401	@c06Un shoot vertical sur écran@nhorizontal, c'est une hérésie !
+402	@c06Rien ne vaut les bornes@nd'arcade spéciales !
+403	@c06Avoir plein de coussins@nde câlin, c'est pas un exploit.
+404	@c06Pas besoin de polygones dans@nles jeux !
+405	@c06Donne-moi le budget, et vite !
+406	@c06Pourquoi je croise toujours des@ngens que je connais à Akiba ?
+407	@c06Je veux une copine !@nMême pas besoin qu'elle soit@nréelle !
+408	@c06Je veux une épouse !@nMême si elle est pas humaine !
+409	@c06Je veux une copine !@nMême si c'est un mec, je m'en@nfiche !
+410	@c06Rien n'arrêtera mon pèlerinage@nà Ariake...
+411	@c06Veste en jean et gants en cuir,@nj'appellerais pas ça@n"bien s'habiller".
+412	@c06Arrête de collectionner des@nposters que tu regardes pas !
+413	@c06Tout se passe bien...@navec du retard !
+414	@c06Le métier de "game designer"@nn'existe pas !
+415	@c06Les bugs font partie du charme !
+416	@c06Le joystick rotatif... fruit@nglorieux de la vision d'un@nseul homme !
+417	@c06Pourquoi le câble sort par@nl'arrière ?!
+418	@c06Tout le monde court après@nl'illusion de la bulle.
+419	@c06Pourquoi bâtir une boîte@nau milieu de nulle part ?!
+420	@c06Le vectoriel, y a que ça !
+421	@c06La formation en magasin était@ndure.
+422	@c06Où sont passés les autres ?!
+423	@c06Les jeux se jouent sur écran@nvertical !
+424	@c06C'était mieux avant...
+425	@c06Rase-toi de temps en temps !
+426	@c06Trouvez d'autres lieux de jeu !
+427	@c06La qualité des doubleurs fait@nle succès d'un jeu !
+428	@c06Mon cœur sera toujours à la@nSaturn.
+429	@c06La Master System, c'était ma@njeunesse.
+430	@c06Les grandes bornes sont le@ncœur des salles d'arcade !
+431	@c06Jouer, ce n'est pas juste@ns'amuser !
+432	@c06Lis de vrais livres.
+433	@c06C'est ça, la réalité !
+434	@c06Vive les shoot'em up !
+435	@c06Où passe tout l'argent ?!
+436	@c06La qualité d'un jeu se mesure@nà la peau qu'on y voit !
+437	@c06Je veux manger un truc bon !
+438	@c06Fais pas des jeux juste pour@ngagner ta vie !
+439	@c06Quand cette Multi-Mega sera@nproduite en masse... !
+440	@c06Isole-toi...
+441	@c06Une idée en l'air, c'est pas@nun projet !
+442	@c06Les idées seules paient pas !
+443	@c06Refile pas tes responsabilités@naux autres !
+444	@c06Si tu veux fanfaronner,@nprogresse d'abord !
+445	@c06Quand est-ce que ça finira ?!
+446	@c06Ce milieu est pas assez facile@npour se laisser porter.
+447	@c06Qui va garantir quoi que ce@nsoit ?!
+448	@c06Qu'est-ce que tu fais de ta@njeunesse ?
+449	@c06T'es encore jeune, gamin.
+450	@c06Mieux vaut pas savoir.
+451	@c06Les gamins doivent pas savoir.
+452	@c06Je mens pas.
+453	@c06C'est limite, là.
+454	@c06T'as des rêves, hein ?
+455	@c06Et l'école, alors ?
+456	@c06On dit que les joueurs n'ont@npas d'amis.
+457	@c06T'as une copine, au moins ?
+458	@c06Tout est une question d'argent !
+459	@c06Tout est question de délais !
+460	@c06On a fait de notre passion@nun métier !
+461	@c06On dort à peine !@nOn se lave à peine !
+462	@c06J'en ai assez des caprices@ndes joueurs !
+463	@c06Rien ne se passe comme prévu !@nC'est ça, ce milieu !
+464	@c06Un joueur bête mérite un jeu@nplein de bugs !
+465	@c06Arrête de dire n'importe quoi !
+466	@c05Fuite réussie de justesse...@p
+467	@c05Encerclé !@p
+468	@c05Attrapé par l'épaule !@p
+469	@c05Hésite à partir...@p
+470	@c05Trébuche !@p
+471	@c00En don de bonne volonté,
+472	@c00Par bonne volonté et entraide,
+473	@c00Ému aux larmes,
+474	@c00Profondément touché,
+475	@c00L'air compréhensif,
+476	@c00En signe de soutien,
+477	@c00est pour vous !@p
+478	@c00vous est proposé !@p
+479	@c00vous est offert !@p
+480	@c00vous est remis !@p
+481	@c00@w4Ughh...@pJe... je dois faire des jeux,@ndes jeux amusants ! Oui !@pCe n'est pas le moment de@nbroyer du noir ici !@p
+482	@c00%s@ngagne %d points d'expérience@nde développement !@p
+483	@m07@e%s@nmonte de niveau !@k
+484	@nNiveau %d atteint@k
+485	@nForce +%d@k
+486	@nRêves +%d@k
+487	@nPassion +%d@k
+488	@nIntelligence +%d@k
+489	@nVitesse +%d@k
+490	@nCharisme +%d@k
+491	@n@c05%s@c00@nappris !@k
+492	@e@c00%s@nvous regarde, comme s'il@nvoulait être recruté.@p
+493	Que faire ?@n@l  Le recruter@n  Lui jeter une pierre@p
+494	@e@c00%s@nsemble prêt à écouter.
+495	@pQue faire ?@n@l  Lui parler@n  Pas trop vite@p
+496	@c00%s@nest recruté.@nDirection le Labo de recherche.@p
+497	@c00%s@nest parti.@p
+498	@c00Le labo est plein,@nnégociation refusée.@p
+499	Créateur autoproclamé
