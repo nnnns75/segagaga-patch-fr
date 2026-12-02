@@ -1,0 +1,420 @@
+5317	@Une entente tacite, non ?
+5320	@Le pixel art, c'est dur
+5321	@Ça, c'est du vrai artisanat
+5322	C'est mignon, non ?
+5323	Ce truc à grosse tête ?
+5324	Frais de déplacement
+5325	Les passants
+5326	@Les miracles
+5327	Parce que je l'ai dit
+5328	Parce que j'ai gagné
+5329	@Parce que je passais par là
+5330	Trop mangé ?
+5331	Mauvaise conscience ?
+5332	@Pas motivé ?
+5334	Arrêtons
+5335	@Rien à perdre
+5336	On ne lutte pas contre le désir
+5337	Reste rationnel
+5338	@Ça dépend de l'argent...
+5339	Le planning des heures sup
+5340	Pile de documents
+5341	@Je n'y comprends rien
+5342	Changements de design
+5343	Se perdre
+5344	@Oublier en trois pas
+5345	Les faire l'air de rien
+5346	Les faire sans y penser
+5347	@Surcharger le planning
+5348	@Je ne comprends pas
+5349	L'inspiration
+5350	@Les règles de travail
+5351	L'argent résout tout !
+5352	Je m'y ferai
+5353	@Si Dieu le veut...
+5354	@Jamais vu ça
+5355	Jamais installé ça
+5356	Jamais essayé ça
+5357	Regarder le plan
+5358	Demander son chemin
+5359	@À gauche au prochain coin
+5360	Prendre des notes
+5361	En parler
+5362	@Les oublier
+5363	Écouter attentivement
+5364	Passer son chemin
+5365	@Oublier en trois pas
+5366	@Moe moe
+5367	@Création de figurines
+5368	Parce que ça brûle
+5369	@Parce que c'est moe
+5370	Parce que j'ai perdu l'intérêt
+5371	@Faire du sport
+5372	Maigrir
+5373	Sortir
+5374	On peut le faire, non ?
+5375	@Mignon, non ?
+5376	@C'est la base
+5377	Moe, non ?
+5378	Moe moe, non ?
+5379	@Tapis de souris moe
+5380	@Carte téléphonique moe
+5381	@Figurine moe
+5382	Il reste du moe, non ?
+5383	On devrait être plus excités ?
+5384	@Tu piges pas le moe, hein ?
+5385	@Faire la queue
+5386	Nuits blanches
+5387	Jeûne
+5388	S'enfuir
+5389	@J'ai un événement...
+5391	Fondamental
+5392	Le meilleur
+5393	C'est la base, non ?
+5394	Le moe, c'est un devoir
+5395	@Parce qu'ILS sont plus géniaux
+5396	Moe moe !
+5398	@Moe
+5399	Carte téléphonique limitée
+5400	La destination est choisie
+5401	@La deadline
+5402	Par hasard
+5403	@Il y a eu une erreur
+5404	Une sorte de malentendu
+5405	Doucement
+5406	Prends ton temps
+5407	@Va te coucher
+5408	Encore du chemin
+5409	Bien en profiter
+5410	@Il faudra que je revoie ça
+5411	Consignes de retouche
+5412	@Document de changement
+5413	Lettre de démission
+5414	@Tout le monde galère
+5415	Faciles et amusants à jouer
+5416	Me parle pas de jeux !
+5417	@Endurer
+5418	S'efforcer
+5419	Ne pas abandonner !
+5420	Laisse tomber
+5421	@Recommence
+5422	Passer en force
+5423	@Le planning
+5424	La qualité
+5425	L'heure de dormir
+5426	Le pire, hein ?
+5427	@L'enfer, non ?
+5428	Que veux-tu y faire ?
+5429	Dur à comprendre, non ?
+5430	OK si ce n'est pas un humain
+5431	Pas vraiment
+5433	@Si l'équilibre est bon...
+5434	Combat contre 100 en versus
+5435	Jeux de rythme
+5436	@Pompes
+5437	La technique passe en second
+5438	La technique passe d'abord
+5439	@La vitesse compte aussi
+5440	Je ne peux pas
+5441	C'est ton droit
+5442	@Il doit y avoir une raison, non ?
+5444	C'est juste une illusion ?
+5445	@Tu caches ton vrai niveau, hein ?
+5447	@Les affronter en face
+5448	Appeler la police
+5449	L'autorité
+5450	Le pouvoir
+5451	Ma force
+5452	Un problème épineux
+5453	Trouve-toi du style...
+5454	@Exister, c'est déjà dur
+5455	Je ne parlerai pas
+5456	@Activités destructrices
+5457	Ragots incessants
+5458	Dans mon cœur
+5459	Dans les montagnes
+5460	@Dans le bureau du président
+5461	=
+5462	15 piles AAAA
+5463	Machine temporelle en zashiki
+5464	=
+5465	2 kg
+5466	54 notes longues, 3 courtes
+5467	Exclusivité Gagaga Direct.@nIdéale pour tuer le temps en@nvoyageant dans le temps.
+5468	=
+5470	Adversaire toujours requis
+5471	=
+5472	21 kg
+5473	=
+5474	Pas faite pour ceux qui veulent@njouer seuls.
+5475	=
+5476	Technologie antique
+5477	Fuir la poussière
+5478	=
+5479	1 kg
+5480	=
+5481	Les jeux sont durs à trouver.
+5482	=
+5483	Ressort
+5484	Idéal dans l'espace
+5485	=
+5486	2 t
+5487	Selon le marché
+5488	Supporte la rentrée dans l'air.
+5489	=
+5490	Déchets combustibles
+5491	Porte de derrière ou entrée
+5492	=
+5493	3 kg
+5494	=
+5495	Recycle les déchets non@nbrûlables. Devient du terreau en@nune semaine.
+5496	=
+5498	Lieu plat, sans risque de chute
+5499	=
+5500	680 g
+5501	=
+5502	Excessif.
+5503	=
+5504	Voix de qualité
+5505	Studio d'enregistrement
+5506	=
+5507	483 g
+5508	=
+5509	Sons simultanés infinis.
+5510	=
+5511	Pile à combustible
+5512	Champs de bataille, loi martiale
+5513	=
+5514	1 kg (3 kg avec carburant)
+5515	Prix libre
+5516	Brevets anti-chaleur, chocs et@nIEM déposés dans 20 pays, dont@nle Japon.
+5517	=
+5518	Prise domestique
+5519	À l'abri du soleil
+5520	=
+5521	=
+5522	Plus de sons et meilleure@nqualité sonore que la Mark-san.
+5523	=
+5524	Électricité
+5525	Devant la télé
+5526	=
+5527	320 g
+5528	=
+5529	Seule, elle ne fonctionne pas@ncomme console.
+5531	Polygonium
+5532	5 m carrés requis
+5533	=
+5534	200 kg
+5535	=
+5536	Touchez les polygones 3D de vos@nmains. Faites ceci et cela avec@nvotre perso moe en polygones@npréféré...
+5538	Aucun souci en usage normal
+5539	Haut., larg., prof. : 2 m
+5541	Bizarrement, les jeux d'autres@nconsoles marchent aussi.
+5542	=
+5543	Insouciance nécessaire à la survie
+5544	En pleine nature (parfois)
+5545	=
+5546	Prix à négocier
+5547	Débordante d'une énergie fuyante.
+5548	=
+5549	Pâte de cacao
+5550	À conserver sous 3 degrés
+5551	=
+5553	Environ 100\
+5554	Avec manette barre de chocolat.
+5555	=
+5556	Sébum
+5557	Se porte sur le visage
+5558	=
+5559	147 g
+5560	Gratuit
+5561	Risque de ne plus l'enlever.
+5562	=
+5563	Ondes cérébrales
+5564	Sommet du crâne
+5565	=
+5566	300 g
+5567	Demandez à votre médecin
+5568	Risque de lésions nerveuses.@nLimitez le jeu à 1 heure@npar jour.
+5569	=
+5570	=
+5571	En panne ? La mettre debout
+5572	=
+5573	Peut porter un pot de fleurs.
+5574	Vive Papy
+5575	Énergie solaire
+5576	Monuments, cour d'école
+5577	=
+5578	6 tonnes
+5579	1,4 M\
+5580	Le polir la fait briller.@nJ'aime l'angle de 45 degrés@nen bas à droite.
+5581	=
+5583	=
+5584	2 g
+5585	=
+5586	Ah oui, il y avait une console@ncomme ça.
+5587	=
+5588	Cartouche vendue séparément
+5589	10 h - 22 h
+5590	=
+5591	=
+5592	Les cartouches se font rares.
+5594	Un tour donne 2 heures de jeu.
+5595	Support vertical requis
+5596	=
+5597	50 t
+5598	=
+5599	Sans support vertical (vendu@nséparément), elle roule. C'est@ntrès dangereux, alors achetez-le,@ns'il vous plaît.
+5600	=
+5601	Beurre ou huile
+5602	180 C au démarrage, 60 C ensuite
+5603	4 cm de diamètre
+5604	20 g
+5605	Sauce soja, sel, poivre,@netc., selon vos goûts.
+5606	=
+5607	Pile
+5608	Intérieur ou extérieur
+5609	=
+5610	60 g
+5611	=
+5612	Utilisez le flash dans le noir !
+5613	=
+5614	Peluches
+5615	Entrée des salles d'arcade, etc.
+5616	1,8 x 2,0 x 0,9 m
+5617	300 kg
+5618	38000\ (sans peluches)
+5619	Gagnez un gros nounours.
+5620	=
+5621	Hamster
+5622	Dans une cage
+5623	=
+5624	123 g
+5625	=
+5626	Processeur hamster intégré.@nDurée de vie : 3 ans.
+5627	=
+5628	Ondes radio
+5629	Toit d'immeuble, etc.
+5630	=
+5631	=
+5632	L'unité se pilote avec@nla télécommande fournie.
+5633	Miso Super Épicé
+5634	Nouilles fermes
+5635	Égoutter, puis baguettes
+5636	Bol de 10 x 26 cm de diamètre
+5637	Selon la portion
+5638	Environ 600\, raisonnable
+5639	Je veux y jouer avant que ça@nrefroidisse.
+5640	=
+5641	Température ambiante
+5642	=
+5643	800 g
+5644	=
+5645	Émet parfois un bruit étrange,@nmais fonctionne sans problème.
+5646	=
+5647	=
+5648	Toit de grand magasin
+5649	1,2 x 0,6 x 0,5 m
+5650	12 kg
+5651	L'ambiance rétro est sympa, non ?
+5652	=
+5653	6 piles
+5654	Conseillée en extérieur
+5655	8 kg
+5656	Environnement facile pour@nles développeurs fourni.
+5657	=
+5658	Énergie vitale
+5659	L'enfer
+5660	=
+5661	25 t
+5662	1000 âmes les cinq minutes
+5663	Dangereux en cas d'abus.@nLimitez le jeu à une heure@npar jour...
+5669	Configuration
+5670	Salle de réunion 1
+5671	Salle de réunion 2
+5672	Bon événement
+5673	Mauvais événement
+5674	R&D A - Normal
+5675	R&D A - Sans entrain
+5676	R&D A - Survolté
+5677	R&D B - Normal
+5678	R&D B - Sans entrain
+5679	R&D B - Survolté
+5680	Tellement heureux
+5681	Cœur brisé
+5682	Thème de la boutique
+5683	Thème de Cool
+5684	Thème du président
+5685	Eyecatch
+5686	Coucher de soleil (enka)
+5687	Où dois-je aller ?
+5688	Alex Kidd - Ballade
+5689	Thème de Kaorin
+5690	Thème de la Forme de vie E
+5691	Thème du Dr Dogma
+5692	Thème de Dogma Corp
+5693	Salut aux 3 sœurs Umino
+5694	Fanfare (normale)
+5695	Fanfare (bonne)
+5696	Fanfare (mauvaise)
+5697	Fanfare de sortie (normale)
+5698	Fanfare de sortie (bonne)
+5699	Fanfare de sortie (mauvaise)
+5700	Fanfare de fin de jeu
+5701	100{ du marché atteints !!
+5702	Négociation ! Gagné ou perdu
+5703	Combat ! De toutes tes forces !
+5704	Cible verrouillée
+5705	Tire ! Charge ! Monte !
+5706	Attrape-peluches
+5707	Youhou ! Victoire
+5708	La fin... Défaite
+5709	Niveau supérieur !
+5710	Un ennemi redoutable !!!
+5711	Tonic the Headlock
+5712	O*opa et ses drôles d'amis
+5713	Duel contre Cool chez Dogma
+5714	Terreur ! Labo de dév. A
+5715	Bizarrement, ça fait mal
+5716	Même un singe peut réfléchir
+5717	Quelle motivation
+5718	La voilà ! L'héroïne apparaît
+5719	Thème de Dotcomko
+5720	Stupeur ! Labo de dév. B
+5721	Thème de Lanman
+5722	Coup de blues
+5723	Trop cool pour toi
+5724	Quelque chose cloche
+5725	Dépêche-toi un peu !
+5726	J'ai déjà décidé !
+5727	Peut-être même pas humain
+5728	Thème de Depro
+5729	Oh non ! Grillé !
+5730	Segagaga Hard Rock
+5731	Toujours positif
+5732	La salle de réunion, c'est top
+5733	La salle de réunion, c'est nul
+5734	Thème des pauvres
+5735	Thème de l'élite
+5736	Thème du peuple
+5737	Un moment de paix
+5738	Quelle est la vérité !?
+5739	Thème de l'héroïne
+5740	Noyé dans le chagrin
+5741	Mélodie de l'ultra-élite
+5742	Choc ! Labo de dév. D
+5743	Thème d'Asobin
+5744	Super console nouv. génération
+5745	Changement de couleur !
+5746	Les couleurs ne vont pas !
+5747	Youpi ! Console terminée
+5748	Un moment de luxe
+5749	Trop mignon
+5750	Viva ! Europe
+5751	Fais confiance au bleu
+5752	Ah... le bon vieux temps
+5753	La tribu Croc de mite arrive !
+5754	Donjon de Dogma
+5755	Entrée de Cool
+5756	Le cerveau en compote...
+5757	Galères de petit boulot

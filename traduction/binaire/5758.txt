@@ -1,0 +1,230 @@
+5758	Je vais peut-être cogner un peu
+5759	L'heure du ménage
+5760	Thème explications mini-jeu
+5761	OK ! Score normal
+5762	YES ! Gros score
+5763	Donjon terminé !
+5764	Ennemi ou allié ? Rencontre !
+5766	Depuis le Labo D
+5768	AKIBA2025
+5770	Bavardage bogué
+5772	Dreamcast pour deux
+5774	Comiket
+5776	Encore plus de Comiket
+5778	Dans le couloir
+5780	Shoot - Game Over
+5782	Shoot - Score
+5784	Shoot - Record
+5786	Shoot - Sélection
+5788	Shoot - Départ
+5790	Shoot - SP n.1
+5792	Shoot - SP n.2
+5794	Shoot - SP n.3
+5796	Shoot - SP n.4
+5798	Shoot - SP n.5
+5800	Shoot - SP n.6
+5802	Shoot - SP n.7
+5804	Marche de Segagaga
+5806	Si un jour on se revoit...
+5808	Sélection
+5809	Annuler
+5810	Valider
+5811	Fenêtre
+5812	Attention
+5813	Saut de page
+5814	OK (version courte)
+5815	Paramètre en hausse
+5816	Forte hausse de paramètre
+5817	Cmd : "À fond la caisse"
+5818	Cmd : "Prends soin de toi"
+5819	Cmd : "Étudie"
+5820	Gémissement
+5821	Bruit de travail
+5822	Cmd : "Entendez-vous"
+5823	Attente en hausse
+5824	Attente en forte hausse
+5825	Cmd : "Travaille plus"
+5826	Surprise
+5827	Choc
+5828	Boutique - Caisse
+5829	Boutique - Sélection
+5830	Cmd : "Moe Moe"
+5831	Compte à rebours repos forcé
+5832	Arrêt roulement - normal
+5833	Arrêt roulement - bon
+5834	Arrêt roulement - mauvais
+5835	Roulement de tambour
+5836	Compte à rebours (pop)
+5837	Compte à rebours (pong)
+5838	Seuil franchi
+5839	Minuteur
+5840	Jauge en hausse
+5841	Jauge en baisse
+5842	Négociation - mauvais
+5843	Négociation - bon
+5844	Son "Boum boum !"
+5845	Attaque de feu
+5846	Esquive du héros
+5847	Attaque
+5848	Apparition perso moe
+5849	Perso moe (Unya)
+5850	Début d'attaque spéciale
+5851	Esquive ennemie
+5852	Attaque foudre
+5853	Attrape-peluches - pince
+5854	Attaque glace
+5855	Insertion de pièce
+5856	Recrutement d'allié
+5857	Fuite
+5858	Soin (objet)
+5859	Héros vaincu (chute)
+5860	Attaque bluff
+5861	Explosion
+5862	Soin (goutte d'eau)
+5863	Soin (scène lumineuse)
+5864	O*opa (battement d'ailes)
+5865	Attrape-peluches (raté)
+5866	Passage objet type spatial
+5867	Réacteur arrière/verrouillage
+5868	Bluff (sieste sur chaise)
+5869	Tonic contre un mur
+5870	Rotation de Tonic
+5871	Attaque tournoyante de Tonic
+5872	Pistolet
+5873	Mitrailleuse
+5874	Bazooka MS
+5875	Charge du bazooka MS
+5876	Son "Gaan"
+5877	Son "Transformation"
+5878	Spécial ennemi "Lag (?)"
+5879	Bruit de pas
+5880	Objet obtenu
+5881	Souffle de bête (boucle)
+5882	Bête
+5883	Coup de poing
+5884	Ventilateur
+5885	Entrée du directeur "Dooon !"
+5886	Drapeau levé
+5887	Brouhaha chaotique
+5888	Déclic/question
+5889	Choc
+5890	Mêlée/émeute
+5891	Ascenseur - départ
+5892	Ascenseur - en marche
+5893	Ascenseur - arrivée
+5894	Rayon
+5895	Gémissement de zombie
+5896	Porte
+5897	Homard - démarrage
+5898	Homard - ralenti
+5899	Crissement de freins
+5900	Conduite - turbo
+5901	Homard - portière
+5902	Homard - capot
+5903	Homard - klaxon
+5904	Brouhaha
+5905	Démarrage du port
+5906	Urgence
+5908	Connexion
+5909	GD validé
+5910	GD refusé
+5911	Ambiance d'usine
+5912	Voix moe
+5913	Dispute en réunion
+5914	Brouhaha - normal
+5915	Son du langage C
+5916	Applaudissements
+5917	Éternuement
+5918	Jauge de présentation
+5919	Exaspération
+5920	Sonnerie de portable
+5921	Son de débogage "Clonk"
+5922	Son de débogage "Pirororo"
+5923	Apparition du GD
+5924	Apparition ascenseur moe
+5925	Souffle de la bête
+5926	Coup moe de l'héroïne
+5927	Annonce interne
+5928	Début changement de couleur
+5929	Fin changement de couleur
+5930	Fusion nucléaire
+5931	Pierre
+5932	Mur qui casse 1
+5933	Mur qui casse 2
+5934	Game Over 1
+5935	Carton qui frotte
+5936	Départ du camion
+5937	Arrivée du camion
+5938	Chargement du camion
+5939	Essuyage de borne
+5940	Coup de pied dans un carton
+5941	Coup de pied raté
+5942	Collision de cartons
+5943	Game Over 2
+5944	Borne nettoyée
+5945	Déplacement du héros (mini-jeu)
+5946	Compte à rebours (temps restant)
+5947	Bonus
+5948	Bonus parfait
+5949	Décompte du score
+5950	Temps écoulé (Paoon)
+5951	Tir du R720
+5952	Tir large du R720
+5953	Missile du R720
+5954	Tir du Raikonki
+5955	Laser du Raikonki
+5956	Tête chercheuse du Raikonki
+5957	Explosion petit ennemi 1
+5958	Explosion petit ennemi 2
+5959	Explosion petit ennemi 3
+5960	Explosion petit ennemi 4
+5961	Explosion petit ennemi 5
+5962	Charge d'énergie
+5963	Tir chargé 1
+5964	Tir chargé 2
+5965	Tir large chargé
+5966	Laser chargé 1
+5967	Laser chargé 2
+5968	Missile chargé
+5969	Tête chercheuse chargée
+5970	Petit ennemi touché
+5971	Boss touché
+5972	R720 touché (impact dur)
+5973	Explosion du joueur
+5974	Explosion 1
+5975	Explosion 2
+5976	Explosion 3
+5977	Explosion 4
+5978	Explosion 5
+5979	Bonus de puissance
+5980	Recharge d'énergie
+5981	Objet de score normal
+5982	Objet de score amélioré
+5983	Alerte (apparition du boss)
+5984	Fusion du boss 1
+5985	Fusion du boss 2
+5986	Fusion du boss 3
+5987	Fusion du boss 4
+5988	Fusion du boss - couvercle
+5989	Fusion du boss - éclair 1
+5990	Fusion du boss - éclair 2
+5991	Boss fusion - pièce qui passe 1
+5992	Boss fusion - pièce qui passe 2
+5993	Boss fusion - pièce qui passe 3
+5994	Boss fusion - pièce qui passe 4
+5995	Pause
+5996	Propulseur boost plus
+5997	Propulseur boost
+5998	Destruction de balle 1
+5999	Destruction de balle 2
+6000	Tir de balle (gros)
+6001	Tir de balle (laser)
+6002	Ennemi touché 1 (type mou ?)
+6003	Ennemi touché 2 (type mou ?)
+6004	Boost moteur du R720
+6005	R720 en vol
+6006	Recherche du porteur d'objet
+6007	Option en cours de production.
+6008	Merci de votre patience, à très bientôt.
+6011	Dév. en pause
+6012	Dév. impossible !

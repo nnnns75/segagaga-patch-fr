@@ -1,0 +1,641 @@
+9482	Joyaux
+9483	Objets qui tombent
+9484	=
+9485	Football
+9486	Le foot nouvelle génération
+9487	=
+9488	Plein de trucs classes
+9489	TROP CLAAAASSE !!
+9490	=
+9491	Dans la chambre
+9492	Observation et malice
+9493	=
+9494	Taxi incontrôlable
+9495	Acrobatique
+9496	Action cascades en voiture
+9497	=
+9498	Ce personnage-là
+9499	Aventure incroyable
+9500	Action 3D
+9501	=
+9502	Combat aux poings
+9503	Ring carré
+9504	=
+9505	Hommes et femmes intenses
+9506	Avancer à l'épée
+9507	=
+9508	À base de slime
+9509	Ambiance louche
+9510	=
+9512	Squelette
+9513	=
+9514	Humains et monstres
+9515	Défi
+9517	=
+9518	Personnages de jeux différents
+9519	VS
+9520	=
+9521	Personnages classes
+9522	Frissons spectaculaires
+9523	=
+9524	L'océan
+9525	Dauphins
+9526	Action-aventure
+9527	=
+9528	Océan
+9529	Encore un dauphin
+9530	=
+9531	Style Shibuya
+9533	=
+9534	Guerrier
+9535	Squelettes et châteaux
+9536	=
+9537	Juste un petit héros
+9538	Assistance
+9539	=
+9540	Invasion
+9541	Riposter en reculant
+9542	=
+9543	Chasseur façon hélico
+9544	Une certaine bataille
+9545	=
+9546	Vieux avions
+9547	Abattage splendide
+9548	=
+9549	Un autre monde
+9550	Nouveau mécanisme
+9551	Défense mondiale
+9552	Satellite
+9553	Shoot non conventionnel
+9554	=
+9555	Muscles
+9556	Pingouin
+9557	Action en Antarctique
+9558	=
+9559	Balle blanche en pleine nature
+9560	Great
+9561	=
+9562	Basket à 5 joueurs
+9563	=
+9564	Volley à 6 joueurs
+9565	=
+9566	Football américain
+9567	=
+9568	Ordinaire
+9569	Bonheur ordinaire
+9570	=
+9571	Sauver la princesse
+9572	Château mystérieux
+9573	Action-réflexion
+9574	=
+9575	Circuit
+9576	Course
+9577	=
+9578	Japon ancien
+9579	=
+9580	Batte
+9581	Balle
+9582	Jeux de salon
+9583	Fête
+9584	Plein d'amusement
+9585	=
+9586	Ère Sengoku
+9587	Jeux de table
+9588	=
+9590	Lycéens
+9591	=
+9592	=
+9593	Une certaine planète
+9594	Histoire parallèle
+9595	=
+9596	Armée rebelle
+9597	Héros amnésique
+9598	=
+9599	Dieu maléfique
+9601	=
+9602	Supercar
+9603	Pourchassé
+9604	Course d'action
+9605	=
+9606	Planète
+9607	Pilote chevronné
+9608	=
+9609	Vue isométrique
+9610	S'infiltrer au front
+9611	=
+9612	3D
+9613	Détruire les machines du mal
+9615	Compatible paddle
+9616	=
+9617	Jeu de ballon à 11
+9618	Sports Pad
+9619	=
+9620	Légende
+9621	Guerrier à la grande hache
+9622	=
+9627	Bois
+9628	Pour les nouveaux humains
+9629	Action au paddle
+9630	=
+9631	Immeuble en feu
+9632	=
+9633	Créatures mystérieuses
+9634	Envie de rentrer chez soi
+9635	=
+9636	À propulsion nucléaire
+9637	=
+9638	Action samouraï à lame émoussée
+9639	=
+9641	Jumeaux
+9642	=
+9643	Combat urbain
+9644	Hélicoptère
+9645	=
+9646	Rouge
+9647	=
+9648	=
+9649	Les exploits de la princesse
+9650	Métier
+9651	=
+9652	Élève pilote
+9654	=
+9655	Grotte
+9656	Chasse au trésor
+9657	=
+9658	Deux personnes dans un vaisseau
+9660	=
+9661	Vaincre les ennemis
+9662	=
+9663	Champion
+9664	Catch
+9665	=
+9666	Argos
+9667	Épée croisée
+9668	=
+9669	Dans un vaisseau
+9670	=
+9671	Capitaine
+9672	Silver
+9673	=
+9675	=
+9676	=
+9677	Réincarnation
+9678	Shoot autobiographique
+9679	=
+9680	Photon
+9681	=
+9682	Armée du roi démon
+9683	Trancher à travers
+9684	=
+9685	Capitale en crise
+9686	Sauveur
+9687	=
+9688	Gentleman cambrioleur classique
+9689	Bâton et carte de visite
+9690	Aventure à pièges
+9691	=
+9692	Le jeune Opa-Opa
+9693	Gros appétit
+9694	=
+9695	Couvert de boue
+9696	Motocross
+9697	=
+9698	Ruines découvertes
+9699	Légende dorée
+9704	Enfants
+9705	=
+9706	Portrait
+9707	=
+9709	=
+9710	=
+9711	=
+9713	Animé
+9714	Éducatif
+9715	=
+9716	Studio miteux
+9717	Joyeux amis
+9718	Aventure à cache-cache
+9719	=
+9720	Courant électrique
+9721	Humain-pulsation
+9722	Phantasy Star (réédition)
+9723	Tunnel étrange
+9724	Équipe de 3 + 1 monstre
+9725	RPG classique
+9726	=
+9727	Parent oiseau
+9728	Sauver les poussins
+9729	=
+9730	Super guerrier sonique
+9731	Héros de la justice
+9732	=
+9733	Héros
+9734	=
+9735	=
+9736	Fille qui aime les fleurs
+9737	Fuite
+9738	Action cueillette de fleurs
+9739	=
+9740	Images animées
+9741	Assortir les panneaux
+9742	=
+9743	Culture générale
+9744	Quiz
+9746	Tête et corps séparés
+9747	Personnage incroyable
+9749	=
+9750	Bibliothèque
+9751	Plein de jeux
+9752	Logiciel de communication
+9753	=
+9754	Compilation de jeux en conserve
+9755	=
+9756	2e fournée de jeux en conserve
+9757	=
+9758	Après la destruction
+9759	Éclipse
+9760	=
+9761	=
+9762	Unification démoniaque
+9763	=
+9764	Dragon et humains
+9766	Terre mystérieuse
+9767	Dans un rêve
+9768	=
+9769	Héritier de la lumière
+9770	=
+9771	Le chant d'Ecco
+9772	=
+9773	Le sorcier noir ressuscité
+9774	=
+9775	Champ de bataille
+9776	Mercenaire
+9777	=
+9779	Extermination de monstres
+9780	=
+9781	Moine
+9782	=
+9783	Ruée du dernier train
+9784	Combat final
+9785	Action contrôleur classe
+9786	=
+9787	Guerre de bombardement
+9788	=
+9789	Masters
+9790	Golf
+9791	=
+9792	Dans le labyrinthe
+9793	Plein de trucs étranges
+9794	=
+9796	Grande vitesse
+9797	=
+9798	Le bleu
+9799	Frères
+9800	=
+9801	Stratégie de réflexion
+9802	=
+9804	16 ans
+9805	=
+9806	Terre des dieux
+9807	=
+9808	Pari unique dans une vie
+9809	Gamin quitte ou double
+9810	Course en apesanteur
+9811	=
+9812	Caméléon
+9813	Gamin
+9814	=
+9815	Proto-forme de vie
+9816	Concours de survie
+9817	=
+9818	Tout sur la culture générale
+9819	=
+9820	Ingrédients colorés
+9821	Immangeable
+9822	Action alerte intoxication
+9823	=
+9824	=
+9825	=
+9826	=
+9827	Gameplay sur la glace
+9828	=
+9829	Blocs qui tombent
+9830	=
+9831	Rotation
+9832	=
+9833	100 magasins au bout du monde
+9834	Moins cher que partout
+9835	RPG gestion de pharmacie
+9836	=
+9837	Manoir sinistre
+9838	Sorcière et esprit gardien
+9839	=
+9840	Enfant de maternelle
+9841	Examen de fin d'études
+9842	=
+9844	=
+9845	Jungle
+9846	Trois singes
+9847	=
+9848	Destin d'un ivrogne
+9849	Retour tard dans la nuit
+9850	Aventure de l'épouse démoniaque
+9851	=
+9852	Guerrière et sources chaudes
+9853	Défense solide
+9854	RPG baignade
+9855	La matrone du champ de bataille
+9856	Grenades et tabliers
+9857	Agiter le drapeau de la paix
+9858	Shoot de bienvenue
+9859	=
+9860	Crabe et fondue
+9861	Je peux ajouter du chou ?
+9862	Aventure de la fondue explosive
+9863	=
+9864	Chien errant
+9865	Capture sérieuse
+9866	Action capture au sabre
+9867	=
+9868	Vallées et nature grandiose
+9869	Survie du plus fort
+9870	Action en kimono
+9871	=
+9872	Compilation de mini-jeux
+9873	Plein de choses à faire
+9874	Réflexion et action
+9875	=
+9876	Encore plus de mini-jeux
+9877	Encore plus à jouer
+9878	=
+9879	Bourré de mini-jeux
+9880	Ajoutons des quiz
+9881	=
+9882	Encore plus de mini-jeux
+9883	Encore plus de quiz
+9884	=
+9885	En construction
+9886	Clé et boulons
+9887	=
+9888	Apprenti Holmes
+9889	Chasse au tableau
+9890	=
+9891	Sur la scène mondiale
+9892	=
+9893	Rival
+9894	=
+9895	Maladie
+9896	Traitement précoce
+9897	Action maladive
+9898	=
+9899	Monaco
+9900	=
+9901	Famille royale
+9902	La porte du temps ouverte
+9903	=
+9904	Jungle et indigènes
+9905	Aventure à défilement horizontal
+9906	=
+9907	Shorts rouge et vert
+9908	Action sportive
+9909	=
+9910	Regarder le ciel nocturne
+9911	Rêver de l'étoile du mouton
+9912	RPG à tâtons dans le noir
+9913	=
+9914	Drift
+9915	=
+9916	Labyrinthe
+9917	=
+9918	Pilote
+9919	Superbike
+9920	Course de motos
+9921	=
+9922	Vent rouge et flammes
+9923	Booster de force
+9924	Action façon tortue
+9925	=
+9926	Le ninja qui traversa la mer
+9927	Exploits héroïques
+9928	=
+9929	Le labyrinthe de Tsurani
+9930	=
+9931	Chien et ninja
+9932	La mission de l'ombre
+9933	=
+9934	Vert bizarre
+9935	Putt
+9936	=
+9937	Super Real
+9938	Basket
+9939	=
+9940	Combattants puissants
+9941	Bushido
+9942	=
+9943	Pilote
+9944	Rendu 3D
+9945	=
+9947	Voitures classiques
+9948	=
+9949	Héros adolescent
+9950	Nouvelle genèse
+9951	=
+9952	Maître des arts martiaux
+9953	Bagarre
+9954	=
+9956	=
+9959	=
+9960	Médiéval
+9961	Héros et cheval
+9962	=
+9963	Mahjong pro
+9964	=
+9965	Encore des maîtres martiaux
+9966	Encore plus de combats
+9967	Ensemble jusqu'à la mort
+9968	Amis pour la vie
+9969	Prenez soin de vos animaux
+9970	Simulation de vie
+9971	=
+9972	Deux joueurs
+9973	Explosions
+9974	=
+9975	Garçon et fille
+9976	=
+9977	Joaillier
+9978	Sauver le monde
+9979	=
+9980	Virtua
+9981	Fighter
+9982	=
+9983	Attrapez-les tous !
+9984	Mystère tapi dans le bac
+9985	RPG collection de saumures
+9986	=
+9987	Combattante
+9988	Combat contre des robots
+9989	=
+9990	Coupe du monde
+9991	=
+9992	Chasseur spatial
+9993	Espace
+9994	=
+9995	Professeur
+9996	=
+9997	Vieux jeux
+9998	Un seul jeu, mais une affaire
+9999	=
+10001	Méca Sonic
+10002	=
+10003	Dynamique
+10004	Parcours de golf
+10005	=
+10006	Manoir et papillons
+10007	Exploration
+10008	=
+10009	Fonction turbo intégrée
+10010	=
+10011	Une voiture capricieuse
+10012	=
+10013	Thème spatial
+10014	=
+10015	Bonne affaire
+10016	=
+10017	Catalogue d'armes inclus
+10018	Guerre mondiale avancée
+10019	Grande stratégie
+10020	L'empire millénaire
+10021	=
+10022	Tempête d'acier
+10023	=
+10024	En route avec Sai !
+10025	Ne jamais tomber sans combattre
+10026	Réflexion, animaux en chute
+10027	=
+10028	Jouets
+10029	=
+10031	Sauvage
+10032	=
+10033	=
+10034	=
+10036	Une nouvelle théorie
+10037	Quelqu'un derrière la porte...
+10038	=
+10039	Le pouvoir du dragon
+10040	=
+10041	=
+10042	=
+10043	Désert
+10044	Voyage avec une fille
+10045	=
+10046	Grands fonds
+10047	Événement terrifiant
+10048	=
+10049	Athlétisme
+10050	Record battu
+10051	=
+10052	Se réunir pour manger
+10053	Action drague tête penchée
+10054	Aventure lancer de haricots
+10055	=
+10056	Personne ne te parlera
+10057	Romance musclée
+10058	Simulation stratégique
+10059	=
+10060	Futur proche
+10062	=
+10063	Habitants des rêves
+10064	=
+10065	Jeunesse insouciante
+10066	Les adultes ne comprennent pas
+10067	Course sans permis
+10068	=
+10069	Envie de lui flatter la tête
+10070	Fille maladroite, bête et lente
+10071	Action entraînement amoureux
+10072	Sauce
+10073	Assaisonnement culinaire fantasy
+10074	En quête des saveurs cachées
+10076	Tapis carré
+10077	Dump
+10078	=
+10079	=
+10080	Concours de survie comique
+10081	Simulation romance d'insectes
+10082	=
+10083	Retour aux idéaux de la nature
+10084	Amour et émotion
+10085	RPG historique épique
+10086	Princesse du quartier
+10087	Princesse
+10088	Virée shopping secrète
+10089	Action radis
+10090	=
+10091	Épopée d'Ibaraki
+10092	Histoire d'amour et d'émotion
+10093	RPG libre
+10094	=
+10095	Trois frères et sœurs
+10096	Action brutale
+10097	=
+10099	=
+10100	=
+10101	Espèce menacée volante
+10102	Ciel interdit à la chasse
+10103	Shoot braconnage
+10104	=
+10105	Protection animale mondiale
+10106	Défenseur contre la surchasse
+10107	Action qui fait bouillir le sang
+10108	=
+10109	Maudit et hanté
+10110	Visages et voix qui émergent
+10111	Simulation de possession
+10112	=
+10113	Marché nocturne animé
+10114	Dilemme du repas de ménagère
+10115	Aventure planification de menus
+10116	Portage d'un chef-d'œuvre qui a conquis@nles utilisateurs MSX. Un portage étonnamment@ncomplet. Bien sûr, pas de sous-titres, la@nrésolution haut et bas ayant été ajustée.
+10117	Un jeu de conduite si classe qu'il vous@nlaissera bouche bée. Rien ne vaut le ciel@nreflété dans les flaques.
+10118	Pas un marathon, hein ? Faux ! Vous ne@ncomprenez rien ! La poussière soulevée par@nles pieds nus d'une jeune fille, l'odeur@nbrûlante de l'asphalte ! Un jeu de course@noù la sueur qui gicle est merveilleuse.
+10119	Un jeu de tir pour abattre des zombies.@nMon collègue Mibuki pleurait en le@nfaisant. Mais il s'est bien vendu, alors@naprès, il se pavanait.
+10120	L'illustration de la boîte était@nmémorable. Assez rare sur Game Gear : un@nRPG traditionnel agréable.
+10121	Un RPG arabisant qui se joue sans accroc@nsur Game Gear. Plutôt recommandé, je trouve.
+10122	Une œuvre sincère sortie par C-Man, qui@nnourrissait en secret un amour brûlant pour@nAlisa. Graphismes de maître Yasuda Suzuhito.
+10123	Désormais un classique du jeu de tir au@npistolet. L'original était génial@naussi, mais sur celui-ci, l'équipe@ngraphique était au sommet.
+10124	Une simu qui exploite au mieux la résolution@nde la Mega Drive. Contenu riche, avec un@nlivret explicatif en bonus : du vraiment@navancé.
+10125	C'est Popful Mail.@nPopful, hein ?
+10126	Alex n'est pas difficile côté boulot. Un@ntitre rare compatible avec le paddle.@nL'animation de la direction au début est à@nvoir absolument.
+10127	Le premier rôle mémorable d'Alex. Les niveaux@nbien remplis sont fun, et son plat préféré,@nles onigiri, fait si japonais : bien trouvé.
+10128	Alex se démène tout seul.@nDans la version arcade, il avait un partenaire.@nJe suis la Balle Miracle !
+10129	Alex débarque sur Mega Drive !@nLa maniabilité unique avec inertie est clé,@net la musique du niveau Égypte est super.
+10130	Un chef-d'œuvre du shoot horizontal, parmi@nles meilleurs de SEGA ! Système et graphismes@noriginaux. Maître Hiro a fait du super boulot.
+10131	Un peu obscur, mais une perle. Il montrait la@nvraie puissance de la Master System. Il existe@nmême un portage arcade à rebours.
+10132	Parfaitement porté sur Saturn.@nLa version chantée d'Opa-Opa en bonus@nest une petite douceur rafraîchissante.
+10133	Un casse-briques solide.
+10134	Oui, on peut jouer à des jeux de combat sur@nGame Gear aussi. Cinq personnages :@nun bon rapport qualité-prix !
+10135	Le son riche est à écouter absolument !@nLes visages des persos étaient tous @nétrangement terrifiants : très mémorable.
+10136	Un titre pionnier. Une équipe de renom y a@ntout mis. Un des rares titres japonais@nassumant l'absurde : respect.@nDommage que le Mega CD ait manqué de la@npuissance nécessaire.
+10137	Un jeu de moto décontracté.@nIdéal en voyage.
+10138	Un titre qui montre l'écart de goût entre@ndesign japonais et occidental. @nSérieux, c'est Nei ? On n'a pas trop envie@nde se balader avec elle, hein...
+10139	Le deuxième épisode, brillamment ressuscité@nsur Mega Drive. Beaucoup ont abandonné dans@nles donjons immenses et cruels, mais on@npardonne, car Nei est avec vous.
+10140	L'épisode à part de la série. Célèbre@npour son révolutionnaire "système de@nchoix d'épouse". Connu aussi pour ses@nennemis étrangement flippants.
+10141	Le grand final de la série. Même les@nemployés de SEGA étaient emballés par la@nvidéo de démo montrée au salon du jeu.
+10142	C'est petit, mais c'est toujours Panzer.@nIl y avait... des circonstances. Comprenez.
+10143	Pour des questions de droits, impossible de@nle rééditer, mais c'est un classique Saturn.@nOriginalité et brio technique à découvrir.
+10144	Un deuxième opus dont on est fier. @nProfitez d'une grande variété de dragons.@nHé Kentarou, comment va ta femme ?
+10145	Un titre ambitieux pour clore la série. @nDes systèmes uniques et inégalés, et un@nunivers riche de bout en bout.
+10146	Un mahjong simple et amusant.@nParfait en voyage : ajoutez juste@ndes mandarines glacées.
+10147	Un super jeu d'action avec un personnage@nsecondaire légendaire. Bien fait et fun...@nMais pauvre Alex, encore mis de côté...
+10148	Un terroriste bizarre avec un crabe sur le@ndos ! La fille du président toujours@nenlevée ! Pistolet tranquillisant en bonus !
+10149	Un poisson en polygones remarquablement fait.@nL'interface était aussi au top.@nMais quand même, cette pub en salle...
+10150	Une perle cachée de la Sonic Team.@nConvaincre les joueurs japonais timides@nd'accepter ce gameplay, chapeau.
+10151	Un titre de longue date, très apprécié, devenu@nun classique. Perso, j'adore les athlètes en@npolygones et la jolie secrétaire à choisir.
+10152	Indispensable pour les fanatiques de SEGA !@nUn incroyable portage fidèle à l'arcade, une@nprouesse technique. Ceux qui râlent contre@nles ralentissements, rentrez chez vous !
+10153	Enfin un portage parfait sur Saturn !@nAchetez-le avec le mission stick !@nFaites tanguer la chaise vous-même !
+10154	Discret au premier abord, mais les retouches@nsubtiles lui donnent une saveur unique.@nSi vous êtes fanatique, essayez-le.
+10155	OutRun en pleine nature !@nC'est comme ça qu'il fallait y jouer !@nPréparez aussi votre copine@nblonde !
+10156	Un portage louable pour l'époque.@nOn peut même choisir la musique.@nL'écran de saisie du nom est émouvant.
+10157	Encore un portage qui a fait plus que le@nnécessaire pour l'époque. Même les fans@nhardcore ont été émus par sa fidélité.@nVous vous souvenez de la fin bonus ?
+10158	Enfin porté sur Saturn.@nRevivez votre jeunesse à volonté.@nPréparez encore votre copine@nblonde.
+10159	4 mégabits, énorme à l'époque !@nLes avis étaient partagés, mais il s'est vendu@ncomme des petits pains ! Les graphismes sans@nralentissements impressionnaient.

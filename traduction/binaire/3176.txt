@@ -1,0 +1,223 @@
+3176	Sprint
+3177	Feinte
+3178	Le benjamin des six frères, le plus voyant.@nIl se met des cornes ou brode un "3" au hasard@nsur son kimono, en vrai délinquant. Mais au@nfond, il est gentil.
+3179	Macho Bleu
+3180	Kata
+3181	Faire le mort
+3182	Le deuxième des six frères. Il a pisté son@naîné enlevé pendant des années. Son frère est@nrevenu sain et sauf, mais il soupçonne le@nLabo C. Le plus cool des frères.@p
+3183	Macho Jaune
+3184	Bagarre de rue
+3185	Au meilleur des trois
+3186	Le quatrième des six frères. Très proche du@ntroisième. Ils ont pris ensemble un coup@nfinal perdu, et il a juré en secret@nde se venger.@p
+3187	Macho Vert
+3188	Prière pour la paix
+3189	Esquive
+3190	Le troisième des six frères. Très proche du@nquatrième. Ils ont pris ensemble un coup@nfinal perdu. D'un naturel endurant.@p
+3191	Macho Pêche
+3192	Poing de l'ivrogne
+3193	Je savais pas
+3194	Le cinquième des six frères. Le plus branché.@nMais son esprit et son allure ne collent@npas du tout. Souvent moqué par le sixième.@p
+3195	Macho Hoimi
+3196	Flotter sur la mer
+3197	Cœur battant
+3198	Création ratée faite à partir des données de@nMacho de base. Fait surtout des petits@nboulots au Labo C. Moins flippant qu'il@nn'en a l'air.@p
+3199	Macho Tank
+3200	Tout-terrain
+3201	Inflexible
+3202	Prototype blindé créé à partir des données de@nMacho de base. Bilan : 99 victoires, 99@ndéfaites et 1 nul au bras de fer contre@nHomard 2.@p
+3203	Macho Foreuse
+3204	Forage
+3205	Faire des trous
+3206	Prototype foreuse créé avec les données@nprises quand Macho de base du Labo B est@nvenu au Labo C pour s'amuser.@p
+3207	Macho Plongeur
+3208	Plongée
+3209	Sous la surface
+3210	Prototype sous-marin fait avec les données@nde Macho de base. Réussi, mais comme il n'y@na de l'eau nulle part, il n'a aucun travail.@p
+3211	Macho Booster
+3212	Emballement
+3213	Foncer
+3214	Prototype à grande vitesse fait à partir des@ndonnées de Macho de base. Passe ses journées@nà transporter des objets ou des gens.@p
+3215	Chef du groupe Étoile
+3216	Soupe au lait
+3217	Quête de la beauté
+3218	Apprentie directrice
+3219	C'est sa première interview, alors elle s'est@nhabillée avec enthousiasme, mais personne@nn'est encore venu. Elle garde cette tenue@njusqu'à l'interview.@p
+3220	Chef du groupe Fleur
+3221	Faire soba et udon
+3222	Présomption
+3223	Le chef du groupe Fleur du Labo B. Les gens@nen kimono de karaté de couleurs différentes@nsont ses fils ; l'un a été enlevé, mais il@nest revenu sain et sauf.@p
+3224	Homard
+3225	Pas de problème
+3226	Cache encore sa vraie forme...
+3229	Embuscade
+3230	Ami de Suzuki du Labo A. Ancien subordonné du@nchef du groupe Fleur du Labo B. Il lui aurait@nappris un coup final, et il l'aurait testé@nsur quelqu'un...@p
+3231	Chef classe pauvre
+3232	Débogage
+3233	Supervise le débogage et cherche son@ngrand-père, disparu au Labo C. Ça fait trois@nans, et toujours aucun indice.@p
+3234	Chef classe élite
+3235	Vie de luxe
+3236	Notes de frais gonflées
+3237	A grimpé en classe élite en piégeant les autres.@nSon visage de méchant reflète sa vraie nature.@nBeaucoup ont dû démissionner à cause de lui.@p
+3238	Ancien du moe
+3239	Éveil au moe
+3240	Se faire moe-iser
+3241	Venu au Labo C, il s'est éveillé à quelque@nchose et a changé de forme. On dit que son@npetit-fils est au Labo C, mais il a abandonné,@nfaute de l'avoir rencontré.@p
+3242	C-Man l'arrogant
+3243	Langage C
+3244	Programmeur ambitieux.@nFrère de Flagman et Lanman.@nLe benjamin des trois.@nAdore secrètement cette forme.
+3245	Homard 2
+3246	Destruction
+3247	Réduire au silence
+3248	Une simple machine à l'origine, devenue@nconsciente. Vaincu et remis sur le droit@nchemin par Segagaga. Travaille au Labo B. Veut@nbattre Macho Tank au bras de fer.@p
+3249	=
+3251	Chercheur en jeux rétro et chef du club@n"Ryusendo". Étudie la culture du jeu,@nflippers et jeux électromécaniques compris.@nPas une personne louche, promis !@p
+3252	=
+3253	Créateur otaku actif dans l'anime, le jeu et@nle manga. En activité depuis les années 80,@nl'étendue de son savoir est incroyable !@p
+3254	Dragon
+3255	L'emblème de la Team Andromeda.@nSon design d'insecte est superbe.@nMoebius a dessiné la jaquette.
+3256	Zombie
+3257	Un dur qui continue même après la mort.@nSe faire tirer dessus, ça va, mais pourquoi@nla frappe au clavier l'achève-t-elle ?@p
+3258	Fille du président
+3259	Une fillette pleine d'avenir qui maîtrise l'art@ndu commandement, comme monter ses sauveurs l'un@ncontre l'autre. Jadis personnage d'horreur@ntremblant en polygones.@p
+3260	Get Bass
+3261	Un roi de l'étang plein de vie. À l'époque, la@nfigurine grandeur nature sur la borne d'arcade@navait un succès fou ; j'en voulais une aussi@n(mais qui êtes-vous ?)@p
+3262	M. Mominoki
+3263	Artiste de génie qui adore les dragons.@nCalme de nature, mais assure quand il s'y@nmet. Incroyable en vidéos CG, aussi !@p
+3264	M. Muchida
+3265	Imbattable en jeux d'action en coopération ! Un@ntype explosif qui adore ninjas, haches, bêtes,@naliens et, allez savoir, pattes d'oiseau.@p
+3266	M. Seshibon
+3267	Toujours souriant. Un artiste qu'on pourrait@nappeler l'emblème des PS2 ou PS4, qui nous a@ndessiné la Nei de la boutique. Merci !@p
+3268	Full Bottle
+3269	Les jeux de course, c'est son rayon ! Un@nrenfort venu du quartier de Kamata. Connu@npour ses textures et son grand cœur.@p
+3270	=
+3271	Roi d'Akihabara
+3272	Acheteur romantique
+3273	Chasseur de soldes
+3274	Contrairement aux autres, il préfère être@nseul. La rumeur dit aussi que c'est juste@nun solitaire que les autres n'aiment pas.@p
+3275	Umeboshi moisi
+3276	Un monstre né des pensées de Cool. Il fait@nfondre même le fer avec un acide puissant et@nroule pour vaincre ses ennemis.@p
+3277	Rat maléfique
+3278	Un monstre né des pensées de Cool. Ses@noreilles pointues captent le moindre son,@net il déchire ses ennemis de ses griffes@nacérées.@p
+3279	Singe gel
+3280	Un monstre né des pensées de Cool. Pas@ntrès clair, mais c'est un singe en gel, et@nil est apparemment terrifiant.@p
+3281	Chien Baku Baku
+3282	Un Baku Baku Animal vorace. Dévore des os avec@nsa seule tête, mais à bien y réfléchir, ce@nn'est peut-être pas un chien...@p
+3283	Singe Baku Baku
+3284	Un Baku Baku Animal vorace. Dévore des@nbananes avec sa seule tête, mais à bien y@nréfléchir, ça ne ressemble pas non plus à un@nsinge...@p
+3285	Panda Baku Baku
+3286	Un Baku Baku Animal vorace. Dévore du bambou@navec sa seule tête, mais à bien y réfléchir,@nça ne ressemble pas non plus à un panda...@p
+3287	Ristar
+3288	Un enfant étoile créé pour être le second@nSonic. Ses bras étrangement costauds@nintimident un peu. Le jeu lui-même était@ntrès soigné.@p
+3289	Arbre
+3290	Vaincu sans fin en niveau bonus.
+3291	Verrouillage
+3292	Viser.
+3293	=
+3294	Un gentil quinquagénaire à la belle barbe,@nqui est aussi un poids lourd de la presse@njeu vidéo.@p
+3295	=
+3296	Créateur japonais de renommée mondiale.@nPersonne ne dépeint mieux les filles au cœur@npur et les scènes de vol. Connu pour ne pas@naimer les jeux, mais très attendu des fans.@p
+3297	=
+3298	Un créateur artisan au style qui a de nombreux@nfans. On sait peu de choses de lui, mais c'est@nun séducteur, et la nuit, il serait épatant@nbien au-delà de Kamaitachi.@p
+3299	=
+3300	Le président de la Sonic Team. Un@npilier de la division grand public de@nSEGA. Merci pour l'autorisation@nd'utiliser Sonic.
+3301	Saint
+3302	Le créateur de jeux n.1 du Japon. Il produit@npeu, mais chaque œuvre est un énorme succès.@nVivement son prochain jeu (ce n'est pas une@nprésentation, ça, si ?).@p
+3303	=
+3304	Le meilleur game designer du@nmonde, qui fait taire les enfants@nqui pleurent.@p
+3305	Prince Pixel
+3306	Pixel artist
+3307	Animation de palette
+3308	Avide de voir plus de RPG, c'est une@nâme ambitieuse qui s'est évadée de@nson propre monde.@p
+3309	Princesse Pixel
+3310	Animatrice de sprites
+3311	Intervalles
+3312	Une bonne âme qui a suivi le mouvement,@nsûre que son frère a toujours raison.@nParle comme un garçon.@p
+3313	Sœur Pixel
+3314	Ne pouvait pas laisser seule sa grande sœur@nau grand cœur, alors elle s'est retrouvée@nici. Parle comme un garçon.@p
+3315	Professeur Pixel
+3316	Correction des couleurs
+3317	8 couleurs numériques
+3318	Venu veiller en secret sur la@ncroissance des enfants.@p
+3319	Méga anti-bain
+3320	Nuit au bureau
+3321	Vit dans la classe pauvre du Labo C. Le grand@nfrère du type de la salle des serveurs du@nLabo B. Les deux détestent les bains. Leur@nmère a dû en baver.@p
+3322	=
+3323	Le prince noir du jeu vidéo : fait pleurer@nencore plus les enfants qui pleurent. Vu@nrécemment prospérer dans divers pays d'Asie.@nFaible face au poulet grillé au charbon.
+3324	=
+3325	Surnommé "Ra Saito". Artiste au talent fou.@nPopularité culte grâce à divers jeux@nexcentriques. Adore les cuisines taïwanaise@net chinoise.@p
+3326	Directeur du Labo B
+3327	Le développeur ultime qui a soutenu l'essor@nde SEGA.@p
+3328	Homme-cartes
+3329	Développement
+3330	Fan de téléchargement.
+3331	Dr Dogma
+3332	Invention
+3333	Prévoyance
+3334	Scientifique de génie derrière la technologie@nde Dogma. On lui prête un QI de 1300 ; il@nexécute sans relâche des plans terrifiants@nqui causent bien des ennuis à Segagaga.@p
+3335	Forme de vie artif. E
+3336	Programme
+3337	Électron libre
+3338	Arme humanoïde créée par Dogma pour le@ndéveloppement de jeux. Douée surtout pour la@npub, elle use de tous les bluffs pour rendre@nles jeux plus fun qu'ils ne le sont.@p
+3339	Kaorin Nijino
+3340	Tricot
+3341	Poses moe
+3342	Idole réservée à l'industrie du jeu, lancée@npar Dogma. Chanteuse, doubleuse et créatrice@nnumérique, elle a conquis le cœur des@notakus.@p
+3343	Alex Kidd
+3344	La première mascotte de SEGA. Dépassé de@nfaçon spectaculaire par le supersonique@nsecond héros, il reste un grand pionnier.@p
+3345	Nei
+3346	L'héroïne de Phantasy Star II. Les@nguerrières aux oreilles pointues sont un@nclassique, et il m'en faut trois par jour.@p
+3347	Opa-Opa
+3348	Vaisseau légendaire des shoot'em up de SEGA.@nSa famille : son petit frère Upa-Upa et son@npère Opa-Pa. Avec de la volonté, on pourrait@nmonter dedans, paraît-il.@p
+3349	Sonic
+3350	La superstar de SEGA
+3351	Cool forme psychique
+3352	Cool
+3353	A bâti un labo secret sous SEGA et mené des@nexpériences louches. Ce qu'il comptait faire@naprès avoir pris le contrôle de SEGA reste@nun mystère.@p
+3354	Président de Dogma
+3355	Cette allure douteuse semble se transmettre de@nprésident en président. Pour dominer de tels@nénergumènes, il faut ce niveau de bizarrerie,@nparaît-il.@p
+3356	Encore plus louche que le président de Dogma.@nIl a voulu devenir le "dieu" de l'humanité sous@ncette forme, mais il a échoué. Tant mieux.@p
+3357	Amigo
+3358	Un singe joyeux qui danse la samba. Jouable@naussi sur console de salon. Les jeux suivants@nétaient livrés avec un tambourin.@p
+3359	NiGHTS
+3360	Un regard plein de classe.
+3361	=
+3362	Le roi des otakus, l'Otaking. Pendant le show@nde Tokyo des Otaku Amigos, on a décroché son@naccord dans la cohue pour une apparition.@p
+3363	=
+3364	L'Otaku Amigo au savoir encyclopédique.@nIl m'a invité au yakiniku l'autre jour.@nMerci beaucoup !@p
+3367	@w2Sur ordre du directeur des@nopérations spéciales Cool,@nentrée interdite.@k@nDésolé, faites demi-tour.@p@w0
+3370	Déclaration de mission
+3372	La résolution du président !
+3374	Ouverture
+3376	Qui est-elle ?
+3378	Présentation du siège SEGA
+3380	Ouverture de la porte R&D A
+3382	Ouverture de la porte R&D B
+3384	Ouverture de la porte R&D C
+3386	Ouverture de la porte R&D D
+3388	L'héroïne captive
+3390	Cri - Éveil
+3392	Cauchemar en mémoire
+3394	Journal de Tokyo Asia Television
+3396	Japan Game Show
+3398	Le destin de la Dolmexica
+3400	Non...
+3402	Avec Sonic
+3404	Tiens, un téléphone !
+3406	Décollage ! R-720
+3408	Fin - L'avenir
+3410	Et ensuite...
+3412	Thunder Soul VI
+3414	Mogetan & Grande sœur : intro
+3416	Mogetan & Grande sœur n.1
+3418	Mogetan & Grande sœur n.2
+3420	Mogetan & Grande sœur n.3
+3422	Mogetan & Grande sœur n.4
+3424	Mogetan & Grande sœur n.5
+3426	Cyber Démon Cité - Akihabara
+3428	... Euh, comment dire...
+3430	... Sans commentaire
+3432	Pub de la société Dogma
+3434	Vers le mystérieux Labo D
+3436	Vers le Labo Mécatronique
+3438	Siège de Dogma
+3440	Deux personnes à l'hôpital

@@ -1,0 +1,24 @@
+6013	@b03076@w2@v0070@c10Méga succès ! Bravo !@p@v-1@b0399@w0
+6014	@b03076@w2@v0067@c10Plus d'1 million d'exemplaires@nvendus. Incroyable !@p@v-1@b0399@w0
+6015	@b03026@w2@v0066@c10Plus de 700 000 exemplaires@nvendus. Bravo !@p@v-1@b0399@w0
+6016	@b03076@w2@v0065@c10Plus de 500 000 exemplaires@nvendus. Je suis contente.@p@v-1@b0399@w0
+6017	@b03076@w2@v0064@c10Plus de 300 000 exemplaires@nvendus.@p@v-1@b0399@w0
+6018	@b03036@w2@v0072@c10Nous avons reçu un message de@nreproches du président.@p@v-1@b0399@v1036@c11Comprenez-vous la gravité@nde la situation ?@p@v-1@w0
+6019	@b03036@w2@v0072@c10Nous avons reçu un message de@nreproches du président.@p@v-1@b0399@v1034@c11Mais que se passe-t-il ?!@p@v-1@v1035@c11À ce rythme, impossible de@nconquérir l'industrie du jeu.@p@v-1@w0
+6020	@b03036@w2@v0072@c10Nous avons reçu un message de@nreproches du président.@p@v-1@b0399@v1037@c11Assez d'absurdités !@nVous voulez ruiner SEGA ?!@p@v-1@w0
+6021	@b03076@w2@v0071@c10Nous avons reçu un message de@nfélicitations du président.@p@v-1@b0399@v1031@c11Enfin, nous avons atteint 100{@nde part de marché.@nMerci du fond du cœur.@p@v-1@w0
+6022	@b03076@w2@v0071@c10Nous avons reçu un message de@nfélicitations du président.@p@v-1@b0399@v1030@c11Bravo pour ces 90{ de part@nde marché.@nMontrez-nous l'ultime effort.@p@v-1@v1032@c11Continuez à faire de votre@nmieux.@p@v-1@w0
+6023	@b03076@w2@v0071@c10Nous avons reçu un message de@nfélicitations du président.@p@v-1@b0399@v1029@c11Bravo pour ces 80{ de part@nde marché.@nLa victoire est à portée.@p@v-1@v1032@c11Continuez à faire de votre@nmieux.@p@v-1@w0
+6024	@b03076@w2@v0071@c10Nous avons reçu un message de@nfélicitations du président.@p@v-1@b0399@v1028@c11Bravo pour ces 70{ de part@nde marché.@nEncore un petit effort.@k@nNe baissez pas la garde.@p@v-1@v1032@c11Continuez à faire de votre@nmieux.@p@v-1@w0
+6025	@b03076@w2@v0071@c10Nous avons reçu un message de@nfélicitations du président.@p@v-1@b0399@v1027@c11Bravo pour ces 50{ de part@nde marché.@nContinuez comme ça.@p@v-1@v1032@c11Continuez à faire de votre@nmieux.@p@v-1@w0
+6026	@b03076@w2@v0071@c10Nous avons reçu un message de@nfélicitations du président.@p@v-1@b0399@v1026@c11Bravo pour ces 30{ de part@nde marché.@nMais la route est encore@k@nlongue.@p@v-1@v1032@c11Continuez à faire de votre@nmieux.@p@v-1@w0
+6031	@c00Quitter la boutique ?@n@l  Non@n  Oui@p
+6038	@c00Battre en retraite ?@n@l  Non@n  Oui@p
+6039	@c00Quitter la R&D B ?@n@l  Jamais je ne recule.@n  C'est un "repli stratégique".@p
+6040	@c00Quitter la R&D C ?@n@l  Jamais je ne recule.@n  C'est un "repli stratégique".@p
+6041	@c00Quitter la R&D D ?@n@l  Jamais je ne recule.@n  C'est un "repli stratégique".@p
+6042	@c00Quitter la boutique ?@n@l  J'ai encore à faire@n  Je ne veux pas rester@p
+6045	@s@n@c00 - Relations publiques -@n  Salle de planification@n   Niveau conseillé : 2+@p
+6049	@s@n@c00 - Zone de programmation -@n   Niveau conseillé : 4+@p
+6054	@s@n@c00Niveau 2+ conseillé@nau-delà@p
+6056	%d personnes vaincues !!@p

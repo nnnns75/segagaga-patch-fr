@@ -1,0 +1,443 @@
+8040	"Je m'entraîne à taper vite."
+8041	a changé l'écran
+8042	Comme si la verticale et@nl'horizontale étaient inversées.
+8043	a changé le CPU
+8045	"Héhé... je l'ai overclocké, il@nva vite maintenant."
+8046	a changé la carte mère
+8047	"C'était dur..."
+8048	"Plus jamais ça."
+8049	"Attends... cette vis va où ?"
+8050	a changé la carte son
+8051	"Je peux écouter de la musique@npendant la compilation."
+8052	Rendre compatible Windows
+8053	"Ça a l'air plus classe."
+8054	Entretenir le serveur
+8055	"Le redémarrage a provoqué un@nénorme chaos."
+8056	a refait le réseau
+8057	"Comme prévu, tout le bureau a@nsombré dans le chaos."
+8058	a changé le câble modulaire
+8059	"Il était branché à un truc@nvraiment bizarre."
+8060	a réinstallé l'OS
+8061	"J'ai fini par le refaire@n20 fois."
+8062	a mis à jour l'OS
+8063	"Parfois, ça empire les choses,@nremarque."
+8064	a acheté un logiciel PC
+8065	"J'ai 30 notifications de mise@nà jour."
+8066	a acheté son propre PC
+8067	"Pourquoi j'achète du matériel@navec mon propre argent... ?"
+8068	a acheté son propre portable
+8069	"À moi ! N'y touchez pas !"
+8070	a pris une souris géniale
+8071	"Ce truc est vraiment génial !"
+8072	"J'adore les souris ! Le top !"
+8073	a changé de tapis de souris
+8074	"Waouh ! Cette texture !@nCette glisse !"
+8075	a ajouté de la mémoire
+8076	"Trouvée pas chère chez un@nrevendeur."
+8077	"Je l'ai apportée de chez moi."
+8078	"Prise sur la machine d'une@nautre équipe."
+8079	"D'où ça vient ? Secret..."
+8080	a acheté un photobook d'idole
+8081	"C'est... c'est de la doc !"
+8082	a acheté une maquette
+8083	"C'est pour référence, juré !"
+8084	a posé une figurine de fille@nmignonne
+8085	"Euh, je ne peux pas bosser@nsans."
+8086	"Ouais... je suis motivé, là."
+8087	a disposé des figurines
+8088	"Je peux bosser l'esprit en@npaix."
+8089	a installé une radio filaire
+8090	"Attends... pas de chansons@nd'anime ?"
+8091	a installé la télé satellite
+8092	"C'est pour le boulot, juré !"
+8093	a installé un frigo
+8094	"Du thé oolong frais toute@nl'année !!"
+8095	a installé un micro-ondes
+8096	"Les bentos froids de supérette,@nfini le problème !!"
+8097	a installé une bouilloire
+8098	"Des nouilles instantanées à@ntoute heure !"
+8099	a installé une clim
+8100	"L'air froid direct engourdit le@ncorps, et c'est bon."
+8101	a stocké des médicaments
+8102	"Paré contre migraines et maux@nde ventre."
+8103	a changé la station de travail
+8104	"Si ça ne va pas, on en rachète@nune !"
+8105	est passé à 3 CPU
+8106	"Trois !@nTriple CPU, mec !"
+8107	est passé à 8 CPU
+8108	"Hein ? Plus de 3, ça ne sert à@nrien ?"
+8109	a acheté son propre duvet
+8110	"Le vendeur m'a demandé si je@npartais en montagne..."
+8111	a changé de chaise
+8112	"Elle grinçait dès que@nj'essayais de dormir dessus."
+8113	a installé un lit
+8114	"Plus besoin de dormir par@nterre ! Je dors comme quelqu'un@nde normal !"
+8115	Uwaah !!!
+8116	Aaahhh !!
+8117	Je ne sais pas ce qui se passe,@nmais waaah !
+8118	Ahh, moi aussi, moi aussi !!
+8119	Ah, au mariage d'une@nconnaissance...
+8120	Ugh, mon mal chronique se@nréveille...
+8121	Ah, à l'enterrement du cousin@nd'une connaissance...
+8122	Euh, j'aide un ami pour sa@ncampagne électorale...
+8123	Euh, je sors juste un petit@nmoment...
+8124	Hé, tu vas où ?!
+8125	Au revoir...
+8126	Hé, hé, c'est une trahison ?!
+8127	Héhéhé !!
+8128	Bon travail...
+8129	Hahaha
+8130	Hé, moi aussi !
+8131	Ah, zut...
+8132	Grrrrr
+8133	Ouaf ouaf ouaf
+8134	Euh, j'ai un peu mal à la@ntête...
+8135	Ah, j'ai mal au ventre...
+8136	Euh, j'ai mal aux dents...
+8137	Ah, des règles douloureuses...
+8138	Euh, des contractions...
+8139	Je vais manger un morceau...
+8140	P-Pardonnez-moi !
+8141	Ahh, je n'en peux plus...
+8142	Ugh, je suis fichu...
+8143	Iiiih !!
+8144	Héhé !
+8145	Attendez-moi !
+8146	Je rentre !!
+8147	Ah, on m'appelle !
+8148	A-Attendez-moi !
+8149	Hé, hé...
+8150	... Faisons mieux la prochaine.
+8151	Je ne chercherai pas d'excuses !
+8152	Je ne me sens pas bien...
+8153	Non, je reviens, juré...
+8154	... Je rentre.
+8155	Merci pour tout...
+8156	Hmpf, j'ai compris : le@ncoupable, c'est...
+8157	Bon travail aujourd'hui !
+8158	Ah, il est déjà si tard !
+8159	Il y a une réunion de quartier@naujourd'hui...
+8160	Ah, désolé, c'est gênant...
+8161	Changer les disques durs
+8162	Changer le CPU
+8163	Changer le ventilateur
+8164	Administrer un vaccin
+8165	Couper les câbles
+8166	Arrêter de fumer
+8167	Changer le clavier
+8168	Marteler le bouton reset
+8169	Changer l'interrupteur
+8170	Interdire le réseau
+8171	Immunisation
+8172	Interdire les e-mails
+8173	Interdire les téléchargements
+8174	Détruire les ordinateurs
+8175	Couper l'alimentation
+8176	Commencer un jeûne
+8177	Interdire l'accès au personnel
+8178	Interdire les forums Internet
+8179	Interdire le cosplay
+8180	Éteindre
+8181	Soi-disant créateur
+8188	=
+8193	Sortir maintenant
+8194	Continuer à peaufiner
+8195	Explication : les "Kobito" (lutins)
+8196	Les "Kobito" sont l'un des phénomènes
+8197	les plus courants observés
+8198	en développement de jeux.
+8199	Souvent en fin de développement,
+8200	des tâches inachevées se retrouvent
+8201	terminées sans que les devs
+8202	se souviennent d'y avoir touché.
+8203	Ce phénomène est un secret de
+8204	polichinelle dans l'industrie, et on
+8205	peut dire sans exagérer que
+8206	les dates de sortie actuelles
+8207	dépendent de ces "Kobito".
+8208	Mais comme c'est l'œuvre des
+8209	Kobito, la qualité est juste correcte.
+8210	- Extrait de documents internes SEGA -
+8211	Mon travail ne m'apporte aucun@népanouissement.
+8212	Si tu abandonnes, tu resteras un perdant à vie.
+8213	Si tu bosses dur, ce ne sera pas en vain.
+8214	Le sens, à toi de le trouver.
+8215	Je comprends...@nJe vais essayer encore un peu.
+8217	... Je ne comprends pas trop.
+8218	Ces temps-ci, j'ai l'impression@nque ma vie n'avance pas.
+8219	Essaie de dépasser tes limites.
+8220	Essaie de faire ce que tu aimes.
+8221	Lance-toi dans un nouveau domaine.
+8222	Tu as raison... je vais tout donner.
+8223	Si c'est comme ça,@nça pourrait marcher...
+8224	Ça a l'air intéressant !
+8225	Ces temps-ci, je manque de@nconfiance. Est-ce que je sers@nvraiment à quelque chose ?
+8226	Attends, tu ne sers à rien ?
+8227	Aie plus confiance en toi.
+8228	Bien sûr que oui !
+8229	N-Non, ce n'est pas vraiment...
+8230	Merci...
+8231	Ça me rassure...
+8232	Il y a tant d'égoïstes ici,@nc'est pénible...
+8233	Tu t'y habitueras.
+8234	Tant que tu bosses, ne te plains pas.
+8235	Corrige plutôt tes défauts.
+8236	C'est comme ça... ?
+8237	Bon, je suppose... oui...
+8238	D'accord, je te fais confiance.
+8239	... Ce n'est pas le genre de jeu@nque je veux faire !
+8240	Rien ne se passe comme prévu.
+8241	Alors donne tout sur le prochain.
+8242	C'est encore pire ailleurs.
+8243	O-Oui, c'est vrai !
+8244	Soupir... je ferai de mon mieux.
+8245	Je vois...
+8246	Je suis épuisé ces temps-ci.@nQuand aurai-je une pause ?
+8247	Sans doute pas avant la fin.
+8248	Prends bien tes week-ends.
+8249	Tu peux faire une pause, mais tu le paieras.
+8250	Sérieusement ?!
+8251	Oui, c'est ça.
+8252	... Je le sais déjà...
+8253	Le boulot est épuisant à en@nmourir ces temps-ci...
+8254	C'est un moment décisif du développement !
+8255	Apprends à lever le pied.
+8256	Tu peux encore tenir.
+8257	O-Oui, je ferai de mon mieux.
+8258	H-Hein ?
+8259	Non, c'est juste que...
+8260	On dit que je suis lent au@ntravail...
+8261	Ne t'en fais pas. Va à ton rythme.
+8262	Essaie de suivre le rythme des autres.
+8263	Que ta production vaille le temps passé.
+8264	Ah, vraiment ? Pardon.
+8265	Je vais me débrouiller.
+8266	... Oui, tu as raison. Pardon.
+8267	Je suis peut-être un génie ?
+8268	Oui, tu es le meilleur !
+8269	Il y a encore plus fort que toi.
+8270	Ce n'est pas si génial, si ?
+8271	Héhéhéhé...
+8272	Hmm, je vois...
+8273	Ah, je vois.
+8274	J'ai fait une erreur@nirréparable. Je suis vraiment@ndésolé...@k@nToutes mes excuses...
+8275	Fais tout pour réparer ça.
+8276	Si tu ne répares pas, tu es viré !
+8277	Les excuses plus tard. Où en est-on ?
+8278	O-Oui !
+8279	... N-Non...
+8280	Je vais faire de mon mieux.
+8281	Ce type ne sait même pas faire@nson boulot, mais il@nfanfaronne...
+8282	Essaie de voir plus loin.
+8283	Laisse-le jusqu'à ce qu'il voie son erreur.
+8284	Oui, il est plutôt arrogant.
+8285	Soupir... je comprends...
+8286	Mais... bon, je suppose que@nc'est comme ça...
+8287	C'est ça !@nTu me comprends enfin !
+8288	Mon ordi est beaucoup trop lent,@net je n'arrive pas à bosser@ncorrectement.
+8289	Je demande une mise à niveau. Patience.
+8290	Tu peux utiliser mon ordi.
+8291	Ne mets pas tout sur le dos du matériel !
+8292	... Compris. ... Ça risque de@nprendre du temps.
+8293	Hein... Merci.
+8294	... Pardon.
+8295	Il n'y a pas trop de gens qui@nglandent par ici ?
+8296	C'est comme ça dans ce milieu.
+8297	Oui, sans doute. Je vais voir.
+8298	Tant qu'ils font le boulot, ça va.
+8300	S'il te plaît, aide-moi.
+8301	Bon, je suppose que c'est@ncomme ça...
+8302	Je n'ai jamais utilisé ce@nlogiciel, et je ne sais pas@ncomment il marche...
+8303	Pas le choix. Fais de ton mieux.
+8304	Comment puis-je t'aider ?
+8305	Si tu n'y arrives pas, tant pis.
+8306	Soupir... quelle plaie.@nD'accord, je comprends.
+8307	Va me chercher ci et ça.
+8308	Soupir, je comprends.
+8309	J'aimerais essayer un autre@nposte...
+8310	J'y penserai avant le prochain projet.
+8311	Attends, tu as fini ton travail actuel ?
+8312	Tu ne peux pas faire ce que tu veux.
+8313	Merci.
+8314	Pardon.@n... Je vais le finir.
+8315	Oui, je comprends.
+8316	Ce jeu reçoit toutes sortes de@ncommentaires sur les forums.
+8317	Mieux vaut ne pas s'en soucier.
+8318	Toute réaction est bonne.
+8319	Trolle-les !
+8320	... Malgré tout, ça me tracasse.
+8321	C'est vrai.
+8322	... A-Attends, non, c'est@nvraiment trop...
+8323	Je n'ai pas de plan de travail@nclair, et je ne sais pas ce que@nje dois faire...
+8324	Peu importe comment, fais-le.
+8325	Clarifie d'abord le problème.
+8326	Vois avec le responsable et décidez.
+8327	C'est vraiment bon ?
+8329	Soupir... je vais faire ça.
+8330	La charge de travail est énorme,@net je ne sais pas par où@ncommencer...
+8331	Tu ne peux pas trouver tout seul ?
+8332	Pas besoin de te tuer à la tâche.
+8333	Finis juste ce que tu fais.
+8334	Oui, pardon.
+8335	Compris !
+8336	Je veux travailler à mon rythme.
+8337	Tu ne travailles pas seul, tu sais.
+8338	D'accord, mais respecte la deadline.
+8339	Écoute ce que dit ton chef.
+8340	Bon... oui, je suppose...
+8341	Bien sûr.
+8342	... Je comprends.
+8343	Je ne veux pas faire un travail@nqui finira à la poubelle.
+8344	Je préviendrai de tout changement.
+8345	Les changements de design, c'est normal.
+8346	Ne pleurniche pas pour rien !
+8347	S'il te plaît...
+8348	... Oui, tu as raison.
+8350	Si on se dépêche de finir, ça@nrisque de faire bâclé...
+8351	Que ça ne se voie pas, c'est un talent.
+8352	C'est plus simple et rapide.
+8353	Inacceptable. Absolument pas.
+8354	J-Je vois...
+8355	... C'est vraiment bon ?
+8356	Bon, c'est vrai, je suppose...
+8357	Chacun dit quelque chose de@ndifférent.@k@nQui dois-je écouter !?
+8358	Fie-toi à ton jugement.
+8359	Laisse le directeur décider.
+8360	Demande conseil si tu bloques.
+8361	Tu as beau dire...@nJe vais y réfléchir un peu.
+8362	Je vois... je comprends.
+8363	... Quand ce boulot sera-t-il@nenfin fini... ?
+8364	Il reste encore beaucoup à faire
+8365	C'est là que le dev devient génial.
+8366	Si tu bosses dur, tu finiras plus tôt.
+8367	(Mais j'ai déjà tant fait...)
+8368	Vraiment ?
+8369	Je vois... je vais m'y mettre...
+8370	Je ne me sens pas bien.@nJe peux aller à l'hôpital ?
+8371	Oui, ta santé passe avant tout.
+8372	Oui, mais travaille dur aussi.
+8373	Désolé, pas le temps pour ça.
+8374	... D'accord, pardon.
+8375	=
+8376	... C'est vraiment bon que le@ncontenu de ce jeu soit aussi@nosé ?
+8377	Quoi ?! C'est ça qui est fun !
+8378	Oui, faisons attention au contenu.
+8379	... Corrigeons ça.
+8380	Euh...
+8381	Je vois, c'est logique.
+8382	Pour l'instant, passons à autre chose.
+8383	Revérifie, même si c'est dur.
+8384	Retire cette partie du jeu.
+8385	Continue tel quel. Pas de temps.
+8386	Corrige juste ce qui gêne.
+8387	Repense tout avec audace.
+8388	Si ça ne se voit pas, laisse tel quel.
+8389	Essaie de tenir le planning.
+8390	Prends le risque de tout corriger.
+8391	Mise tout sur les graphismes.
+8392	Adapte le plan aux graphismes.
+8393	Vas-y mollo, on manque de temps.
+8394	Masque ça par la mise en scène.
+8395	Raccourcis coûte que coûte.
+8396	Ça va, c'est juste une longue histoire.
+8397	Ça va comme ça.
+8398	Revois le système de jeu.
+8399	Ajoute des effets CG tape-à-l'œil.
+8400	@c00... Qu'est-ce que c'est ?@p
+8401	@c00... Encore ?@p
+8402	@c00... Et cette fois, quoi ?@p
+8403	@c00... !!@p
+8405	"Alpha terminée"
+8406	La base du jeu est terminée
+8407	d'après les idées du concepteur.
+8408	L'équipe va réfléchir et
+8409	discuter de la direction du jeu.
+8410	Si la réputation interne est mauvaise ici,
+8411	il faudra peut-être recommencer.
+8412	"Bêta terminée"
+8413	Le gros des fonctions est fini.
+8414	Du contenu sera montré pour
+8415	le marketing et les démos.
+8416	Place au déluge de débogage.
+8417	Ne te surmène pas trop,@nd'accord ?
+8418	Passer des nuits blanches au@nboulot, c'est mauvais.
+8419	Tu dois manger plus@nsainement.
+8420	Tu ne devrais pas faire la@nqueue toute la nuit.
+8421	Tu dois faire plus de sport.
+8422	Rouler vite, c'est dangereux.
+8423	Tu devrais ranger un peu ton@nespace.
+8424	Tu dois aborder les choses@npositivement.
+8425	Trouve aussi un loisir en@ndehors du travail.
+8426	Ne fixe pas l'écran trop@nlongtemps.
+8427	Trop te pousser, c'est mauvais@npour toi.
+8428	Attention aux changements de@ntemps.
+8429	Ce n'est pas bon de dormir au@nbureau.
+8430	Ne gaspille pas trop d'argent.
+8431	Ne mange pas la même chose@ntous les jours.
+8432	Fais-toi plus d'amis à qui@nparler.
+8433	Comporte-toi plus selon@nton âge.
+8434	Mieux vaut travailler pendant@nla journée.
+8435	Quand le travail est dur,@npenser aux autres peut aider.
+8436	Ne mange pas trop de trucs@nbizarres.
+8437	Rien n'arrive si tu restes@nassis là.
+8438	Dormir par terre, ce n'est pas@nbon pour toi.
+8439	Tes os vont s'affaiblir si tu@nne bouges pas.
+8440	N'abuse pas d'Internet.
+8441	Tu devrais appeler tes proches@nplus souvent.
+8442	Tu dois manger plus sain.
+8443	Prends le soleil ou tu vas@nfaner.
+8444	Ne penser qu'aux jeux ne fait@npas un bon jeu.
+8445	Allez, courage !
+8446	Avec une tête d'enterrement,@nrien de bon n'arrivera !
+8447	Tu peux le faire !
+8448	Tiens-toi droit !
+8449	Tu as l'air en forme !
+8450	Pas besoin de tout faire seul,@nfaisons de notre mieux@nensemble !
+8451	Allez, bats-toi !
+8452	Ne t'endors pas au travail !
+8453	Waouh ! Discret, mais bien@njoué !
+8454	Ta femme et tes enfants@ncomptent sur toi !
+8455	Change de vêtements tous les@njours !
+8456	Allez ! Allez !
+8457	Tu t'amuses un peu ?
+8458	Range ton duvet tous les@njours.
+8459	Il est temps d'aller chez le@ncoiffeur !
+8460	Parle avec plus d'énergie !
+8461	C'est l'heure de se réveiller !
+8462	Tu prends du retard, alors@nbats-toi !
+8463	Allez, on se motive !!
+8464	Si tu ne soignes pas ton@napparence, tu n'auras jamais@k@nde copine.
+8465	Allez, un grand sourire !
+8466	Plus fort, s'il te plaît !
+8467	Prends un bain tous les jours !
+8468	Si tu n'es pas plus sociable,@ntu ne te feras pas d'amis.
+8469	Tu vas te plaindre pour si@npeu ?
+8470	Si tu perds ici, c'est une@nmort pour rien.
+8471	Après le désespoir vient@nl'espoir.
+8472	Même en changeant de boîte, tu@nne trouveras pas mieux.
+8473	On ne gagne rien à perdre.
+8474	Si tu abandonnes, tu ramperas@ntoute ta vie.
+8475	La société n'aime pas les@nperdants...
+8476	Quelqu'un qui perd espoir est@ncomme un cadavre.
+8477	Personne ne croit celui qui@nfanfaronne.
+8478	Les grands idéaux ne valent@nrien sans actes.
+8479	Aucune boîte n'aidera@nquelqu'un sans références.
+8480	Parfois, il faut ravaler sa@nfierté et faire le@k@nboulot.
+8481	tu n'es pas le seul à en@nbaver.
+8482	Remettre à plus tard ne fait@nrien avancer.
+8483	Se reposer ne rendra pas les@nchoses plus faciles.
+8484	Tu crois vraiment que les@nautres ne galèrent pas ?
+8485	Il y a des boîtes bien pires@nailleurs.
+8486	Qui s'habitue à perdre perd@npour toujours.
+8487	Ce n'est pas ton dernier projet.
+8488	Rien ne s'achève sans effort.
+8489	Il n'y a pas pire regret que@nde trahir les attentes@k@ndes autres.
+8490	Si tu as vendu ta fierté, tu@nne la rachèteras pas.
+8491	Ce projet est une occasion@nunique dans une vie.
+8492	Si tu le sors inachevé, tu le@nregretteras toute ta vie.
+8493	Si tu ne te donnes pas à fond@nmaintenant, alors quand ?
+8494	Tu comptes fuir les défis@ntoute ta vie ?
+8495	Quand viendra le rappel des@nproduits, il sera trop tard.
+8496	Il n'existe pas de paradis où@nl'on vit de ses loisirs.
+8497	Si ça continue, tu referas les@nmêmes erreurs dans ton@nprochain job.
+8498	Tu te contentes vraiment de@ncette qualité ?

@@ -1,0 +1,280 @@
+7	@c00Retourner à la carte ?@n@l  Non@n  Oui@p
+8	=
+9	=
+10	=
+11	=
+13	ERREUR DE DATE
+19	Oui
+20	Non
+21	Annoncer la date de sortie ?
+22	(Bouton B : pas de commentaire)
+33	Mer
+34	Jeu
+35	Ven
+36	Sam
+37	Dim
+38	Lun
+39	Mar
+40	@s@n@c00 - Labo A -@p
+41	@s@n@c00 - Salle des drapeaux -@p
+42	@s@c00 - Relations publiques -@n   Salle de planification@n   Niveau conseillé : 2+@p
+43	@s@n@c00 - Salle de sieste -@n   Niveau conseillé : 2+@p
+44	@s@n@c00 - Réserve -@n   Niveau conseillé : 3+@p
+45	@s@n@c00 - Salle de débogage -@n   Niveau conseillé : 3+@p
+46	@s@n@c00 - Salle de programmation -@n   Niveau conseillé : 4+@p
+47	@s@n@c00 - Salon -@p
+48	@s@n@c00 - Salle de graphisme -@n   Niveau conseillé : 5+@p
+49	@s@n@c00 - Archives -@p
+50	@s@n@c00 - Jardin aux drapeaux -@p
+51	@s@n@c00   Niveau 2+ conseillé@n   au-delà@p
+52	@s@c05@nPas de Graine d'or là-bas.@p
+53	@s@c00@nPas de Graine d'or ici.@p
+54	@s@n@c00 - Labo B, carrefour -@n   Niveau conseillé : 8+@p
+55	@s@n@c00 - Place du Homard -@p
+56	@s@n@c00 - Entrée Division Lune -@p
+57	@s@n@c00 - Division Lune -@n   Niveau conseillé : 9+@p
+58	@s@n@c00 - Division Lune -@n   Bureau du chef@p
+59	@s@n@c00 - Division Lune, graphisme -@n   Niveau conseillé : 10+@p
+60	@s@n@c00 - Entrée Division Étoile -@p
+61	@s@n@c00 - Division Étoile -@n   Niveau conseillé : 11+@p
+62	@s@n@c00 - Division Étoile, cellule -@n   d'isolement@p
+63	@s@n@c00 - Division Étoile, serveurs -@n   Niveau conseillé : 12+@p
+64	@s@c00 - Division Étoile -@n   Bureau du chef@n   Niveau conseillé : 13+@p
+65	@s@n@c00 - Entrée Division Fleur -@n   Niveau conseillé : 16+@p
+66	@s@c00 - Division Fleur -@n   Entrée de l'Académie@n   Niveau conseillé : 16+@p
+67	@s@n@c00 - Labo B, salle de réunion -@p
+68	@s@n@c00 - Division Fleur -@n   Bureau du chef@p
+69	@s@n@c00 - Division Fleur -@n   Salle de méditation@p
+70	@s@n@c00 - Labo C, classe pauvre -@n   Niveau conseillé : 21+@p
+71	@s@n@c00 - Labo C, classe moyenne -@n   Niveau conseillé : 23+@p
+72	@s@n@c00 - Labo C, classe élite -@n   Niveau conseillé : 29+@p
+73	@s@n@c00 - Boss Rush -@n   Niveau conseillé : 60+@p
+74	@e@c05L'effet Moe Moe s'est dissipé.@p
+93	@c05Le président ne se laisse pas@nbluffer !@p
+94	@c05Homard 2 a l'habitude des@ndiscours passionnés !@n@kAucun effet !@p
+95	@c05Cool ignore les discours@npassionnés !@k@nSujet brûlant sans effet !@p
+96	@c05Cool se moque des histoires@nennuyeuses !@k@nRécit glaçant sans effet !@p
+97	@c05Attaque de %'s@nen baisse !@p
+98	@c05Cool n'écoute personne !@k@nAvis choc sans effet !@p
+99	@c05Le cœur blasé de C-Man reste@nde marbre !@k@nAvis choc sans effet !@p
+100	@c05Homard 2 s'est overclocké@navec succès !@k@nIl a vaincu le lag !@p
+101	@c05%'s@nne peut plus bouger !@p
+102	@c05@c05Un peu de lag ne gêne pas@nCool !@k@nIl a vaincu le lag !!@p
+103	@c05Désolé de le dire, mais... je ne@ncrois pas qu'on l'aura.@p
+104	@c05Petite monnaie@n+16\ !@p
+105	@c05Petite monnaie@n+160\ !@p
+106	@c05Petite monnaie@n+1600\ !@p
+107	@c05Les jolies filles n'intéressent@npas Kaorin !@k@nMoe Moe sans effet !@p
+108	@c05Pas assez de moe ?@k@nMoe Moe n'a pas marché !@p
+109	@c05%s est@naffaibli !@nDéfense en baisse !@p
+110	@c05Capture ratée@p
+111	@c05Défense et vitesse@nde %s en hausse !@p
+112	@c05La Forme de vie artificielle E@nest touchée, mais tient bon !@k@nSTAGE 4 sans effet !@p
+113	@c05Le docteur a amorti le choc@ngrâce à la meilleure@ntechnologie de Dogma !!@k@nFIRE! FIRE! sans effet !@p
+114	@c05%s@ns'est enfui@p
+116	@e@c05Enlevé !@p
+118	=
+119	=
+120	=
+121	=
+122	@c12C'est donc tout ce dont les@nhumains sont capables ?!@p
+123	@e@c02Aucun bluff disponible !@p
+124	@e@c02Aucun objet disponible !@p
+125	@c00Le Labo de recherche est plein,@nj'ai abandonné.@p
+126	@c00Le Labo de recherche est plein,@nj'ai arrêté de négocier.@p
+133	@c13@v0372Contemplez !@pGrâce à cette machine, chaque@nhumain savourera le monde@nde ses rêves !@pEt tous les humains seront@nsous mon contrôle !@p@v-1
+134	Prends ça ! Processing Crash !!
+135	PS : %s
+136	=
+137	=
+138	=
+139	@c05%s@c00@nvous a été remis.@p
+140	@nPetite monnaie +%d\ !@k
+142	@c14%s@n%s@c00@napparaît !!@p
+143	@c15%s@n%s@c00@napparaît !!@p
+144	@c16%s@n%s@c00@napparaît !!@p
+145	@c17%s@n%s@c00@napparaît !!@p
+146	=
+147	@s@c05provoque !@p
+148	@c05%s@ntente de partir...@p
+149	@c05%s@nutilise %s@p
+150	@e@c05Débat perdu !@p
+151	@e@c05Convaincu !@p
+152	@e@c05Pas assez de rêves !@p
+153	@c14%s@n%s@c00@nentame les négociations...@p
+154	@c15%s@n%s@c00@nentame les négociations...@p
+155	@c16%s@n%s@c00@nentame les négociations...@p
+156	@c17%s@n%s@c00@nentame les négociations...@p
+157	@c05Il a l'étoffe d'un Directeur !@p
+158	@c00Je n'y connais rien !@nDonc je donne tout !
+159	@c00Je ne sais rien de toi !
+160	@c00Je n'abandonnerai pas !
+161	@c00Tout le monde devrait aimer@nles bons jeux !
+162	@c00Un jeu devrait être plein de@nchoses amusantes !
+163	@c00L'industrie n'est pas morte !
+164	@c00On peut tout dire quand on n'a@npas à le faire !
+165	@c00Même moi, j'ai pas envie@nde jouer !
+166	@c00L'âge ne compte pas pour faire@ndes jeux !
+167	@c00Dix personnes suffisent pour@nfaire un jeu !
+168	@c00Je peux écouter de la musique@nen travaillant ?
+169	@c00Pourquoi l'expérience@ncompterait-elle ?
+170	@c00C'est vrai que les développeurs@nsont toujours en retard ?
+171	@c00Les gens disent attendre@nnotre jeu avec impatience !
+172	@c00On ne peut pas se fier aux@ncritiques des magazines !
+173	@c00Ce sont les joueurs qui@ndécident si un jeu est fun !
+174	@c00Beaucoup se vantent de bosser@ntoute la nuit, hein ?
+175	@c00Tu aimes faire exactement ce@nqu'on te dit ?!
+176	@c00Tu passes tes journées@nenfermé, non ?
+177	@c00T'as pas honte d'avoir des@npeluches sur ton bureau ?
+178	@c00Tout le monde ici adore les@nproduits dérivés.
+179	@c00Maniaque et otaku, c'est des@nmédailles, ici ?
+180	@c00Qu'est-ce qui tient plus chaud,@nle carton ou le journal ?
+181	@c00Tu fais juste semblant d'être@ndéveloppeur.
+182	@c00Il paraît que les gens du@nmétier n'ont aucun bon sens.
+183	@c00Les jeux, c'est pour les@nenfants.
+184	@c00Tout le monde a droit à@nl'espoir !
+185	@c00Écoutons aussi l'avis des@namateurs !
+186	@c00Écoute-moi, s'il te plaît !
+187	@c00Tu dis "Compte sur moi", mais@nquand est-ce que tu vas te@nmettre au travail ?!
+188	@c00Travaille plus malin, à ton âge.
+189	@c00Tout le monde autour de toi@nn'est pas horrible, si ?
+190	@c00Tu rejettes la faute au lieu@nd'être à la hauteur de ton@npotentiel, non ?
+191	@c00T'es un béni-oui-oui qui fait@nles jeux qu'on lui dicte ?
+192	@c00Même les jeux ont droit à@nun avenir !
+193	@c00De quoi as-tu si peur ?
+194	@c00Courage !
+195	@c00T'es pas drôle du tout.
+196	@c00T'es toujours en retard.
+197	@c00Enlève ce sourire narquois !
+198	@c00N'importe qui pourrait faire@nce boulot.
+199	@c00C'est pas juste du recyclage@nde ressources éhonté ?
+200	@c00Personne ne sait répondre au@ntéléphone, ici ?
+201	@c00Pas très sociable, hein ?
+202	@c00T'es plutôt timide, non ?
+203	@c00Parle ma langue, s'il te plaît.
+204	@c00Tu t'énerves pour un gamin ?
+205	@c00Restons au moins en contact.
+206	@c00Écoute quand on te parle.
+207	@c00Qui je suis censé écouter ?
+208	@c00Je ne sais pas trop pourquoi,@nmais... je me sens coupable.
+209	@c00Ah, tu avoues, maintenant ?
+210	@c00N'essaie pas de m'embrouiller !
+211	@c00Arrière, esprit malin !
+212	@c00Tente quoi que ce soit et@nj'appelle à l'aide !
+213	@c00Tu ne fais confiance à@npersonne ?!
+214	@c00Ne prends pas la solution@nde facilité !
+215	@c00C'est tout ce que j'ai !
+216	@c00Ne crois pas tout ce qu'on@nte dit !
+217	@c00C-Cinglé...
+218	@c00T'es humain, au moins ?!
+219	@c00T'as ni espoir ni rêve ?
+220	@c00Sérieusement ?
+221	@c00Essaie de comprendre ce que@nressentent les autres.
+222	@c00Ne t'enfuis pas !
+223	@c00Tu dors au bureau ce soir ?@nTu vas rater le dernier train.
+224	@c00Tu manges que de la malbouffe.
+225	@c00Mais où passe ton salaire ?
+226	@c00T'as même pas de costume ?
+227	@c00Des sandales au bureau... ?
+228	@c00T'aimes tant que ça les@néditions limitées ?!
+229	@c00Tu bosses aussi le week-end ?
+230	@c00Tu prends le dernier train@ntous les soirs ?
+231	@c00L'entreprise avant tout...
+232	@c00Vos pubs passent seulement@ntard le soir, non ?
+233	@c00N'oublie pas ton badge.
+234	@c00T'es incapable d'assumer,@nhein ?
+235	@c00Les paroles ne coûtent rien,@nhein ?
+236	@c00Tu ne fais rien, mais tu te@nsens accompli, hein ?
+237	@c00Tu ne penses qu'à toi !
+238	@c00Tu te méprends.
+239	@c00Ton assurance injustifiée@nest impressionnante.
+240	@c00Même entre amis, il faut des@nmanières !
+241	@c00Personne n'est pro, ici !
+242	@c00Tout le monde est si vulgaire,@nici !
+243	@c00Tu ne trouves pas ça impoli ?
+244	@c00Et pourtant, t'es incapable@nde quoi que ce soit...
+245	@c00Un peu de professionnalisme !
+246	@c00Tu comptes vraiment faire@npayer un jeu pareil ?
+247	@c00Ça va !@nPersonne ne va t'arnaquer !
+248	@c00Beaucoup de devs se prennent@npour des stars, hein ?
+249	@c00Tu appelles vraiment ça@n"travailler" ?
+250	@c00C'est quoi, cette figurine@nsur ton bureau ?
+251	@c00Ton armoire à pharmacie doit@nêtre pleine de laxatifs et@nd'antidouleurs !
+252	@c00T'as aucun sens du@nprofessionnalisme ?
+253	@c00Ce serait pas plus rapide de@ntout recommencer ?
+254	@c00Au fait, vous puez tous.
+255	@c00Pourquoi le jeu est en retard ?
+256	@c00C'est vrai, la rumeur des@n7 milliards de yens ?
+257	@c00Beaucoup d'entre vous ne sont@npas habillés pour le bureau !
+258	@c00Tu suis l'actualité, au moins ?@nTu lis le journal ?
+259	@c00Tu ne compliques pas un sujet@nennuyeux, là ?
+260	@c00Il y a plein de fans d'anime ici.
+261	@c00Pourquoi un jeu coûte-t-il@nsi cher à faire ?
+262	@c00Ce jeu a coûté combien ?
+263	@c00Il y a beaucoup de développeurs@nqui détestent les jeux ?
+264	@c00Tu caches quelque chose ?
+265	@c00Tu laisses bosser les autres@net tu touches ton salaire ?
+266	@c00Il paraît que les devs ont@nsouvent des liaisons.
+267	@c00Les rumeurs sont vraies ?
+268	@c00T'as un boulot à côté ?
+269	@c00Tu aimes accuser les autres ?
+270	@c00Va prendre un bain.
+271	@c00T'as pas l'air très malin.
+272	@c00Au travail.
+273	@c00T'as pas de cœur, ou quoi ?
+274	@c00Tu dis beaucoup de choses@nbien pratiques.
+275	@c00Tu ne sous-estimes pas les@ngens, là ?
+276	@c00Ça veut dire quoi, "moe" ?
+277	@c00J'ai vu le magazine.
+278	@c00On oublie souvent pourquoi@non fait des jeux !
+279	@c00Un jeu t'a déjà touché ?
+280	@c00T'as déjà pleuré devant un jeu ?
+281	@c00Il faut du courage pour jouer@nà faire semblant !
+282	@c00Le développement, ce n'est pas@nune question de logique !
+283	@c00Personne ne t'aime, alors ?!
+284	@c00Plein de gens ne savent pas@nlire l'ambiance !
+285	@c00Regarde les gens dans les yeux@nquand tu parles !
+286	@c00Aucun autre métier ne rate@nses délais comme ça.
+287	@c00Toujours pas trouvé l'âme sœur,@nhein ?
+288	@c00L'argent seul ne crée rien@nde grand !
+289	@c00Le talent, c'est pas le souci !
+290	@c00Beaucoup d'entre vous ont@nencore à grandir.
+291	@c00Parle correctement !
+292	@c00Tant de gens ne font que se@nplaindre.
+293	@c00Alors que t'as aucune@ncompétence...
+294	@c00Un costume...@nÇa t'irait pas, je pense...
+295	@c00Tu fais juste semblant d'être@ndébordé ?
+296	@c00En fait, t'es libre, non ?
+297	@c00T'es doué pour trouver des@nexcuses.
+298	@c00Tes paroles et tes actes ne@ncollent pas !
+299	@c00Soyons un peu plus matures.
+300	@c00T'as pas l'air très compétent.
+301	@c00T'es doué que pour l'ouvrir.
+302	@c00Tu ne parles que de choses@ninutiles.
+303	@c00Les adultes trichent...
+304	@c06J'ai l'impression...@nque tu ne piges rien.
+305	@c06C'est pas un jeu, gamin.
+306	@c06Tu sais ce que c'est de ne pas@nrentrer chez soi des jours ?
+307	@c06J'ai acheté un lit confortable,@nmais je vis dans un sac de@ncouchage !
+308	@c06Pfff, tu me fais pas peur.
+309	@c06Tu comprends cette souffrance ?!@nJ'en doute !
+310	@c06Le stress me fait trop manger !
+311	@c06Méprise pas les devs !
+312	@c06C'est pas drôle !@nDit comme ça, c'est@nvexant !
+313	@c06Bien sûr que tout le monde@naime les jeux !
+314	@c06Pourquoi je serais pas fier ?!
+315	@c06Et c'est la faute à qui ?!
+316	@c06Impossible d'éliminer tous@nles bugs !
+317	@c06Parle pas comme si tu savais@ntout !
+318	@c06Hé !@nTu me gonfles !
+319	@c06Tu sais à quel point c'est dur@nde pas trouver de@ncopine ?!?
+320	@c06Tu crois que c'est un jeu ?!
+321	@c06Tu sais ce que c'est d'être@nporté aux nues puis traîné@ndans la boue ?!
+322	@c06Qu'est-ce qu'il y a de mal à@nvouloir une vie normale ?!
+323	@c06Qu'est-ce qu'il y a de mal à@ngagner de l'argent ?!
+324	@c06La rébellion, c'est@nnon négociable !
+325	@c06Personne ne me comprend !
+326	@c06J'en ai marre !
+327	@c06Joueurs égoïstes, chefs@nrigides... J'en peux plus !
+328	@c06J'ai même pas le temps de me@nsoucier des autres !
+329	@c06J'arrive à peine à me protéger@nmoi-même !

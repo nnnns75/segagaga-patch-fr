@@ -1,0 +1,84 @@
+6340	@c05Obtenu : "Carte populaire" !@p@a07
+6341	@c11Il se trouve qu'une réunion a@nlieu en classe populaire.@pJe t'autorise à y assister pour@napprendre.@pSavoure chaque marche vers la@ngloire.@pNwahaha !@p@b1799
+6342	@b01081@c00Dis, C-Man...@nC'était... ?@p@b0199@m09
+6343	@b24027@c04On dirait que t'as compris.@nT'as raison. C'était moi.@p@b01071@c00Non... toi...@p@bm001@c04J'ai pris ma décision.@nJe n'aurai plus de scrupules sur@nmes méthodes.@pGrimper, c'est tout ce qui@ncompte pour l'instant !@p@b01011@c00C-Man...@p@bm001@c04J'abandonnerai le "moe" si c'est@nla seule façon de réussir ici...@pJe me servirai du "moe" comme@ntremplin pour monter au sommet !@p@b01011@c00Tu es sûr ? Ce "moe" était ta@nsource de force...@p@bm001@c04Ça... ça, seul quelqu'un qui a@nun parrain peut le dire.@p@b01031@c00Non...@p@bm001@c04Pardon, je suis allé trop loin.@nMais là, je n'ai pas le choix.@p@b01011@c00C-Man... tu... pleures...@p@bm001@c04Un jour, quand j'atteindrai le@nsommet du Labo C...@pCe jour-là...@pJe reprendrai mon moe...@p@b01011@c00C-Man...@p@bm001@c04Ne dis rien.@nJe crois que toi, au moins, tu@ncomprendras...@p@c00...................@p@c04J'ai déjà fait le premier pas.@pIl ne me reste qu'à grimper de@ntoutes mes forces...@pPasse devant. Je reste encore@nun peu...@pJe regarde le travail se faire.@nJe grave dans mon cœur la@nnullité des tâches qu'on m'a@k@nimposées...@nLe spectacle de ces idiots...@pEnsuite, je monterai !@p@b0199@b2499
+6344	@c04Ne dis rien.@nJe crois que toi, au moins, tu@ncomprendras...@p@c00...................@p
+6345	@c06"Carte populaire" utilisée !@nVous pouvez avancer.@p
+6346	@b01011@c00Ils sont en réunion...@p@b0199@b17017@c11Ouvrons notre réunion de projet@nrégulière.@p... C'est la 1024e fois.@pIl serait temps d'abandonner,@nnon ?@p@a13@b1799@c06Jamais !@nIl faut un RPG à l'histoire@népique située à@k@nl'ère Muromachi...@p@c05("RPG" est une marque déposée@nde Bandai Co., Ltd.)@p@c13Qu'est-ce que tu racontes ?!@nLe cadre, c'est le Mexique,@névidemment !@p@c06Faux !@nCe qui compte, c'est qu'en@nappuyant sur un bouton,@k@nune balle part !@p@c13Des voitures !@nUn jeu sans belles voitures@nne vaut rien !@p@a-1
+6347	@b17017@c11Assez !@nSilence !@nSilence !@pVous oubliez où vous êtes ?!@p
+6348	@c11C'est la 1024e fois.@nIl serait temps d'abandonner,@nnon ?@p@a13@b1799
+6349	@c06Non !@nOn veut faire un RPG à l'ère@nMuromachi, coûte que coûte !@p@c05("RPG" est une marque déposée@nde Bandai Co., Ltd.)@p@c13Je vous dis, le Mexique !@p@c06Des flingues !@nUn jeu sans flingues, je ne@nl'accepte pas !@p@c13Des voitures, des voitures !@p
+6350	@b01071@c00Waouh... on dirait qu'une@nbagarre va éclater...@p@b0199@b17017@c13Assez !@nSilence !@nJ'ai dit, taisez-vous !@pJe vais tous vous rétrograder@nen classe inférieure !@p@a-1
+6351	@c11Assez. Voilà qui prouve que vous@nêtes incapables de concevoir un@nprojet.@pPar conséquent, moi, développeur@nconfirmé de la classe élite,@ncontinuerai à diriger@k@naussi la classe populaire.@pCompris ?@p@b1799@c06Non, attendez...@p@c13La prochaine fois, on vous@nprésentera un projet à la@nhauteur de vos attentes...@p@c06Quoi ? La prochaine fois, c'est@nnotre tour !@p@c13Si vous laissiez faire notre@néquipe...@p
+6352	@b24011@c04Hahahahaha !!@p@m06@b17017@c11Qui ose interrompre ?!@p@b1799@c06Qui es-tu ?!@nPourquoi tu ris ?!@p@c04Je m'appelle C-Man !@pDepuis aujourd'hui, je suis@ndéveloppeur en classe@npopulaire !@pOn m'a dit d'observer pour@napprendre, alors j'ai écouté@nvotre présentation...@p... Et c'est une vaste blague.@nN'importe quoi.@pÀ ce rythme, même bon, votre@nprojet ne serait jamais validé.@p@c06Qu'est-ce que tu dis ?!@p@c13Quelle arrogance pour un bleu !@nTu es bien trop sûr de toi !@p@c04Évidemment !@nJe vais vous montrer un projet@nd'un tout autre niveau !@p@b01087@c00C-Man, tu vas trop loin...@p@b0199@c04Ces types ne comprennent que si@non leur parle comme ça !@p@b2499@a30
+6353	@c06Grrr...@p@a30@c13Grrrr...@p
+6354	@b01077@c00C'était un peu impoli, C-Man.@p@b01087@c00... Il est soudain devenu très@npiquant.@p@b24021@c04Désolé, @xa.@nMais désormais, c'est ma façon@nde faire.@pJe ne peux pas m'arrêter, même@nune seconde.@pLe chef de la classe pauvre...@nCe n'est pas que je le@ndétestais...@p@b01017@c00C-Man...@nMême si tu dis ça...@nJe ne pense pas qu'ils vont@k@nnous laisser présenter...@p@b0199@b2499@m07
+6355	@b17017@c11Huff, huff, huff.@nAmusant, amusant.@nVous avez de l'énergie, tous les@ndeux.@p@c11Eh bien.@nLa prochaine réunion de projet,@nc'est vous deux qui la mènerez.@p@b1799
+6356	@c06N-Non...@p@c13Et notre projet... ?@p@b17017@c11Il attendra, il attendra.@nDe toute façon, vous ne sauriez@npas l'organiser correctement.@pLaissons ces deux-là monter un@nprojet à la place.@pAlors, qu'en dites-vous, tous@nles deux ?@pToi surtout.@p@b01071@c00Moi ?@p@b0199@c11Exactement.@nTu es le messager de Segagaga,@nn'est-ce pas ?@p@a14
+6357	@b01011@c00Oui, c'est ça...@p@bm001@c11J'ai à l'œil tous ceux qui@npourraient gagner en pouvoir.@pMonte une proposition de projet.@pSi tu y arrives, je pourrais@nt'ouvrir la voie vers la classe@nélite.@p@b1799@b01071@c00Vraiment ?!@p@bm001@b0199@b24011@c04J-Je veux en être, moi aussi !@p@b0199@b2499@b17017@c11Bien sûr.@pMais si le projet est validé,@nvous suivrez mes instructions.@pAutrement dit, je serai le@nproducteur.@pC'est moi qui vous obtiendrai@nle budget, c'est bien normal,@nnon ?@pAlors, nous sommes d'accord ?@p@b1799@c06Euh...@p@c13Hmpf...@p@c06Compris...@p@c06Zut... je vais les saboter...@p@b17017@c11Ainsi s'achève la réunion de@nprojet du jour.@pQuel amusant petit intermède.@nHo, ho, ho, ho.@p@b0199@b2499@b1799@a-1@m03
+6358	@b24021@c04Un projet, hein...@pJe vais présenter mon propre@nprojet. Et toi ?@p@b01017@c00Je vais faire ce qu'on m'a dit@net réunir les idées de chacun.@p@b0199@b24011@c04Je vois... fais attention.@nLa plupart seront sans doute des@nidées très égocentriques.@pEt rien ne garantit qu'ils te@nles donneront de bon cœur...@pBon, faisons de notre mieux !@p@b0199@b2499
+6359	@c06Dans ce monde cruel, il faut de@nl'amour pur !@p@c05Concept@n@c06"Amour pur"@c05 obtenu !@p@a07
+6360	@c06Mais... il paraît que le chef de@nl'élite déteste les simus@nromantiques depuis qu'un type@k@nlui a déclaré sa flamme dans@nl'une d'elles...@p@c00J'ai eu le concept @c05"Amour pur"@n@c00de cette personne, hein... ?@p
+6361	@c13Tu crois avoir mon idée@ngratuitement ?!@p
+6362	@c13Création et destruction...@nLe plus jouissif, c'est...@nla destruction, non ?@p@c05Concept@n@c06"Destruction"@c05 obtenu !@p@a07
+6363	@c13Un concept aussi extrême ne@nconvient peut-être pas aux@npersonnes âgées...@p@c00J'ai eu le concept @c05"Destruction"@n@c00de cette personne, hein ?@p
+6364	@c06On est attiré par ce qui va@ncontre la morale, non ?@p@c05Concept@n@c06"Gore"@c05 obtenu !@p@a07
+6365	@c06Le chef de la classe élite n'a@nrien contre les bruits gores,@nmais il ne supporte pas le@k@nsang dans les jeux de combat...@nC'est bizarre.@p@c00J'ai eu le concept @c05"Gore"@c00 de@ncette personne, hein ?@p
+6366	@c13Un monde de vitesse jamais vu,@nc'est le top !@p@c05Concept@n@c06"Vitesse"@c05 obtenu !@p@a07
+6367	@c13Entre nous, il paraît que le@nchef de la classe élite est un@ngourmet ! C'est hilarant, non ?@p@c00J'ai eu le concept @c05"Vitesse"@c00 de@ncette personne, hein ?@p
+6368	@c06Si tu me bats, je te donne mon@nidée.@p
+6369	@c06L'excitation et le suspense sont@nessentiels !@p@c05Concept@n@c06"Frisson"@c05 obtenu !@p@a07
+6370	@c06Il paraît que le chef de la@nclasse élite n'aime pas les@nmechas.@p@c00J'ai eu le concept @c05"Frisson"@c00 de@nce type, hein ?@p
+6371	@c13Avant, on m'appelait la@nFaucheuse.@p@c05Concept@n@c06"Faucheuse"@c05 obtenu !@p@a07
+6372	@c13À ce stade, viser les salariés@nest trop banal, non ?@p@c00J'ai eu le concept @c05"Faucheuse"@n@c00de ce type, hein ?@p
+6373	@c06Tu veux savoir quel public je@nvise ?@pHéhéhé...@p
+6374	@c06Héhéhé... Après tout, les jeux@nsont pour les enfants. S'il ne@nplaît pas aux@k@nenfants, ce n'est pas un vrai@njeu.@p@c05Concept@n@c06"Écolier"@c05 obtenu !@p@a07
+6375	@c06Le chef de la classe élite aime@nles publics clairement définis.@pIl n'acceptera rien de vague@nou de flou.@p@c00J'ai eu le concept@n@c05"Écolier"@c00 de cette@npersonne, hein ?@p
+6376	@c13As-tu le don de prévoir les@ntendances du monde ?!@pJe vais te mettre à l'épreuve !@p
+6377	@c13Les filles font les tendances du@nmonde ! Tu comprends ?!@p@c05Concept@n@c06"Adolescentes"@c05 obtenu !@p@a07
+6378	@c13Un jeu où l'on doit suivre les@ntendances de la société.@pLe chef de la classe élite@nn'aimera rien@nd'incompréhensible.@p@c00J'ai eu le concept@n@c05"Adolescentes"@n@c00de cette personne, hein... ?@p
+6379	@c06Il ne faut pas croire que@ncertains ne jouent pas.@pC'est peut-être un marché@ninexploré, tu sais ?@p@c05Concept@n@c06"Seniors"@c05 obtenu !@p@a07
+6380	@c06Il paraît que le chef de la@nclasse élite est mal à l'aise@navec les personnes âgées...@p
+6381	@c00J'ai eu le concept @c05"Seniors"@n@c00de cette personne, hein... ?@p
+6382	@c13Même les rouages de la machine@nentreprise ont besoin@nd'évasion !@p@c05Concept@n@c06"Salarié"@c05 obtenu !@p@a07
+6383	@c13Après une longue journée de@nboulot... voir des garçons ya*i@net des hommes musclés...@pOuais, pas terrible... Je doute@nque le chef de la classe élite@naime ça non plus...@p@c00J'ai eu le concept @c05"Salarié"@n@c00de ce type, hein... ?@p
+6384	@c06Les croquettes, y a pas mieux@npour manger pas cher et bon.@p@c05Concept@n@c06"Croquette"@c05 obtenu !@p@a07
+6385	@c06C'est un concept original...@nMais le chef l'acceptera-t-il...@p@c00J'ai eu le concept @c05"Croquette"@n@c00de cette personne, hein... ?@p
+6386	@c06Bats-moi et je te dirai le@nconcept de jeu auquel je pense !@p
+6387	@c06Un voyage scénarisé où le héros@névolue...@nAucun système ne vaut mieux.@p@c05Concept de jeu@n@c06"RPG"@c05 obtenu !@p@a07
+6388	@c06Le chef de la classe élite a@ntendance à ne pas aimer la@nfantasy et les jeux de guerre...@p@c00J'ai eu le concept @c05"RPG"@n@c00de ce type, hein... ?@p
+6389	@c13Les shoots, c'est le top.@nPas besoin de réfléchir, un@nbouton et un stick@k@npour avancer.@p@c05Concept de jeu@n@c06"Shoot"@c05 obtenu !@p@a07
+6390	@c13Les shoots donnent le meilleur@nfrisson, mais seul, c'est un@npeu faible.@p@c00J'ai eu le concept @c05"Shoot"@n@c00de ce type, hein... ?@p
+6391	@c06Pour ceux qui s'attachent aux@npersonnages, ce genre est un@nincontournable !@p@c05Concept de jeu @n@c06"Simu romantique"@c05 obtenu !@p@a07
+6392	@c06Et une simu romantique avec des@nmonstres ?@pLe chef détesterait sûrement,@ncela dit.@p@c00J'ai eu le concept @c05"Romance"@n@c00de cette personne, hein... ?@p
+6393	@c13Quand on lance des coups@nspéciaux, le fun grimpe !@pLe versus, c'est le top !@p@c05Concept de jeu@n@c06"Combat"@c05 obtenu !@p@a07
+6394	@c13Le chef est vraiment bizarre.@nNe pas voir le fun d'un bon@ncombat ? Allons.@p@c00J'ai eu le concept @c05"Combat"@n@c00de ce type, hein ?@p
+6395	@c06La compétition, c'est@nl'instinct, non ? Et un seul@ntype de jeu la satisfait !@p@c05Concept de jeu@n@c06"Course"@c05 obtenu !@p@a07
+6396	@c06Entre nous... Le chef donne des@nconseils de conduite, mais il@nconduit très mal.@p@c00J'ai eu le concept @c05"Course"@n@c00de cette personne, hein... ?@p
+6397	@c13Elles sont si glissantes,@nimpossibles à attraper ! Les@nanguilles !@p@c05Concept@n@c06"Anguilles"@c05 obtenu !@p@a07
+6398	@c13L'anguille, c'est délicieux,@nnon ?@p@c00J'ai eu le concept @c05"Anguilles"@n@c00de cette personne, hein... ?@p
+6399	@c06Peux-tu seulement comprendre mon@nunivers ?@p
+6400	@c06Passé, présent ou futur...@nL'espace est plein de rêves !@p@c05Concept d'univers@n@c06"Espace"@c05 obtenu !@p@a07
+6401	@c06C'est mieux que les trucs de@nguerre !@p@c00J'ai eu le concept @c05"Espace"@n@c00de ce type, hein ?@p
+6402	@c13Il faut le Mexique !@nLe Mexique !@p@c05Concept d'univers@n@c06"Mexique"@c05 obtenu !@p@a07
+6403	@c13Oublie les mondes de fantasy,@nle Mexique, y a que ça !@p@c00J'ai eu le concept @c05"Mexique"@n@c00de cette personne, hein... ?@p
+6404	@c06Le cadre de mon jeu... Tu peux@nseulement le comprendre ?@p
+6405	@c06Ne sous-estime pas la culture@njaponaise. Ne critique pas l'ère@nMuromachi !@p@c05Concept d'univers@n@c06"Ère Muromachi"@c05 obtenu !@p@a07
+6406	@c06Malgré les apparences, il paraît@nque le chef est fan de drames@nhistoriques.@p@c00J'ai eu le concept@n@c05"Ère Muromachi"@c00 de ce@ntype, hein ?@p
+6407	@c06L'Europe médiévale... ça sonne@nbien...@p@c05Concept d'univers@n@c06"Europe médiévale"@c05 obtenu !@p@a07
+6408	@c06Elle a un charme de rêve, rien à@nvoir avec ces histoires de@nguerre sanglantes !@p
+6409	@c00J'ai eu le concept@n@c05"Europe médiévale"@c00 de cette@npersonne, hein... ?@p
+6410	@c06Un classique pour les fans de@nmilitaire, non ?@p@c05Concept d'univers@n@c06"2nde Guerre mondiale"@c05 obtenu !@p@a07
+6411	@c06Le chef méprise les fans de@nmilitaire...@pJ'ai beau lui dire qu'il a@ntort...@p@c00J'ai eu le concept @c05"2nde Guerre@nmondiale"@c00 de ce type, hein ?@p
+6412	@c13Les robots qui fusionnent et se@ntransforment, c'est le rêve de@ntout homme !@p@c05Concept de perso@n@c06"Robot"@c05 obtenu !@p@a07
+6413	@c13Si je fais une fille super@njolie, elle sera refusée...@pUn jour, je créerai la fille@nandroïde ultime !@p@c00J'ai eu le concept @c05"Robot"@n@c00de ce type, hein ?@p
+6414	@c06Mon idée va t'épater !@nTu crois pouvoir encaisser ?@p
+6415	@c06Une magical girl, c'est@nparfait : ça plaît aux filles et@nça conquiert le cœur@k@ndes garçons !@p@c05Concept de perso@n@c06"Magical girl"@c05 obtenu !@p@a07
+6416	@c06Si on doit me prendre pour un@nmonstre, autant être mignon.@p@c00J'ai eu le concept @c05"Magical@ngirl" @c00de ce type, hein... ?@p
+6417	@c13Il déteste les fans hardcore,@nmais je sais exactement ce@nqu'aime le chef !@pSi tu veux savoir,@naffrontons-nous !@p
+6418	@c13On dit que des lunettes rendent@nautomatiquement un perso plus@nattachant.@p@c05Concept de perso@n@c06"Fille à lunettes"@c05 obtenu !@p@a07
+6419	@c13Être jolie ne suffit pas.@nIl lui faut un trait marquant.@p@c00J'ai eu le concept @c05"Fille à@nlunettes"@c00 de ce type, hein... ?@p
+6420	@c06Pour vendre aux hommes, les@npersonnages féminins doivent@nêtre beaux, sans exception.@p@c05Concept de perso@n@c06"Jolie fille"@c05 obtenu !@p@a07
+6421	@c06On dit que le chef aime le moe@nen secret.@pAvec un soupçon de moe, ton@nprojet sera bien noté.@p@c00J'ai eu le concept @c05"Jolie@nfille"@c00 de ce type, hein ?@p
+6422	@c13Certaines femmes y voient une@nesthétique, mais bon, c'est leur@ninterprétation.@p@c05Concept de perso@n@c06"Joli garçon"@c05 obtenu !@p@a07
+6423	@c13J'espère que ça plaira au@nchef...@p@c00J'ai eu le concept @c05"Joli@ngarçon"@c00 de ce type, hein ?@p

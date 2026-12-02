@@ -1,0 +1,951 @@
+4020	=
+4024	=
+4026	@c00Négociation rompue...
+4027	@c00Négociation réussie !
+4028	@e@c00@e%s@nest parti.@k
+4029	@e@c00%s rejoint l'équipe@npour %s@p
+4030	@e@c00%s@npart au Labo de recherche.@k
+4031	Quel salaire accorder ?
+4032	Salaire demandé :
+4033	=
+4034	=
+4035	=
+4036	@L'amour ou l'argent, le plus important ?
+4037	@Que faut-il éviter au travail ?
+4038	@Pourquoi je suis là, au juste ?
+4039	@Je suis si fatigué ces temps-ci...
+4040	@La violence dans les jeux ?
+4041	@Le contenu sexy dans les jeux ?
+4042	@Qu'y a-t-il sur ton bureau ?
+4043	@Que penses-tu des jeux actuels ?
+4044	@Tu sais dans quoi je suis doué ?
+4045	@Comment gères-tu les corvées ?
+4046	@Filles ou gameplay, l'essentiel ?
+4047	@La clé pour faire un jeu ?
+4048	@Les pros du jeu à lunettes noires...
+4049	@Que penses-tu des idoles virtuelles ?
+4050	@Les PC sont trop chers ?
+4051	@Il y a beaucoup de malades...
+4052	@Tu fais confiance aux critiques ?
+4053	@Regarde ça, ça coûte combien d'après toi ?
+4054	@Que penses-tu d'Akihabara ?
+4055	@Tu dépenses ton argent en quoi ?
+4056	@J'ai l'air de savoir coder ?
+4057	@ Coincé entre chef et équipe, c'est...
+4058	@Mieux vaut arrêter quand on gagne...
+4059	@Tu aimes les mechas ?
+4060	@Tu aimes les animes ?
+4061	@Tu aimes les bains ?
+4062	@Il y a des gens égoïstes...
+4063	@Je veux vivre comme les autres...
+4064	@Je suis le plus détesté de tous.
+4065	@Et les salles d'arcade, alors ?
+4066	@Que penses-tu des copies ?
+4067	@Je suis un loup solitaire.
+4068	@Je suis très difficile à table.
+4069	@Que penses-tu des modes ?
+4070	@J'y ai réfléchi, moi aussi...
+4071	@T'as déjà fait un doujinshi ?
+4072	@Que penses-tu des idoles du net ?
+4073	@Les dragons existent ?
+4074	@Que penses-tu des secrétaires ?
+4075	@T'es du genre bavard ?
+4076	@Les fées existent ?
+4077	@Pourquoi les kits DC cassent si vite ?
+4078	@Que penses-tu des chutes de FPS ?
+4079	@Tu gères les délais serrés ?
+4080	@Et la planification détaillée ?
+4081	@Que fais-tu quand tu te perds ?
+4082	@Et les bonnes idées, tu les gères ?
+4083	@Comment prends-tu les conseils ?
+4084	@Que penses-tu de la haute déf ?
+4085	@Que penses-tu des persos chibi ?
+4086	@Comment gères-tu l'épuisement ?
+4087	@Comment gérer la fatigue au travail ?
+4088	@Comment être en meilleure santé ?
+4089	@Comment vivre de son art ?
+4090	@Comment exprimer l'originalité ?
+4091	@Peut-on vivre des polygones ?
+4093	@Un polygone, c'est quoi, au juste ?
+4094	@Des ennemis approchent...
+4095	@Pourquoi je me bats, au juste ?
+4096	@Tu devines ce qui m'inquiète ?
+4097	@C'est quoi, l'arme à la mode ?
+4098	@Il y a des rivières à l'eau potable ?
+4099	@Une salle de dév sans nature ?
+4100	@À quels jeux es-tu doué ?
+4101	@T'as un coup spécial ?
+4102	@Tu veux me défier ?
+4103	@Que faut-il pour bâtir une maison ?
+4104	@Que faut-il pour être artisan ?
+4105	@Tu veux devenir mon apprenti ?
+4106	@Je suis déraisonnable ?
+4107	@T'as de bonnes idées ?
+4108	@Comment faire valider un projet ?
+4109	@Où sont les bains publics ?
+4110	@En parlant de kit de bain...
+4111	@Je cherche l'amour.
+4112	@Tu sais ce qui ferait un beau look ?
+4113	@J'ai la classe, non ?
+4114	@Trop ignorent ma grandeur !
+4115	@Personne ne veut m'imiter ?
+4116	@Les qualités d'un bosseur ?
+4117	@Que ne sais-je pas faire ?
+4118	@Tu connais le secret de ma bouche ?
+4119	@Tu sais finir ton travail vite ?
+4120	@Pourquoi tant de critiques...
+4121	@Personne ne sort avec moi, pourquoi ?
+4122	@Devine ce que j'aime ?
+4123	@La photo à deux d'hier, top !
+4124	@Le meilleur coin pour flemmarder ?
+4125	@Les secrets pour tirer au flanc ?
+4126	@Par une journée ensoleillée...
+4127	@Mon salaire baisse ces temps-ci...
+4128	@Tu sais d'où je viens ?
+4129	@Tu aimes les gros muscles ?
+4130	@Comment se muscler au mieux ?
+4131	@La force ou la technique ?
+4132	@Que penses-tu de cette tenue ?
+4133	@J'ai l'air fort ?
+4134	@Comment désarmer quelqu'un ?
+4135	@La force ou l'autorité ?
+4136	@Parfois, je veux juste l'amour.
+4137	@Sais-tu ce qui arrive si je m'énerve ?
+4138	@Où est ton maître ?
+4139	L'argent
+4141	@Travailler
+4142	Manger
+4143	@ Se laver
+4144	Dormir
+4145	C'est grâce à ton talent
+4146	C'est ta personnalité
+4147	@Pour exploiter tes faiblesses
+4148	T'es occupé ?
+4149	T'es libre ?
+4150	T'es pauvre ?
+4151	Je crois que ça marche mal
+4152	C'est dur à comprendre
+4153	@Ça peut ne pas être un humain
+4154	@C'est un choix difficile...
+4155	Si seulement ça n'existait pas
+4156	Mais ça se vend
+4157	@Circuit imprimé
+4158	Plateau de go
+4159	Plateau de shogi
+4160	C'est un vrai problème
+4161	C'est une source d'ennuis
+4162	@C'est pourri
+4163	Frappe à l'aveugle
+4164	Calcul plus rapide
+4165	@Structuration
+4166	Je ne le ferai pas
+4167	Je peux tenir
+4168	Je fais tout d'un coup
+4169	Pas intéressé
+4170	Un jeu, c'est l'équilibre
+4171	S'il faut choisir, les filles
+4172	Gestion du planning
+4173	Calendrier
+4174	Budget
+4175	Cher
+4177	Pas cher
+4178	Je ne fais confiance qu'à moi
+4179	Je n'y crois plus
+4180	@J'y ai cru, autrefois
+4181	Je le vois
+4182	Je ne le vois pas
+4183	@C'est génial, non ?
+4184	C'est facile, non ?
+4185	Ça a l'air d'une bonne relation
+4186	@Au final, tout est calcul
+4187	C'est comme ça
+4188	@C'est une panne
+4189	C'est une fonction d'avenir
+4190	C'est un bug...
+4191	C'est une erreur...
+4192	@C'est conçu comme ça...
+4195	Contre les zombies, ça va
+4196	Choix difficile...
+4197	@Ça se vend
+4198	Diagramme de Gantt
+4199	Console portable
+4200	Circuit imprimé
+4201	C'est dur
+4202	C'est du gâteau
+4203	@Quelque chose cloche...
+4204	Fini en 1 jour
+4205	Des vidéos en une semaine
+4206	Tout le design seul
+4207	@Je serai efficace
+4208	Je me forcerai à le faire
+4209	Les filles
+4210	Le gameplay
+4211	Filles en polygones
+4212	@La main-d'œuvre
+4213	Un truc dont tu ne veux pas
+4215	Les subordonnés, des outils ?
+4216	@Faire beaucoup de travail
+4217	Être rapide au travail
+4218	Avoir des mains rapides
+4219	Diriger
+4220	Programmer
+4221	Draguer
+4222	@Que des paroles ?
+4223	Tu cries ?
+4224	C'est... un rayon ?
+4225	Être prudent compte plus
+4226	C'est la façon la plus gentille
+4227	@Oui, ignore l'inutile
+4228	@L'apparence
+4229	@Manger
+4230	@Se laver
+4231	C'est une pure coïncidence
+4232	C'est arrivé par hasard
+4233	@Quelqu'un t'a eu ?
+4234	Tu te surmènes
+4235	T'as la tête qui tourne ?
+4236	@Un truc sur ton dos... ?
+4237	Beau, non ?
+4238	Pas terrible, non ?
+4239	C'est moi qui le dessine
+4240	Tant que c'est beau, ça va
+4241	J'adore
+4242	@Avec modération, ça va
+4244	Artbooks
+4245	@Un miroir magique
+4246	Elles sont belles
+4247	C'est amusant
+4248	@Ils ne perdent pas de temps en vain
+4249	Bluffer
+4250	Manipuler les vieux
+4251	@Draguer
+4252	@Je vais m'énerver
+4253	Je les ignorerai
+4254	@Vidéos ultra-belles
+4255	@Vanité
+4256	Tu te méprends, non ?
+4257	Génial !
+4258	@Ça te va bien
+4259	C'est toi qui le produis ?
+4260	Je connais une gentille fille
+4261	Je ne suis pas sûr d'être prêt
+4262	C'est toi qui n'es pas fiable
+4263	@Avec eux, c'est toujours du bluff
+4264	On peut leur faire confiance
+4265	Accessoires
+4266	Chaussures
+4267	@Vêtements
+4268	@C'est naturel pour les talentueux
+4269	C'est nul, non ?
+4270	C'est pas cool, non ?
+4271	Ça a l'air cool
+4272	C'est incroyable
+4273	@Parce que personne ne t'approche ?
+4274	Je n'y pense pas
+4275	C'est dur de les suivre
+4276	@C'est moi qui fais la mode
+4277	Ils existent
+4278	Ils existent forcément
+4279	@J'en ai vu un
+4282	@ Messe Sanoh
+4283	@Créer des doujinshi
+4284	Parce qu'il y a des doujinshi
+4285	Parce qu'il y a des figurines
+4286	@C'est près d'Akihabara
+4287	C'est ce bagage lourd
+4288	Tes chaussures sont usées ?
+4289	La mauvaise conscience ?
+4290	Ça me donne des frissons
+4291	Excitant !
+4292	Ça m'empêche de dormir
+4293	Cacher que je regarde ça
+4294	Regarder ouvertement
+4295	@Mes parents le confisqueraient
+4296	@Confirmation de précommande
+4297	Carte de fidélité
+4298	Plan d'Akihabara
+4299	Plutôt cool, non ?
+4300	Plutôt amusant, non ?
+4301	@Je veux plus d'éditions limitées
+4302	Tour des boutiques
+4303	Chasse à la camelote
+4304	Achats en gros
+4305	Je les ferai doucement
+4306	@Je m'y mettrai un jour...
+4307	@Précommandes
+4309	C'est le meilleur, non ?
+4310	C'est ton devoir dans la vie
+4311	@Ça fait partie de la vie
+4312	C'est pour les enfants
+4313	C'est pour les adultes
+4314	C'est comme un cher ami
+4315	Un lieu de rendez-vous, non ?
+4316	Fixé avec une planche, non ?
+4317	@Amusement Tower me vient en tête
+4318	Trop concentré sur le travail
+4319	@Toujours à écrire des doujinshi
+4320	Faire de tout un rendez-vous ?!
+4321	Rien, c'est ça le mensonge
+4322	Prendre des photos ?
+4323	Tu t'en rends compte seulement ?
+4324	Parce que t'es trop bête, non ?
+4325	@Mais tu rentres déjà ?
+4326	Pas assez de cran
+4327	@Manque de sommeil ?
+4328	Agaçant, hein ?
+4329	Effrayant, non ?
+4330	Ça fait mal, non ?
+4331	@Palpitant, non ?
+4332	Ça va
+4333	@Pas mal, hein ?
+4334	Pas bien du tout
+4335	Kit de bain
+4336	Pot
+4337	@Poupées
+4338	Juste pour les enfants, non ?
+4339	@Plutôt dur, non ?
+4340	Faire un caprice
+4341	Collectionner des figurines
+4342	@Dépenser comme un adulte
+4343	En pleurant
+4344	En criant
+4345	@En trichant
+4346	@Bonus de précommande
+4347	@Jouets
+4348	@D'abord, occupons-nous du bureau
+4349	Arrêtons avant de nous faire crier
+4350	J'ai failli être viré...
+4351	@Il faut qu'on fusionne, hein...
+4352	Ça ne vaut pas le coup d'œil
+4353	@Faire un caprice
+4354	T'es un idiot
+4355	J'en vois un juste devant moi...
+4356	Bah, c'est évident
+4357	@Ils sont jaloux de toi
+4358	C'est dégoûtant, non ?
+4359	Il y en a sûrement
+4360	@Je veux y croire
+4361	Un rêve, peut-être, au fond...
+4362	Une personne en bonne santé
+4363	@Le début d'un rhume
+4364	Vaccins
+4365	@Être malade
+4366	Sans raison
+4367	Le changement de saison ?
+4368	@On t'a peut-être envoyé ici ?
+4369	Fatigue ?
+4370	Stress ?
+4371	Maladie ?
+4373	@Le genre gore, c'est...
+4374	Ça m'est un peu égal...
+4375	Pas bien, non ?
+4376	@Pas intéressé
+4377	Médicament contre le rhume
+4378	Un masque
+4379	@Les virus
+4380	Je ne les comprends pas, et toi ?
+4381	@Injouable, non ?
+4382	La fièvre
+4383	Se casser des os
+4384	@Les maux de ventre
+4385	@Je vais faire une pause
+4386	@Déshydratation et nuits blanches
+4387	C'est le changement de saison
+4388	Je me lave toujours les mains
+4389	@Le rhume, source de tous les maux
+4391	@En fait, t'es qui, toi ?
+4392	J'aime ça
+4393	@J'irais même enrhumé
+4394	C'est naturel, non ?
+4395	C'est comme ça...
+4396	@T'as quelqu'un qui te plaît ?
+4397	Hong Kong
+4398	@30 cm sous le sol de la salle
+4399	La salle de douche
+4400	@L'inventaire
+4401	Le destin, peut-être ?
+4402	Un complot, peut-être ?
+4403	@Le matériel n'est pas prêt
+4404	T'as l'air fatigué
+4405	C'est le stress
+4406	@T'as trop mangé
+4407	Ça va
+4408	Inutile
+4409	@Ça m'est un peu égal...
+4410	Très bienvenu
+4411	Je l'accueille volontiers
+4412	@Des piles de documents
+4413	Poubelle
+4414	Voiture
+4415	Impossible de suivre, non ?
+4416	@Je ne les comprends pas
+4418	@Gestion du matériel
+4419	Comptabilité secrète
+4420	Je compilerai les documents
+4421	Je jetterai les documents
+4422	@Je brûlerai les documents
+4423	@Gestion des ROM
+4425	C'est cher
+4426	C'est pas cher
+4427	@C'est proche du prix du marché
+4428	@Mon ami
+4429	Mon oasis
+4430	Un repaire du mal
+4431	@Dur, non ?
+4432	Ça ne te dérange pas, si ?
+4433	@C'est de la gestion bâclée
+4434	Mais t'es tellement cool
+4435	C'est pas bien.
+4436	@Ah bon ?
+4437	On espère le meilleur
+4438	La paix dans le monde ?
+4439	@Des pièces de matériel ?
+4440	La paix dans les jeux ?
+4441	@Les specs de leur conception
+4442	Fondamentalement cassé
+4443	@L'argent
+4444	@ Dormir
+4445	Pour le salaire
+4446	Pour la prime
+4447	@Pour la retraite
+4448	Tu flemmardes trop ?
+4450	@Tu t'ennuies ?
+4452	Je ne l'ai pas encore vu
+4453	Bah, c'est...
+4454	@Je l'achète
+4455	@Fiches de paie
+4456	Pile de documents
+4457	Brouillons
+4458	Très jouable pour moi
+4459	Je n'accroche pas
+4460	@Tout me va tant qu'on me paie
+4461	Faire semblant de bosser
+4462	Faire circuler des reçus
+4463	@Boulot, puis maison, directement
+4464	@Un travail, c'est mieux que rien
+4465	Je ne joue pas aux jeux de drague
+4466	@J'aime les jeux hardcore
+4467	Les filles comptent plus
+4468	@Équilibre vie pro-vie perso
+4469	@La nourriture
+4470	Les rendez-vous
+4471	Les nouveaux jeux
+4472	@Retourne au travail
+4473	Je le sais
+4474	Ils sont géniaux !
+4475	@Y jouer au travail, c'est le top
+4476	C'est mon gagne-pain
+4477	Parce que tu flemmardes
+4478	Parce que tu ne travailles pas
+4479	@Parce que t'es agaçant
+4480	Parce que t'es détesté
+4481	Parce qu'on a des ordres
+4482	@Parce que je travaille
+4483	Relations
+4484	@Un amour
+4485	On t'a soudoyé ?
+4486	On t'a apprivoisé ?
+4487	@On t'a recruté ?
+4488	@Tu joues trop
+4489	Tu portes trop sur tes épaules
+4490	J'adore !
+4491	Très bienvenu !
+4492	@Si le sang est blanc, alors...
+4494	@Indifférent
+4495	Peluches
+4496	Snacks
+4497	@Un carnet
+4498	Intéressant
+4499	Ennuyeux
+4500	@Il y a plein de rumeurs...
+4501	Soluces de jeux
+4503	@Perdre un manuscrit
+4504	@Je tiendrai le coup
+4505	Ça ne me dérange pas
+4506	@Surtout les filles
+4507	@Guide stratégique
+4508	@Très crédible
+4509	Ils disent ce qu'ils veulent
+4510	Il faut avoir la foi
+4511	C'est un jeu d'enfant
+4513	@Je connaissais Otsuka...
+4514	Je les admire
+4515	Les cours sont en route
+4516	C'est la folie, ces temps-ci...
+4517	Ça va, non ?
+4518	Pas bien, non ?
+4519	@Tant qu'ils ne savent pas...
+4520	Non, jamais
+4521	Oui, déjà
+4522	Oui, à la prochaine convention
+4523	Temps libre
+4524	C'est une stratégie
+4525	Ça sonne bien, non ?
+4526	Je crois que non...
+4527	Tant que personne ne s'en fâche...
+4528	Je ne sais pas
+4529	Allons-y
+4530	PlayStation
+4531	Mega Drive
+4532	Difficile à dire
+4533	Incroyable, non ?
+4534	C'est différent
+4535	Faire semblant d'être malade
+4536	Sécher le travail
+4537	@Des excuses
+4538	Je ne le ferai pas, c'est tout
+4539	En faisant semblant de rien
+4540	En m'enfuyant
+4541	@Congés payés
+4542	Plein de simulateurs
+4543	Une super excuse pour une pause
+4544	@On ne peut pas éviter la maladie
+4545	@Manga café
+4546	Salle d'arcade
+4547	Hôtel
+4548	Se moquer des autres
+4549	@Se faire plaisir
+4550	Ne pas dépenser d'argent
+4551	Quitter son travail, ça va
+4552	@Arrêter de travailler, ça va
+4553	Prendre un congé maladie, ça va
+4554	C'est évident
+4555	C'est une injustice
+4556	@T'étais payé ?
+4557	Le salaire
+4558	Mes quotas
+4559	@Une famille aimante ?
+4560	Parce que c'est pratique
+4561	Parce que ça distrait
+4562	@Par pitié
+4563	Sous pression ?
+4564	T'es malade ?
+4565	@Maladie passagère ?
+4568	@Excessif...
+4569	@Content des photos ?
+4570	Je déteste ça
+4571	Demande de congé
+4572	Demande de disponibilité
+4573	@Lettre de démission
+4574	Sarcasme envers les subordonnés
+4575	Flatterie envers les chefs
+4576	@Se protéger
+4577	@Le faire faire aux subordonnés
+4578	L'ignorer
+4579	@C'est moi ta Nee-chan, Nee-chan !
+4580	Le gameplay est nécessaire ?
+4581	Des filles avec modération
+4582	Les subordonnés
+4583	@Un chef compréhensif
+4584	@Le crédit immobilier
+4585	Les bars
+4586	Les jeux d'argent
+4587	@Plein de subordonnés l'ont, non ?
+4588	Plein de chefs aussi, non ?
+4589	T'as vraiment choisi le mauvais job
+4590	Un salaire bas ?
+4591	Tu ne le fais pas ?
+4592	@Une famille chaleureuse...
+4593	Parce que t'es flippant...
+4594	Parce que t'es un vieux
+4595	@Parce que tu pars à la retraite ?
+4596	À l'époque...
+4597	T'as pas fait la formation arcade
+4598	@T'étais pas gérant de salle ?
+4599	 Un harem
+4600	Coffre-fort
+4601	@Coups spéciaux
+4602	@Parce que t'es nu ?
+4603	Pour faire tache ?
+4604	Par pitié
+4605	Un mal de tête, peut-être...
+4606	Un mal de ventre, peut-être...
+4608	@Avec une classification, ça va
+4609	Ça va si t'as pas d'ennuis...
+4610	C'est difficile
+4611	Je ne comprends pas
+4612	@Jusqu'à la dernière minute...
+4613	Cette figurine... ?
+4614	Un majordome assis
+4615	@Une fille assise
+4616	Tu t'amuses avec ?
+4617	Tu y joues ?
+4618	@Je n'arrive pas à les lancer
+4619	Faire comme si on n'entendait pas
+4620	Faire semblant de ne pas voir
+4621	@S'énerver sans raison
+4622	Je le ferai faire au majordome
+4623	@Je le ferai faire à la bonne
+4624	Je ferai mine de rien entendre
+4625	Le gameplay, peut-être ?
+4626	@Je voudrais 10 filles
+4627	@Le talent
+4628	@C'est un classique
+4629	Effrayant, non ?
+4631	@T'as l'air de t'en moquer
+4632	On est tous des serviteurs
+4633	Surtout, mets quelque chose, toi
+4634	T'es si vaniteux
+4635	@Tu ne connais pas ta place
+4636	@Pas habillé comme ça
+4637	Je m'en fiche complètement
+4638	T'as pas trop l'air d'un loup
+4639	@T'es trop gros
+4640	Et un régime ?
+4641	Tu manges trop
+4642	Canon Buster
+4643	@Une pilote
+4644	Reconnaissance
+4645	Parce que t'es grand
+4646	@C'est un atout pour la guerre
+4647	Une vis s'est desserrée ?
+4648	@Ton blindage est trop épais ?
+4649	Mais le blindage était trop fin
+4650	@Si c'est une explosion, ça va
+4651	Tant que personne ne s'y oppose
+4652	C'est quand même un robot
+4653	J'en bave
+4654	@Peu importe
+4655	@Canon Buster
+4656	Railgun linéaire
+4657	Un tank
+4658	Un peu déséquilibré
+4659	@Pas assez de mechas
+4660	Ils sonnent faux
+4661	@Les gros canons
+4662	Jouer de la musique, en fait
+4663	Style manga shojo
+4664	@Tirer à vue
+4665	Je ne peux pas comprendre
+4666	Robots soubrettes
+4667	@Un réglage maladroit et lent
+4668	Usines
+4669	@Une filière
+4670	@Qui n'aime pas un tank allemand ?
+4671	Abattez-les !
+4672	Cours !
+4673	@Soyons amis
+4674	Pour la paix
+4675	@Pour celle que j'aime
+4676	Pour l'argent
+4677	Plus de munitions
+4678	Plus de carburant
+4679	@Pilote disparu
+4680	Murasama
+4681	Ticket du brave
+4682	@Vol tournoyant
+4683	@Mecha
+4684	@Fouilles
+4685	Un tabac en futur car de police
+4686	Mon jeu Saturn a fait un flop
+4687	@Étrangement populaire au Japon
+4688	T'as pris tes médicaments ?
+4689	Trop de travail ?
+4690	@Trop de sommeil !
+4691	Tant que ça n'a pas l'air cruel
+4692	Tant que tu ne le montres pas
+4693	@Mieux vaut ne pas le faire...
+4694	C'est hors sujet
+4695	@La mécanique a de l'allure
+4696	Une règle et un rOtring
+4697	Liquitex
+4698	Fax du Japon
+4699	Mal conçu
+4700	Je les veux plus en 3D
+4701	@Tant que c'est du mecha, non ?
+4702	Avoir 70 ans
+4703	@Encore super populaire au Japon
+4704	Tout séparer d'un trait
+4705	@Je les enterre
+4706	Faire comme si de rien n'était
+4707	Motivation
+4708	@Un mecha heptagonal, non ?
+4709	Cacher son visage ?
+4710	Une posture imposante ?
+4711	@Un léger malentendu ?
+4712	@Bah, oui, je suppose
+4713	Ça ne va pas, si ?
+4714	Tu as tort
+4715	@T'es incompris, hein ?
+4716	C'est une bonne chose
+4717	Vraiment, c'est mal ?
+4718	@Il y en a sûrement
+4719	Non, monsieur
+4720	Si tu veux imiter...
+4721	@Amour incompris
+4722	Peinture
+4723	@Flatterie
+4724	Parce que c'est populaire
+4725	Parce qu'on t'a abandonné
+4726	Tu fais semblant ?
+4727	@Oui, boulot, boulot...
+4728	@Rien à voir avec les filles
+4729	Ce sont les hommes qui meurent
+4730	C'est sale
+4731	@Si tu ne te déshabilles pas...
+4732	C'est flagrant...
+4733	Rien ne vaut la taquinerie !
+4734	Maison en carton
+4735	Miroir magique
+4736	Ce sera amusant ?
+4737	@Ce sera moe ?
+4738	Ça va brûler ?
+4739	@Se faire des amis
+4740	Se faire des amis adultes
+4741	Être gratifiant à élever
+4742	À contrecœur
+4743	@Faire un caprice
+4744	@Les beaux garçons
+4745	@Les otakus
+4746	Carton
+4747	@T'es plus mignon
+4748	Le vrai fond est à l'intérieur
+4749	Dans l'ensemble...
+4750	@Je ne le vois pas
+4751	Ne programmez pas, je vous prie
+4752	Ne sortez pas, s'il vous plaît
+4753	J'ai de grands yeux
+4754	C'est un public clé, non ?
+4755	@Les doubleurs sont essentiels
+4756	Avec mes parents
+4757	@Le bain, source de beauté
+4758	Tout seul
+4759	C'est bien
+4760	@C'est quoi ton type ?
+4761	Regarde ailleurs, s'il te plaît
+4762	@Le bon sens
+4763	Parce que j'aime ça
+4764	Parce que c'est bon pour toi
+4765	@Pour t'agacer
+4766	Que des mensonges
+4767	T'es malade, non ?
+4768	@Sérieusement... ?
+4769	Ça me fait peur
+4770	@C'est sale
+4771	Je ne peux pas m'en approcher
+4772	Je suppose que ça va
+4773	C'est sans doute pas bon
+4774	@L'heure de se déshabiller
+4775	@Se changer
+4776	Maquette en plastique
+4777	Magnifique !
+4778	Splendide !
+4779	@Comment peut-on être si sale...
+4780	Se baigner
+4781	Jouer dans la boue
+4782	@L'odeur ne me gêne pas
+4783	Ne pas prendre de bain
+4784	@Prendre un bain
+4785	Tenter ma chance
+4786	@Une fille qui écoute
+4787	@Sac de couchage
+4788	Je vois, malheureusement...
+4789	T'es programmeur, non ?
+4790	@Je vois clair dans leur jeu
+4791	Je les déteste depuis le début
+4792	Je les déteste, c'est tout
+4793	@Rien qu'à les voir, la nausée !
+4794	@Garde ça propre !
+4795	C'est dur, hein ?
+4796	Prends d'abord un bain !
+4797	C'est la cheminée, là-bas
+4799	@La rivière Tama, c'est bien
+4800	Une serviette dans la cuvette
+4801	Savon et shampoing
+4802	@Que des canards
+4803	@L'autosatisfaction
+4804	@ Un snack
+4805	@Parce que t'as un rêve
+4806	Parce que t'as de l'espoir
+4807	À cause du harcèlement
+4808	Un poids sur les épaules... ?
+4809	@Quelque chose dans le passé... ?
+4810	Parfaitement d'accord
+4811	Ça va, parfois
+4812	@J'aime ça
+4813	Je préférerais...
+4814	@Je n'accepte pas sans
+4815	Un miroir
+4816	Livres sur la santé
+4817	@Bâton d'injection spirituelle
+4818	@Tu te fais des idées
+4819	@Crime prémédité
+4820	L'égoïsme
+4821	La prévenance
+4822	@Sentir l'élan
+4823	Réfléchir avant d'agir
+4824	En dansant
+4825	Surtout le gameplay
+4826	Surtout les filles
+4827	@Surtout moi
+4828	Le concept
+4829	@Moi
+4830	Les ventes
+4831	@C'est un peu délicat, hein ?
+4832	Pas de problème ?
+4833	Je ne sais pas, monsieur
+4834	Je ne le savais pas
+4835	@Autrefois, peut-être...
+4836	Bah, évidemment
+4837	C'est exact
+4838	Je ne crois pas...
+4839	@Comme prévu...
+4840	Oui, monsieur
+4842	@Je t'en vends un pour 50 yens
+4843	Faire un truc qui se vend
+4844	Innover
+4845	@N'oublie pas un cadeau
+4846	L'amitié
+4847	@Le talent
+4848	Devenir humain
+4849	Apprendre les émotions
+4850	@Tuer le temps
+4851	Va te coucher
+4852	Fais une pause
+4853	@Une piqûre de réveil ?
+4854	@Ça tient la distance
+4855	La perfection
+4856	C'est joli
+4857	Je ne crois pas
+4858	@Peignons-le
+4859	Une gomme
+4860	Des mûres
+4861	@Storyboards
+4862	Je n'y joue pas
+4863	@Je n'ai pas de console
+4865	Aquarelle
+4866	@Fresques
+4867	J'ai pas le temps de le faire
+4868	@Tricher et ne pas le faire
+4869	@L'expression
+4870	Les humains
+4871	La réputation
+4872	@C'est une chose perverse
+4873	En essayant, tu peux y arriver
+4874	@Il faut faire des efforts
+4875	C'est impossible
+4876	@Des fondations solides
+4877	Des piliers inébranlables
+4878	@La patience
+4879	L'excellence
+4880	Des outils chers
+4881	@Je passe
+4882	Moi ? Je suis juste...
+4883	C'est quoi, le salaire ?
+4884	@Surtout l'argent
+4885	On m'a trompé
+4886	@Par accident
+4887	J'ai abandonné
+4888	Fais ton travail
+4889	Tu flemmardes trop
+4890	@C'est ton alimentation
+4891	C'est nécessaire ?
+4892	C'est important ?
+4893	@On en veut ?
+4894	Je crois que ça va
+4895	Je crois que ça ne va pas
+4896	Le regret
+4897	La résignation
+4898	@Le désespoir
+4899	Je m'en fiche
+4900	Ça ne vaut pas le coup d'œil
+4901	@Quel genre de loser...
+4902	Paranoïa
+4903	@Pinaillage
+4904	Sabotage
+4906	Les ignorer
+4907	@Le supporter
+4908	@Amis d'enfance
+4909	Assez de temps
+4910	Assez de budget
+4911	@Assez de matériel
+4912	Moi, je suis un bon, pourtant
+4913	T'es dépassé
+4914	@J'aimerais qu'ils s'en aillent
+4915	Reste positif...
+4916	Je ne suis pas qu'un larbin...
+4917	@Pourquoi tu ne démissionnes pas ?
+4918	C'est l'habitude, non ?
+4919	On n'y peut pas grand-chose, hein
+4920	@C'est le destin, hein ?
+4921	@Tu ne les poursuis pas ?
+4922	On court après quoi ?
+4923	Je préfère dormir
+4924	@La compassion
+4925	Un complot
+4926	Le destin
+4927	@J'ai pas la tête à ça !
+4928	C'est pas bien
+4929	Rien d'amusant là-dedans
+4930	@Faisons de notre mieux !
+4931	Si on le veut, OK
+4932	@Ça dépend de l'argent
+4933	C'est nocif
+4934	@Mais ça se vend, non ?
+4935	Figurine bishoujo
+4936	Peluches
+4937	@Une photo affreuse
+4938	Je ne les ai pas vus
+4940	@Je suis occupé, alors...
+4941	@Se prosterner
+4942	Prêcher
+4943	Réprimander
+4944	Je vais juste le faire
+4945	Je le ferai un jour
+4946	@Je ne le ferai pas
+4947	@Une fille qui se rhabille ? Non !
+4948	Proposition de projet
+4949	@Documents de conception
+4950	Reçus
+4951	Parfois...
+4952	@Seulement ce qui m'arrange...
+4953	Je ne leur fais pas confiance
+4954	@J'y vais tous les matins
+4955	@J'ai les capacités
+4956	J'ai juste des ambitions
+4957	Je suis coincé !
+4958	C'est impossible, non ?
+4959	@C'est dur, non ?
+4960	T'as changé, non ?
+4961	Gros salaires, gros soucis
+4962	@Les projets arcade sont durs
+4963	@Fonctions console nouv. gén.
+4964	@Tests en salle
+4965	@Le jeu
+4966	Parce que c'est amusant
+4967	@Parce que c'est un loisir
+4968	@T'as des cals aux doigts...
+4969	T'as les yeux injectés de sang
+4970	Quel rapport avec le jeu ?
+4971	@C'est grisant
+4973	Nocif
+4974	@Et le mahjong ?
+4975	Lecteur CD
+4976	Ils sont trop cool
+4977	J'en suis lassé
+4978	@J'y ai tous joué
+4979	Saisie de commandes
+4980	Tir rapide
+4981	@Deux tours sans faute
+4982	Je ne fais pas l'inutile
+4983	Je ne fais pas ce qui m'ennuie
+4984	@En gros, je ne le fais pas
+4985	Sésame épicé
+4986	Pose du poisson en bois
+4987	@Super soba
+4988	@C'est l'arène
+4989	Là où les perdants se réunissent
+4990	Ma scène
+4991	C'est un lieu sacré !
+4992	C'est là que je suis né
+4993	Ensuite, les auteurs
+4994	Ça va s'arranger
+4995	Tellement agaçant
+4996	@Moins de 60, c'est impardonnable
+4997	Sugoroku
+4998	Cartes à jouer
+4999	@Shoot'em up
+5000	Je m'entraîne encore
+5001	J'en ai déjà quelques-uns...
+5002	@C'est pas pour la frime !
+5003	Concours de mangeurs rapides ?
